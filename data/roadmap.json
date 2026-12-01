@@ -1,0 +1,1901 @@
+{
+ "_about": "The bWalletX family roadmap. scripts/gen-roadmap.py builds roadmap.html from this file plus b0-x.com/sites.json (source: bitcoin-corp/b0x-site, sites.json), which supplies each app's name, promise and audited stage. Items: stable ids, status live | building | planned (later exported as bJobsX testing and build jobs). Features only: no security work, bug fixes or reports.",
+ "updated": "2026-12-01",
+ "b0x_sites": "https://b0-x.com/sites.json",
+ "app_statuses": [
+  "live",
+  "early",
+  "coming",
+  "placeholder"
+ ],
+ "item_statuses": [
+  "live",
+  "building",
+  "planned"
+ ],
+ "not_on_roadmap": {
+  "bnaughtyx.com": "Adult placeholder; kept off the family roadmap."
+ },
+ "groups": [
+  {
+   "id": "wallet-areas",
+   "title": "bWalletX",
+   "short": "bWalletX",
+   "line": "The wallet itself: your account, your money and your apps in one place."
+  },
+  {
+   "id": "start-here",
+   "title": "Start here",
+   "short": "Start here",
+   "line": "Your wallet is your account for everything below."
+  },
+  {
+   "id": "money",
+   "title": "Money",
+   "short": "Money",
+   "line": "Know what you have, prove what you made."
+  },
+  {
+   "id": "watch-listen-read",
+   "title": "Watch, listen, read",
+   "short": "Watch, listen, read",
+   "line": "Creators get paid directly, in Bitcoin."
+  },
+  {
+   "id": "people",
+   "title": "People",
+   "short": "People",
+   "line": "Bring your people with you."
+  },
+  {
+   "id": "work",
+   "title": "Work and business",
+   "short": "Work and business",
+   "line": "Get paid, sell, advertise and ship."
+  },
+  {
+   "id": "developers",
+   "title": "For developers",
+   "short": "For developers",
+   "line": "Build on Bitcoin, pay in Bitcoin."
+  },
+  {
+   "id": "games",
+   "title": "Games",
+   "short": "Games",
+   "line": "Our games on Bitcoin. Connect bWalletX to play."
+  }
+ ],
+ "apps": [
+  {
+   "id": "w-wallet",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Wallet",
+   "line": "Hold, pay and sign in everywhere.",
+   "href": "/features",
+   "href_label": "Features",
+   "items": [
+    {
+     "id": "w-wallet.apps",
+     "status": "live",
+     "text": "Web wallet, Android app, Chrome extension and a Mac Desktop app",
+     "href": "/get"
+    },
+    {
+     "id": "w-wallet.passkey",
+     "status": "live",
+     "text": "Start a wallet with a passkey: your 12 words are sealed with it, nothing to write down",
+     "href": "/seedless-login"
+    },
+    {
+     "id": "w-wallet.face-id-unlock",
+     "status": "live",
+     "text": "Unlock with Face ID or your fingerprint on your phone"
+    },
+    {
+     "id": "w-wallet.send",
+     "status": "live",
+     "text": "Send to a $name or address, with dollars shown first on every approval"
+    },
+    {
+     "id": "w-wallet.backups",
+     "status": "live",
+     "text": "Encrypted backups and restore from your 12 words",
+     "href": "/restore"
+    },
+    {
+     "id": "w-wallet.lock",
+     "status": "live",
+     "text": "Lock BSV and tokens until a date, recoverable from your 12 words",
+     "href": "/lock"
+    },
+    {
+     "id": "w-wallet.pots",
+     "status": "live",
+     "text": "Pots, standing orders and subscriptions, with one switch to pause spending",
+     "href": "/pots"
+    },
+    {
+     "id": "w-wallet.btrust",
+     "status": "live",
+     "text": "bTrust: recovery slices for people you trust and an inheritance plan",
+     "href": "/btrust"
+    },
+    {
+     "id": "w-wallet.themes",
+     "status": "live",
+     "text": "Themes and a card designer, with theme packs in the Store",
+     "href": "/themes"
+    },
+    {
+     "id": "w-wallet.home",
+     "status": "live",
+     "text": "Choose what sits on your home screen"
+    },
+    {
+     "id": "w-wallet.relayx",
+     "status": "live",
+     "text": "Restore old RelayX wallets and find their NFTs",
+     "href": "/migrate"
+    },
+    {
+     "id": "w-wallet.nfts",
+     "status": "live",
+     "text": "NFTs: view, send, receive, full-screen viewer and 3D models",
+     "href": "/nfts"
+    },
+    {
+     "id": "w-wallet.buy-swap",
+     "status": "live",
+     "text": "Swap into BSV and buy BSV from the wallet",
+     "href": "/buy"
+    },
+    {
+     "id": "w-wallet.exchange",
+     "status": "live",
+     "text": "Exchange: token pages with charts, swipe to buy, sell or chat",
+     "href": "/exchange"
+    },
+    {
+     "id": "w-wallet.launch",
+     "status": "live",
+     "text": "Launch your own coin with a holders’ room",
+     "href": "/launchpad"
+    },
+    {
+     "id": "w-wallet.airdrops",
+     "status": "live",
+     "text": "Airdrop tokens or BSV to every holder with one approval",
+     "href": "/airdrops"
+    },
+    {
+     "id": "w-wallet.issued-by",
+     "status": "live",
+     "text": "Tokens show who issued them, with an ‘Issued by’ badge only the real issuer can get"
+    },
+    {
+     "id": "w-wallet.partnerships",
+     "status": "live",
+     "text": "Partnership shares: each partner’s shares move only with that partner’s approval"
+    },
+    {
+     "id": "w-wallet.pownotes",
+     "status": "live",
+     "text": "Make your own PoWNote in bMint",
+     "href": "/pow-notes"
+    },
+    {
+     "id": "w-wallet.bcredits-dollars",
+     "status": "live",
+     "text": "bCredits shown in dollars and cents",
+     "href": "/credits"
+    },
+    {
+     "id": "w-wallet.store",
+     "status": "live",
+     "text": "The Store: shops, departments and themes paid in BSV",
+     "href": "/store"
+    },
+    {
+     "id": "w-wallet.connect",
+     "status": "live",
+     "text": "Sign in with bWalletX on other sites, on your computer and your phone",
+     "href": "/connect"
+    },
+    {
+     "id": "w-wallet.app-store",
+     "status": "building",
+     "text": "bWallet on the iPhone App Store, waiting on Apple",
+     "href": "/iphone"
+    },
+    {
+     "id": "w-wallet.web-layouts",
+     "status": "building",
+     "text": "One web wallet at web.bwalletx.com with phone, tablet and desktop layouts"
+    },
+    {
+     "id": "w-wallet.store-shops",
+     "status": "building",
+     "text": "Opening the Store to your own shops"
+    },
+    {
+     "id": "w-wallet.store-passkey",
+     "status": "building",
+     "text": "Passkey sign-up in the App Store and Google Play editions"
+    },
+    {
+     "id": "w-wallet.btc-bch-cards",
+     "status": "planned",
+     "text": "BTC and BCH cards beside BSV, view-only first"
+    },
+    {
+     "id": "w-wallet.link-other-wallets",
+     "status": "planned",
+     "text": "Link wallets from other networks to your bWalletX identity"
+    },
+    {
+     "id": "w-wallet.atomic-swaps",
+     "status": "planned",
+     "text": "Cross-chain atomic swaps, with no bridges or custodians"
+    },
+    {
+     "id": "w-wallet.three-coins-page",
+     "status": "planned",
+     "text": "A page: keep BSV, BCH and BTC in one wallet"
+    },
+    {
+     "id": "w-wallet.desktop-auto-update",
+     "status": "planned",
+     "text": "Auto-update for the Mac Desktop app"
+    },
+    {
+     "id": "w-wallet.wallet-frames",
+     "status": "planned",
+     "text": "Wallet Frames: private content shown only inside the wallet",
+     "href": "/wallet-frames"
+    }
+   ]
+  },
+  {
+   "id": "w-chat",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Chat",
+   "line": "Rooms, Spaces, calls and mail, inside the wallet.",
+   "href": "/chat",
+   "href_label": "Chat",
+   "items": [
+    {
+     "id": "w-chat.token-rooms",
+     "status": "live",
+     "text": "Token rooms with live chat, in the wallet and on bChatX",
+     "href": "/chat"
+    },
+    {
+     "id": "w-chat.spaces",
+     "status": "live",
+     "text": "Live Spaces with camera and screen sharing, and a calendar of scheduled Spaces",
+     "href": "/bspaces"
+    },
+    {
+     "id": "w-chat.paid-spaces",
+     "status": "live",
+     "text": "Paid Spaces: pay at the door or by the minute",
+     "href": "/bspaces"
+    },
+    {
+     "id": "w-chat.calls",
+     "status": "live",
+     "text": "Calls with screen sharing",
+     "href": "/bphone"
+    },
+    {
+     "id": "w-chat.bmail",
+     "status": "live",
+     "text": "bMail: one inbox with price-to-reach and signed agreements",
+     "href": "/bmail"
+    },
+    {
+     "id": "w-chat.chat-bar",
+     "status": "live",
+     "text": "A one-row chat bar: tap + for photos, files and emoji; links show a preview"
+    },
+    {
+     "id": "w-chat.sign-in-rooms",
+     "status": "live",
+     "text": "Review, sign and seal documents in chat rooms",
+     "href": "/sign"
+    },
+    {
+     "id": "w-chat.signed-screen",
+     "status": "live",
+     "text": "A Signed screen with every document you have signed"
+    },
+    {
+     "id": "w-chat.photo-location",
+     "status": "live",
+     "text": "Photos and videos you share have their location removed"
+    },
+    {
+     "id": "w-chat.feed",
+     "status": "live",
+     "text": "Feed: posts from bChatX, CoinGeek, Hodlocker and RelayX, with tips"
+    },
+    {
+     "id": "w-chat.tips",
+     "status": "live",
+     "text": "Tip buttons on posts, tracks and rooms",
+     "href": "/tips"
+    },
+    {
+     "id": "w-chat.address-book",
+     "status": "live",
+     "text": "Address book with import and export, and finding friends who already use bWalletX",
+     "href": "/friends"
+    },
+    {
+     "id": "w-chat.real-email",
+     "status": "planned",
+     "text": "Real email in bMail at bmailx.com"
+    },
+    {
+     "id": "w-chat.messages-view",
+     "status": "planned",
+     "text": "One Messages view for bMail and bChatX rooms"
+    },
+    {
+     "id": "w-chat.paid-speakers",
+     "status": "planned",
+     "text": "Paid Spaces that pay on-stage speakers directly"
+    }
+   ]
+  },
+  {
+   "id": "w-music",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Music",
+   "line": "Albums, artists and listening that pays the artist.",
+   "href": "https://bmusicx.com",
+   "href_label": "bmusicx.com",
+   "items": [
+    {
+     "id": "w-music.bmusicx",
+     "status": "live",
+     "text": "bMusicX: album store, artist pages and free first tracks",
+     "href": "https://bmusicx.com"
+    },
+    {
+     "id": "w-music.per-second",
+     "status": "live",
+     "text": "Pay-per-second listening, and Back this artist pays the artist directly",
+     "href": "/streaming-payments"
+    },
+    {
+     "id": "w-music.artist-rank",
+     "status": "live",
+     "text": "Artist rank by money paid to the artist",
+     "href": "/artists"
+    },
+    {
+     "id": "w-music.add-release",
+     "status": "live",
+     "text": "Add a release: publish your music with a square cover, on chain"
+    },
+    {
+     "id": "w-music.terrornode-album",
+     "status": "live",
+     "text": "The TERRORNODE soundtrack albums on bMusicX, with samples",
+     "href": "https://bmusicx.com"
+    }
+   ]
+  },
+  {
+   "id": "w-video",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Video",
+   "line": "Creators keep their videos in their own wallets.",
+   "href": "https://bvideox.com",
+   "href_label": "bvideox.com",
+   "items": [
+    {
+     "id": "w-video.bvideox",
+     "status": "live",
+     "text": "bVideoX: creators record their videos on chain in their own wallet",
+     "href": "https://bvideox.com"
+    },
+    {
+     "id": "w-video.reels",
+     "status": "live",
+     "text": "Full-screen video reels in the Feed"
+    },
+    {
+     "id": "w-video.video-nfts",
+     "status": "live",
+     "text": "Video NFTs with cover art that play on iPhone"
+    }
+   ]
+  },
+  {
+   "id": "w-games",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Games",
+   "line": "Games and game tokens, played with your wallet.",
+   "href": "/games",
+   "href_label": "Games",
+   "items": [
+    {
+     "id": "w-games.bgamesx",
+     "status": "live",
+     "text": "bGamesX: games and game tokens in one place",
+     "href": "https://bgamesx.com"
+    },
+    {
+     "id": "w-games.terrornode",
+     "status": "live",
+     "text": "TERRORNODE: play to earn its coin, with its own room and shop"
+    },
+    {
+     "id": "w-games.tokenblaster",
+     "status": "live",
+     "text": "TokenBlaster: launch and trade coins, with a TokenBlaster shop in the Store",
+     "href": "/tokenblaster"
+    },
+    {
+     "id": "w-games.game-rooms",
+     "status": "live",
+     "text": "Game rooms dressed in each game’s colours"
+    },
+    {
+     "id": "w-games.scam-city-keys",
+     "status": "live",
+     "text": "Scam City: your fight keys work only on scammerscartel.com"
+    },
+    {
+     "id": "w-games.scam-city-dms",
+     "status": "building",
+     "text": "Scam City private messages, with keys that work only on scammerscartel.com"
+    },
+    {
+     "id": "w-games.numbered-copies",
+     "status": "planned",
+     "text": "Numbered copies of albums, videos and games, bought straight from the creator"
+    },
+    {
+     "id": "w-games.resale",
+     "status": "planned",
+     "text": "A resale exchange where every resale pays the creator"
+    },
+    {
+     "id": "w-games.creators-list",
+     "status": "planned",
+     "text": "Creators list their own work on bMusicX, bVideoX and bGamesX"
+    },
+    {
+     "id": "w-games.copies-shelf",
+     "status": "planned",
+     "text": "A copies shelf and receipts in the wallet"
+    }
+   ]
+  },
+  {
+   "id": "w-names",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Names and domains",
+   "line": "One name for paying, chatting and signing in.",
+   "href": "/names",
+   "href_label": "Names",
+   "items": [
+    {
+     "id": "w-names.name",
+     "status": "live",
+     "text": "Get a $name that is also your paymail and chat handle",
+     "href": "/names"
+    },
+    {
+     "id": "w-names.bindings",
+     "status": "live",
+     "text": "Names are signed by your own wallet, with a public log of every change",
+     "href": "/name-bindings"
+    },
+    {
+     "id": "w-names.name-store",
+     "status": "live",
+     "text": "Name Store: buy, sell and give names"
+    },
+    {
+     "id": "w-names.link-accounts",
+     "status": "live",
+     "text": "Link your X, Google, GitHub and LinkedIn accounts to your name",
+     "href": "/identity"
+    },
+    {
+     "id": "w-names.domain-mint",
+     "status": "live",
+     "text": "Prove you own a domain and mint a token for it, then list it on DNS DEX"
+    },
+    {
+     "id": "w-names.bdnsx",
+     "status": "planned",
+     "text": "bDNSX: link, verify and resolve your domains",
+     "href": "https://bdnsx.com"
+    }
+   ]
+  },
+  {
+   "id": "w-agents",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "Agents and b",
+   "line": "b and your own agents, working from your wallet.",
+   "href": "/agents",
+   "href_label": "Agents",
+   "items": [
+    {
+     "id": "w-agents.ask-b",
+     "status": "live",
+     "text": "Ask b: talk or type to b in the wallet",
+     "href": "/ask-b"
+    },
+    {
+     "id": "w-agents.agent-accounts",
+     "status": "live",
+     "text": "Agent accounts for your own bots, with the CLI and MCP server",
+     "href": "/agents"
+    },
+    {
+     "id": "w-agents.bbots",
+     "status": "live",
+     "text": "bBots",
+     "href": "/b-bots"
+    },
+    {
+     "id": "w-agents.strategies",
+     "status": "live",
+     "text": "Strategies with wallet-enforced rules and paper mode",
+     "href": "/strategies"
+    },
+    {
+     "id": "w-agents.business-agent",
+     "status": "live",
+     "text": "Business agent from a single link, with checkout in chat",
+     "href": "/business-agents"
+    }
+   ]
+  },
+  {
+   "id": "w-site",
+   "group": "wallet-areas",
+   "status": "live",
+   "name": "This site",
+   "line": "Guides, notes and the family directory.",
+   "href": "/",
+   "href_label": "bwalletx.com",
+   "items": [
+    {
+     "id": "w-site.releases",
+     "status": "live",
+     "text": "Release notes for every version",
+     "href": "/releases"
+    },
+    {
+     "id": "w-site.roadmap",
+     "status": "live",
+     "text": "This roadmap, for the whole family"
+    },
+    {
+     "id": "w-site.creative",
+     "status": "live",
+     "text": "b Creative: campaign films and pages",
+     "href": "/creative"
+    },
+    {
+     "id": "w-site.bapps",
+     "status": "live",
+     "text": "bApps directory",
+     "href": "/bapps"
+    },
+    {
+     "id": "w-site.ideas",
+     "status": "live",
+     "text": "Ideas board",
+     "href": "/ideas"
+    },
+    {
+     "id": "w-site.developers",
+     "status": "live",
+     "text": "Developer guides and open-source kit",
+     "href": "/developers"
+    },
+    {
+     "id": "w-site.brand",
+     "status": "live",
+     "text": "Brand guide",
+     "href": "/brand"
+    }
+   ]
+  },
+  {
+   "id": "bwalletx",
+   "group": "start-here",
+   "status": "live",
+   "domain": "bwalletx.com",
+   "note": "The wallet’s own roadmap is at the top of this page.",
+   "href": "#wallet-areas",
+   "href_label": "Wallet roadmap",
+   "items": []
+  },
+  {
+   "id": "bchatx",
+   "group": "start-here",
+   "status": "live",
+   "domain": "bchatx.com",
+   "items": [
+    {
+     "id": "bchatx.chat-rooms-that-are-also-tokens",
+     "status": "live",
+     "text": "Chat rooms that are also tokens"
+    },
+    {
+     "id": "bchatx.live-audio-spaces-with-raised-hands",
+     "status": "live",
+     "text": "Live audio Spaces with raised hands, screen share and recording"
+    },
+    {
+     "id": "bchatx.open-feed-one-timeline-across-bitcoin",
+     "status": "live",
+     "text": "Open Feed: one timeline across Bitcoin social apps"
+    },
+    {
+     "id": "bchatx.a-permanent-link-for-every-public",
+     "status": "live",
+     "text": "A permanent link for every public Space"
+    }
+   ]
+  },
+  {
+   "id": "bmoneyx",
+   "group": "money",
+   "status": "coming",
+   "domain": "bmoneyx.com",
+   "items": [
+    {
+     "id": "bmoneyx.bring-in-your-bank-statements-kept",
+     "status": "planned",
+     "text": "Bring in your bank statements, kept private in your wallet"
+    },
+    {
+     "id": "bmoneyx.prove-facts-like-rent-paid-without",
+     "status": "planned",
+     "text": "Prove facts like rent paid without showing statements"
+    },
+    {
+     "id": "bmoneyx.one-view-of-your-banks-wallet",
+     "status": "planned",
+     "text": "One view of your banks, wallet and family apps"
+    },
+    {
+     "id": "bmoneyx.subscriptions-and-regular-payments-you-can",
+     "status": "planned",
+     "text": "Subscriptions and regular payments you can stop"
+    }
+   ]
+  },
+  {
+   "id": "bmintx",
+   "group": "money",
+   "status": "live",
+   "domain": "bmintx.com",
+   "items": [
+    {
+     "id": "bmintx.mint-art-music-video-3d-models",
+     "status": "live",
+     "text": "Mint art, music, video, 3D models, books and websites in your wallet"
+    },
+    {
+     "id": "bmintx.see-the-cost-before-you-sign",
+     "status": "live",
+     "text": "See the cost before you sign"
+    },
+    {
+     "id": "bmintx.minted-pieces-held-in-your-own",
+     "status": "live",
+     "text": "Minted pieces held in your own wallet"
+    },
+    {
+     "id": "bmintx.mint-tickets-and-coins",
+     "status": "live",
+     "text": "Mint tickets and coins"
+    },
+    {
+     "id": "bmintx.pownotes",
+     "status": "live",
+     "text": "Make your own PoWNote",
+     "href": "/pow-notes"
+    },
+    {
+     "id": "bmintx.a-public-vault-page-on-bmintx",
+     "status": "planned",
+     "text": "A public vault page on bmintx.com"
+    },
+    {
+     "id": "bmintx.auto-mint-from-ai-tools",
+     "status": "planned",
+     "text": "Auto-mint from AI tools"
+    },
+    {
+     "id": "bmintx.mint-code-and-games",
+     "status": "planned",
+     "text": "Mint code and games"
+    }
+   ]
+  },
+  {
+   "id": "bmarketx",
+   "group": "money",
+   "status": "live",
+   "domain": "bmarketx.com",
+   "items": [
+    {
+     "id": "bmarketx.move-an-ebay-store-by-uploading",
+     "status": "live",
+     "text": "Move an eBay store by uploading listings or pasting a link"
+    },
+    {
+     "id": "bmarketx.sign-in-with-your-wallet-instead",
+     "status": "live",
+     "text": "Sign in with your wallet instead of a password"
+    },
+    {
+     "id": "bmarketx.mint-each-listing-into-your-own",
+     "status": "live",
+     "text": "Mint each listing into your own wallet"
+    },
+    {
+     "id": "bmarketx.browse-listings-by-category",
+     "status": "live",
+     "text": "Browse listings by category"
+    }
+   ]
+  },
+  {
+   "id": "bsharesx",
+   "group": "money",
+   "status": "early",
+   "domain": "bsharesx.com",
+   "items": [
+    {
+     "id": "bsharesx.the-first-company-register-in-testing",
+     "status": "building",
+     "text": "The first company register, in testing inside bWalletX"
+    },
+    {
+     "id": "bsharesx.set-up-any-company-s-share",
+     "status": "planned",
+     "text": "Set up any company’s share register"
+    },
+    {
+     "id": "bsharesx.see-your-holdings-in-bwalletx",
+     "status": "planned",
+     "text": "See your holdings in bWalletX"
+    },
+    {
+     "id": "bsharesx.record-share-transfers",
+     "status": "planned",
+     "text": "Record share transfers"
+    },
+    {
+     "id": "bsharesx.member-votes-counted-from-the-register",
+     "status": "planned",
+     "text": "Member votes counted from the register"
+    }
+   ]
+  },
+  {
+   "id": "bdojox",
+   "group": "money",
+   "status": "early",
+   "domain": "bdojox.com",
+   "items": [
+    {
+     "id": "bdojox.company-registers-kept-in-bsharesx-with",
+     "status": "building",
+     "text": "Company registers kept in bSharesX, with the first one in testing"
+    },
+    {
+     "id": "bdojox.directors-approve-every-entry",
+     "status": "building",
+     "text": "Directors approve every entry"
+    },
+    {
+     "id": "bdojox.set-up-a-register-for-any",
+     "status": "planned",
+     "text": "Set up a register for any company"
+    },
+    {
+     "id": "bdojox.members-see-their-own-entry-in",
+     "status": "planned",
+     "text": "Members see their own entry in bWalletX"
+    },
+    {
+     "id": "bdojox.a-full-history-of-every-register",
+     "status": "planned",
+     "text": "A full history of every register change"
+    }
+   ]
+  },
+  {
+   "id": "bvaultx",
+   "group": "money",
+   "status": "early",
+   "domain": "bvaultx.com",
+   "items": [
+    {
+     "id": "bvaultx.lock-bsv-all-at-once-or",
+     "status": "live",
+     "text": "Lock BSV all at once or spread over time"
+    },
+    {
+     "id": "bvaultx.claim-matured-locks-in-one-tap",
+     "status": "live",
+     "text": "Claim matured locks in one tap"
+    },
+    {
+     "id": "bvaultx.recover-locks-from-your-12-words",
+     "status": "live",
+     "text": "Recover locks from your 12 words"
+    },
+    {
+     "id": "bvaultx.group-locks-into-pots",
+     "status": "live",
+     "text": "Group locks into pots"
+    },
+    {
+     "id": "bvaultx.prepaid-storage-vaults-for-files-on",
+     "status": "planned",
+     "text": "Prepaid storage vaults for files on bDriveX"
+    },
+    {
+     "id": "bvaultx.keep-space-recordings-when-all-speakers",
+     "status": "planned",
+     "text": "Keep Space recordings when all speakers agree"
+    },
+    {
+     "id": "bvaultx.lock-btc-and-eth-with-the",
+     "status": "planned",
+     "text": "Lock BTC and ETH with the same rules"
+    }
+   ]
+  },
+  {
+   "id": "bmoviesx",
+   "group": "watch-listen-read",
+   "status": "live",
+   "domain": "bmoviesx.com",
+   "items": [
+    {
+     "id": "bmoviesx.watch-bmovies-originals-and-parodies-free",
+     "status": "live",
+     "text": "Watch bMovies originals and parodies free"
+    },
+    {
+     "id": "bmoviesx.films-play-in-the-bmovies-app",
+     "status": "live",
+     "text": "Films play in the bMovies.app feed"
+    },
+    {
+     "id": "bmoviesx.upload-and-mint-films-from-bmoviesx",
+     "status": "planned",
+     "text": "Upload and mint films from bMoviesX"
+    },
+    {
+     "id": "bmoviesx.claim-your-featured-film-by-signing",
+     "status": "planned",
+     "text": "Claim your featured film by signing in with X"
+    }
+   ]
+  },
+  {
+   "id": "bvideox",
+   "group": "watch-listen-read",
+   "status": "live",
+   "domain": "bvideox.com",
+   "items": [
+    {
+     "id": "bvideox.watch-free-video-previews",
+     "status": "live",
+     "text": "Watch free video previews"
+    },
+    {
+     "id": "bvideox.claim-your-youtube-channel-and-mint",
+     "status": "live",
+     "text": "Claim your YouTube channel and mint proof that it is yours"
+    },
+    {
+     "id": "bvideox.numbered-copies-of-videos-bought-from",
+     "status": "planned",
+     "text": "Numbered copies of videos, bought from the creator"
+    }
+   ]
+  },
+  {
+   "id": "bpicsx",
+   "group": "watch-listen-read",
+   "status": "live",
+   "domain": "bpicsx.com",
+   "items": [
+    {
+     "id": "bpicsx.ask-for-ai-pictures-and-greeting",
+     "status": "live",
+     "text": "Ask for AI pictures and greeting cards in your wallet"
+    },
+    {
+     "id": "bpicsx.mint-your-own-photos",
+     "status": "live",
+     "text": "Mint your own photos"
+    },
+    {
+     "id": "bpicsx.pictures-stay-private-until-you-choose",
+     "status": "live",
+     "text": "Pictures stay private until you choose Reveal"
+    },
+    {
+     "id": "bpicsx.browse-the-public-gallery",
+     "status": "live",
+     "text": "Browse the public gallery"
+    }
+   ]
+  },
+  {
+   "id": "bphotosx",
+   "group": "watch-listen-read",
+   "status": "early",
+   "domain": "bphotosx.com",
+   "items": [
+    {
+     "id": "bphotosx.upload-photos-to-a-private-library",
+     "status": "live",
+     "text": "Upload photos to a private library, encrypted on your device"
+    },
+    {
+     "id": "bphotosx.your-library-follows-you-across-devices",
+     "status": "live",
+     "text": "Your library follows you across devices through bDriveX"
+    },
+    {
+     "id": "bphotosx.list-and-buy-minted-photos-on",
+     "status": "building",
+     "text": "List and buy minted photos on bMarketX"
+    },
+    {
+     "id": "bphotosx.mint-your-photos-from-the-phone",
+     "status": "planned",
+     "text": "Mint your photos from the phone app"
+    },
+    {
+     "id": "bphotosx.sell-and-license-photos-you-choose",
+     "status": "planned",
+     "text": "Sell and license photos you choose"
+    },
+    {
+     "id": "bphotosx.edit-photos-with-b",
+     "status": "planned",
+     "text": "Edit photos with b"
+    }
+   ]
+  },
+  {
+   "id": "bmusicx",
+   "group": "watch-listen-read",
+   "status": "early",
+   "domain": "bmusicx.com",
+   "items": [
+    {
+     "id": "bmusicx.play-free-samples-of-every-album",
+     "status": "live",
+     "text": "Play free samples of every album"
+    },
+    {
+     "id": "bmusicx.buy-an-album-in-bwalletx",
+     "status": "live",
+     "text": "Buy an album in bWalletX"
+    },
+    {
+     "id": "bmusicx.full-track-streaming-on-bmusicx-com",
+     "status": "building",
+     "text": "Full track streaming on bmusicx.com"
+    }
+   ]
+  },
+  {
+   "id": "bradiox",
+   "group": "watch-listen-read",
+   "status": "live",
+   "domain": "bradiox.com",
+   "items": [
+    {
+     "id": "bradiox.listen-to-live-shows-in-the",
+     "status": "live",
+     "text": "Listen to live shows in the bRadio Lounge"
+    },
+    {
+     "id": "bradiox.raise-your-hand-to-speak-on",
+     "status": "live",
+     "text": "Raise your hand to speak on air"
+    },
+    {
+     "id": "bradiox.record-a-show-in-the-browser",
+     "status": "live",
+     "text": "Record a show in the browser and save it on chain"
+    },
+    {
+     "id": "bradiox.hosts-can-charge-by-the-minute",
+     "status": "live",
+     "text": "Hosts can charge by the minute for paid shows"
+    },
+    {
+     "id": "bradiox.a-schedule-of-shows-on-bcalx",
+     "status": "planned",
+     "text": "A schedule of shows on bCalX"
+    },
+    {
+     "id": "bradiox.a-room-for-each-show-and",
+     "status": "planned",
+     "text": "A room for each show and artist"
+    }
+   ]
+  },
+  {
+   "id": "bnewsx",
+   "group": "watch-listen-read",
+   "status": "early",
+   "domain": "bnewsx.com",
+   "items": [
+    {
+     "id": "bnewsx.headlines-open-as-threads-in-the",
+     "status": "live",
+     "text": "Headlines open as threads in the bWalletX Feed"
+    },
+    {
+     "id": "bnewsx.tip-an-author-in-the-feed",
+     "status": "live",
+     "text": "Tip an author in the Feed"
+    },
+    {
+     "id": "bnewsx.pay-to-read-with-writers-paid",
+     "status": "planned",
+     "text": "Pay to read, with writers paid directly"
+    },
+    {
+     "id": "bnewsx.sources-recorded-on-chain-for-each",
+     "status": "planned",
+     "text": "Sources recorded on chain for each story"
+    },
+    {
+     "id": "bnewsx.a-room-for-every-story",
+     "status": "planned",
+     "text": "A room for every story"
+    },
+    {
+     "id": "bnewsx.read-bnews-outside-the-wallet",
+     "status": "planned",
+     "text": "Read bNews outside the wallet"
+    }
+   ]
+  },
+  {
+   "id": "bwriterx",
+   "group": "watch-listen-read",
+   "status": "early",
+   "domain": "bwriterx.com",
+   "items": [
+    {
+     "id": "bwriterx.a-full-writing-app-in-the",
+     "status": "live",
+     "text": "A full writing app in the browser and on Mac"
+    },
+    {
+     "id": "bwriterx.save-each-version-to-bitcoin-encrypted",
+     "status": "live",
+     "text": "Save each version to Bitcoin, encrypted"
+    },
+    {
+     "id": "bwriterx.version-history-and-open-any-version",
+     "status": "live",
+     "text": "Version history, and open any version from the chain"
+    },
+    {
+     "id": "bwriterx.sign-in-with-bwalletx",
+     "status": "planned",
+     "text": "Sign in with bWalletX"
+    },
+    {
+     "id": "bwriterx.publish-signed-pieces-and-pay-to",
+     "status": "planned",
+     "text": "Publish signed pieces and pay to read"
+    },
+    {
+     "id": "bwriterx.share-articles-into-bchatx-and-bnewsx",
+     "status": "planned",
+     "text": "Share articles into bChatX and bNewsX"
+    },
+    {
+     "id": "bwriterx.keep-drafts-on-bdrivex",
+     "status": "planned",
+     "text": "Keep drafts on bDriveX"
+    }
+   ]
+  },
+  {
+   "id": "bsheetsx",
+   "group": "watch-listen-read",
+   "status": "placeholder",
+   "domain": "bsheetsx.com",
+   "items": [
+    {
+     "id": "bsheetsx.keep-your-spreadsheets-in-bwalletx",
+     "status": "planned",
+     "text": "Keep your spreadsheets in bWalletX"
+    }
+   ]
+  },
+  {
+   "id": "bmodelx",
+   "group": "watch-listen-read",
+   "status": "placeholder",
+   "domain": "bmodelx.com",
+   "items": [
+    {
+     "id": "bmodelx.mint-your-3d-models-and-view",
+     "status": "planned",
+     "text": "Mint your 3D models and view them in your wallet"
+    }
+   ]
+  },
+  {
+   "id": "bsocialx",
+   "group": "people",
+   "status": "coming",
+   "domain": "bsocialx.com",
+   "items": [
+    {
+     "id": "bsocialx.public-spaces-anyone-can-start",
+     "status": "planned",
+     "text": "Public spaces anyone can start"
+    },
+    {
+     "id": "bsocialx.post-from-any-app-that-speaks",
+     "status": "planned",
+     "text": "Post from any app that speaks the bSocial protocol"
+    },
+    {
+     "id": "bsocialx.tips-and-paid-posts",
+     "status": "planned",
+     "text": "Tips and paid posts"
+    },
+    {
+     "id": "bsocialx.spaces-for-brands-and-businesses",
+     "status": "planned",
+     "text": "Spaces for brands and businesses"
+    }
+   ]
+  },
+  {
+   "id": "bfriendsx",
+   "group": "people",
+   "status": "early",
+   "domain": "bfriendsx.com",
+   "items": [
+    {
+     "id": "bfriendsx.bring-your-friends-list-in-from",
+     "status": "live",
+     "text": "Bring your friends list in from Facebook, Instagram, LinkedIn or X"
+    },
+    {
+     "id": "bfriendsx.see-which-friends-are-already-on",
+     "status": "live",
+     "text": "See which friends are already on b"
+    },
+    {
+     "id": "bfriendsx.send-your-own-invite-link-to",
+     "status": "live",
+     "text": "Send your own invite link to everyone else"
+    }
+   ]
+  },
+  {
+   "id": "bnamesx",
+   "group": "people",
+   "status": "early",
+   "domain": "bnamesx.com",
+   "items": [
+    {
+     "id": "bnamesx.names-signed-by-their-owner-with",
+     "status": "live",
+     "text": "Names signed by their owner, with a public name log"
+    },
+    {
+     "id": "bnamesx.order-a-name-from-b-in",
+     "status": "live",
+     "text": "Order a name from b in bWalletX"
+    },
+    {
+     "id": "bnamesx.search-and-claim-names-on-bnamesx",
+     "status": "planned",
+     "text": "Search and claim names on bnamesx.com"
+    },
+    {
+     "id": "bnamesx.business-checks-by-dns-or-a",
+     "status": "planned",
+     "text": "Business checks by DNS or a website file"
+    },
+    {
+     "id": "bnamesx.brand-names-kept-for-their-verified",
+     "status": "planned",
+     "text": "Brand names kept for their verified owners"
+    }
+   ]
+  },
+  {
+   "id": "bmailx",
+   "group": "people",
+   "status": "early",
+   "domain": "bmailx.com",
+   "items": [
+    {
+     "id": "bmailx.sealed-letters-only-you-and-the",
+     "status": "live",
+     "text": "Sealed letters only you and the recipient can open"
+    },
+    {
+     "id": "bmailx.set-your-own-price-for-strangers",
+     "status": "live",
+     "text": "Set your own price for strangers to reach you"
+    },
+    {
+     "id": "bmailx.prepay-a-reply-so-the-other",
+     "status": "live",
+     "text": "Prepay a reply so the other person answers free"
+    },
+    {
+     "id": "bmailx.name-bmailx-com-takes-payments-from",
+     "status": "live",
+     "text": "name@bmailx.com takes payments from any paymail wallet"
+    },
+    {
+     "id": "bmailx.a-real-email-inbox-at-name",
+     "status": "planned",
+     "text": "A real email inbox at name@bmailx.com"
+    },
+    {
+     "id": "bmailx.your-gmail-in-bmail",
+     "status": "planned",
+     "text": "Your Gmail in bMail"
+    },
+    {
+     "id": "bmailx.agreements-sent-signed-and-sealed-in",
+     "status": "planned",
+     "text": "Agreements sent, signed and sealed in bMail"
+    }
+   ]
+  },
+  {
+   "id": "bcalx",
+   "group": "people",
+   "status": "live",
+   "domain": "bcalx.com",
+   "items": [
+    {
+     "id": "bcalx.see-scheduled-spaces-from-bchatx-in",
+     "status": "live",
+     "text": "See scheduled Spaces from bChatX in your own time zone"
+    },
+    {
+     "id": "bcalx.add-any-space-to-your-calendar",
+     "status": "live",
+     "text": "Add any Space to your calendar"
+    },
+    {
+     "id": "bcalx.subscribe-to-every-scheduled-space",
+     "status": "live",
+     "text": "Subscribe to every scheduled Space"
+    },
+    {
+     "id": "bcalx.each-space-gets-its-own-page",
+     "status": "live",
+     "text": "Each Space gets its own page and share image"
+    },
+    {
+     "id": "bcalx.schedule-a-space-in-a-bchatx",
+     "status": "live",
+     "text": "Schedule a Space in a bChatX room"
+    },
+    {
+     "id": "bcalx.set-a-reminder-straight-from-bcalx",
+     "status": "planned",
+     "text": "Set a reminder straight from bCalX"
+    },
+    {
+     "id": "bcalx.each-space-signed-by-its-host",
+     "status": "planned",
+     "text": "Each Space signed by its host on Bitcoin"
+    }
+   ]
+  },
+  {
+   "id": "bmessagex",
+   "group": "people",
+   "status": "placeholder",
+   "domain": "bmessagex.com",
+   "items": []
+  },
+  {
+   "id": "bphonex",
+   "group": "people",
+   "status": "placeholder",
+   "domain": "bphonex.com",
+   "items": []
+  },
+  {
+   "id": "bjobsx",
+   "group": "work",
+   "status": "live",
+   "domain": "bjobsx.com",
+   "items": [
+    {
+     "id": "bjobsx.small-paid-jobs-on-open-source",
+     "status": "live",
+     "text": "Small paid jobs on open-source apps, paid when the work is merged"
+    },
+    {
+     "id": "bjobsx.your-work-profile-in-your-wallet",
+     "status": "live",
+     "text": "Your work profile in your wallet, private by default"
+    },
+    {
+     "id": "bjobsx.start-an-organisation-in-bchatx-and",
+     "status": "live",
+     "text": "Start an organisation in bChatX and post its jobs"
+    },
+    {
+     "id": "bjobsx.give-your-organisation-or-repo-a",
+     "status": "live",
+     "text": "Give your organisation or repo a token"
+    }
+   ]
+  },
+  {
+   "id": "bstorex",
+   "group": "work",
+   "status": "coming",
+   "domain": "bstorex.com",
+   "note": "bstorex.com shows a preview of a storage market; nothing is open yet.",
+   "items": []
+  },
+  {
+   "id": "badvertisingx",
+   "group": "work",
+   "status": "live",
+   "domain": "badvertisingx.com",
+   "items": [
+    {
+     "id": "badvertisingx.b-s-studio-makes-ad-films",
+     "status": "live",
+     "text": "b’s studio makes ad films, brand kits and share images"
+    },
+    {
+     "id": "badvertisingx.order-by-talking-to-b-in",
+     "status": "live",
+     "text": "Order by talking to b in your wallet"
+    },
+    {
+     "id": "badvertisingx.b-quotes-and-takes-payment-for",
+     "status": "planned",
+     "text": "b quotes and takes payment for ad jobs in chat"
+    },
+    {
+     "id": "badvertisingx.agents-order-through-b-s-api",
+     "status": "planned",
+     "text": "Agents order through b’s API"
+    },
+    {
+     "id": "badvertisingx.ads-across-bchatx-and-the-family",
+     "status": "planned",
+     "text": "Ads across bChatX and the family, paid per view"
+    }
+   ]
+  },
+  {
+   "id": "bmarketingx",
+   "group": "work",
+   "status": "coming",
+   "domain": "bmarketingx.com",
+   "items": [
+    {
+     "id": "bmarketingx.hire-independent-marketers-through-bjobsx",
+     "status": "planned",
+     "text": "Hire independent marketers through bJobsX"
+    },
+    {
+     "id": "bmarketingx.post-a-campaign-brief-as-a",
+     "status": "planned",
+     "text": "Post a campaign brief as a job"
+    },
+    {
+     "id": "bmarketingx.pay-marketers-directly",
+     "status": "planned",
+     "text": "Pay marketers directly"
+    }
+   ]
+  },
+  {
+   "id": "bwebx",
+   "group": "work",
+   "status": "early",
+   "domain": "bwebx.com",
+   "items": [
+    {
+     "id": "bwebx.ask-b-for-a-one-page",
+     "status": "live",
+     "text": "Ask b for a one-page business site"
+    },
+    {
+     "id": "bwebx.your-site-goes-on-your-own",
+     "status": "live",
+     "text": "Your site goes on your own domain"
+    }
+   ]
+  },
+  {
+   "id": "bdrivex",
+   "group": "work",
+   "status": "early",
+   "domain": "bdrivex.com",
+   "items": [
+    {
+     "id": "bdrivex.send-big-files-encrypted-on-your",
+     "status": "live",
+     "text": "Send big files, encrypted on your device"
+    },
+    {
+     "id": "bdrivex.share-links-that-expire-and-can",
+     "status": "live",
+     "text": "Share links that expire and can be switched off"
+    },
+    {
+     "id": "bdrivex.sign-in-with-your-wallet-people",
+     "status": "live",
+     "text": "Sign in with your wallet; people you send to need no account"
+    },
+    {
+     "id": "bdrivex.keep-your-files-on-every-device",
+     "status": "planned",
+     "text": "Keep your files on every device"
+    },
+    {
+     "id": "bdrivex.pay-for-storage-month-by-month",
+     "status": "planned",
+     "text": "Pay for storage month by month from your wallet"
+    },
+    {
+     "id": "bdrivex.keep-space-recordings-only-when-everyone",
+     "status": "planned",
+     "text": "Keep Space recordings only when everyone agrees"
+    }
+   ]
+  },
+  {
+   "id": "bsearchx",
+   "group": "work",
+   "status": "coming",
+   "domain": "bsearchx.com",
+   "items": [
+    {
+     "id": "bsearchx.one-search-across-posts-tokens-rooms",
+     "status": "planned",
+     "text": "One search across posts, tokens, rooms and apps"
+    },
+    {
+     "id": "bsearchx.search-music-films-writing-and-pictures",
+     "status": "planned",
+     "text": "Search music, films, writing and pictures on chain"
+    },
+    {
+     "id": "bsearchx.sponsored-results-always-labelled",
+     "status": "planned",
+     "text": "Sponsored results, always labelled"
+    }
+   ]
+  },
+  {
+   "id": "b0-x",
+   "group": "work",
+   "status": "early",
+   "domain": "b0-x.com",
+   "name": "b0-x",
+   "line": "Deploy to Bitcoin.",
+   "items": [
+    {
+     "id": "b0-x.every-family-app-and-its-status",
+     "status": "live",
+     "text": "Every family app and its status in one place"
+    },
+    {
+     "id": "b0-x.publish-a-website-on-chain-as",
+     "status": "live",
+     "text": "Publish a website on chain as numbered versions"
+    },
+    {
+     "id": "b0-x.import-a-vercel-project-or-github",
+     "status": "planned",
+     "text": "Import a Vercel project or GitHub repo and build it"
+    },
+    {
+     "id": "b0-x.preview-links-for-each-build",
+     "status": "planned",
+     "text": "Preview links for each build"
+    }
+   ]
+  },
+  {
+   "id": "bsignx",
+   "group": "work",
+   "status": "live",
+   "domain": "bsignx.com",
+   "items": [
+    {
+     "id": "bsignx.sign-contracts-in-your-wallet-with",
+     "status": "live",
+     "text": "Sign contracts in your wallet with a drawn signature"
+    },
+    {
+     "id": "bsignx.send-a-link-for-the-other",
+     "status": "live",
+     "text": "Send a link for the other side to countersign"
+    },
+    {
+     "id": "bsignx.b-drafts-contracts-in-contract-rooms",
+     "status": "live",
+     "text": "b drafts contracts in contract rooms"
+    },
+    {
+     "id": "bsignx.signed-contracts-sealed-on-chain-encrypted",
+     "status": "live",
+     "text": "Signed contracts sealed on chain, encrypted"
+    },
+    {
+     "id": "bsignx.a-payment-swap-tied-to-the",
+     "status": "building",
+     "text": "A payment swap tied to the contract, in small tests"
+    },
+    {
+     "id": "bsignx.counteroffers-as-signed-versions",
+     "status": "planned",
+     "text": "Counteroffers as signed versions"
+    },
+    {
+     "id": "bsignx.send-to-one-named-person-encrypted",
+     "status": "planned",
+     "text": "Send to one named person, encrypted"
+    },
+    {
+     "id": "bsignx.anyone-can-check-the-agreed-version",
+     "status": "planned",
+     "text": "Anyone can check the agreed version"
+    }
+   ]
+  },
+  {
+   "id": "bpropertyx",
+   "group": "work",
+   "status": "coming",
+   "domain": "bpropertyx.com",
+   "name": "bPropertyX",
+   "line": "The private deal room for luxury property.",
+   "note": "Today the deal rooms run in bChatX: documents, signing and identity checks.",
+   "items": [
+    {
+     "id": "bpropertyx.bpropertyx-s-own-sign-in",
+     "status": "planned",
+     "text": "bPropertyX’s own sign-in"
+    },
+    {
+     "id": "bpropertyx.ready-made-project-rooms-with-checklists",
+     "status": "planned",
+     "text": "Ready-made project rooms with checklists"
+    }
+   ]
+  },
+  {
+   "id": "bgalleryx",
+   "group": "work",
+   "status": "coming",
+   "domain": "bgalleryx.com",
+   "name": "bGalleryX",
+   "line": "The private room for an artwork’s record.",
+   "note": "Today the record rooms run in bChatX: documents, signing and identity checks.",
+   "items": [
+    {
+     "id": "bgalleryx.bgalleryx-s-own-sign-in",
+     "status": "planned",
+     "text": "bGalleryX’s own sign-in"
+    },
+    {
+     "id": "bgalleryx.ready-made-rooms-for-artworks",
+     "status": "planned",
+     "text": "Ready-made rooms for artworks"
+    }
+   ]
+  },
+  {
+   "id": "bgitx",
+   "group": "work",
+   "status": "live",
+   "domain": "bgitx.com",
+   "items": [
+    {
+     "id": "bgitx.connect-your-github-repos-to-kintsugi",
+     "status": "live",
+     "text": "Connect your GitHub repos to Kintsugi"
+    },
+    {
+     "id": "bgitx.kintsugi-opens-pull-requests-nothing-merges",
+     "status": "live",
+     "text": "Kintsugi opens pull requests; nothing merges without your OK"
+    },
+    {
+     "id": "bgitx.a-bchatx-room-for-each-repo",
+     "status": "live",
+     "text": "A bChatX room for each repo"
+    },
+    {
+     "id": "bgitx.repo-tokens-that-record-who-owns",
+     "status": "building",
+     "text": "Repo tokens that record who owns and worked on the code"
+    },
+    {
+     "id": "bgitx.contributor-terms-signed-in-bsignx",
+     "status": "building",
+     "text": "Contributor terms signed in bSignX"
+    },
+    {
+     "id": "bgitx.encrypted-repo-snapshots-on-chain",
+     "status": "planned",
+     "text": "Encrypted repo snapshots on chain"
+    },
+    {
+     "id": "bgitx.import-from-gitlab",
+     "status": "planned",
+     "text": "Import from GitLab"
+    }
+   ]
+  },
+  {
+   "id": "bdnsx",
+   "group": "work",
+   "status": "placeholder",
+   "domain": "bdnsx.com",
+   "note": "You can already prove a domain and mint its token in bWalletX (see Names and domains above).",
+   "items": [
+    {
+     "id": "bdnsx.prove-you-own-a-domain-with",
+     "status": "planned",
+     "text": "Prove you own a domain with your wallet, on bdnsx.com"
+    }
+   ]
+  },
+  {
+   "id": "bterminalx",
+   "group": "work",
+   "status": "placeholder",
+   "domain": "bterminalx.com",
+   "items": [
+    {
+     "id": "bterminalx.a-pro-command-line-tool-for",
+     "status": "planned",
+     "text": "A pro command-line tool for your wallet and agents"
+    }
+   ]
+  },
+  {
+   "id": "bkintsugix",
+   "group": "work",
+   "status": "live",
+   "domain": "bkintsugix.com",
+   "items": [
+    {
+     "id": "bkintsugix.open-tasks-on-the-bchatx-board",
+     "status": "live",
+     "text": "Open tasks on the bChatX board"
+    },
+    {
+     "id": "bkintsugix.contracts-signed-in-bchatx",
+     "status": "live",
+     "text": "Contracts signed in bChatX"
+    },
+    {
+     "id": "bkintsugix.bounties-each-payout-linked-to-its",
+     "status": "live",
+     "text": "Bounties, each payout linked to its transaction"
+    },
+    {
+     "id": "bkintsugix.identity-checks-and-github-linking",
+     "status": "live",
+     "text": "Identity checks and GitHub linking"
+    },
+    {
+     "id": "bkintsugix.an-entry-test-and-invitations-for",
+     "status": "planned",
+     "text": "An entry test and invitations for builders"
+    },
+    {
+     "id": "bkintsugix.larger-tasks-as-fixed-jobs",
+     "status": "planned",
+     "text": "Larger tasks as fixed jobs"
+    }
+   ]
+  },
+  {
+   "id": "bticketsx",
+   "group": "work",
+   "status": "coming",
+   "domain": "bticketsx.com",
+   "items": [
+    {
+     "id": "bticketsx.free-rsvp-tickets-for-our-own",
+     "status": "planned",
+     "text": "Free RSVP tickets for our own events first"
+    },
+    {
+     "id": "bticketsx.paid-tickets-paid-straight-to-organisers",
+     "status": "planned",
+     "text": "Paid tickets paid straight to organisers"
+    },
+    {
+     "id": "bticketsx.resell-tickets-through-bticketsx",
+     "status": "planned",
+     "text": "Resell tickets through bTicketsX"
+    }
+   ]
+  },
+  {
+   "id": "bsvapi",
+   "group": "developers",
+   "status": "live",
+   "domain": "bsvapi.com",
+   "items": [
+    {
+     "id": "bsvapi.pay-per-call-in-bsv-no",
+     "status": "live",
+     "text": "Pay per call in BSV, no account needed"
+    },
+    {
+     "id": "bsvapi.chat-images-video-music-and-transcription",
+     "status": "live",
+     "text": "Chat, images, video, music and transcription"
+    },
+    {
+     "id": "bsvapi.api-keys-with-credits-for-businesses",
+     "status": "live",
+     "text": "API keys with credits for businesses"
+    },
+    {
+     "id": "bsvapi.sign-in-with-bwalletx",
+     "status": "planned",
+     "text": "Sign in with bWalletX"
+    },
+    {
+     "id": "bsvapi.self-service-deposits-and-a-usage",
+     "status": "planned",
+     "text": "Self-service deposits and a usage dashboard"
+    }
+   ]
+  },
+  {
+   "id": "bsvex",
+   "group": "developers",
+   "status": "early",
+   "domain": "bsvex.com",
+   "items": [
+    {
+     "id": "bsvex.browse-bsv-21-tokens-on-chain",
+     "status": "live",
+     "text": "Browse BSV-21 tokens on chain"
+    },
+    {
+     "id": "bsvex.sell-editions-of-art-music-and",
+     "status": "planned",
+     "text": "Sell editions of art, music and films from bWalletX"
+    }
+   ]
+  },
+  {
+   "id": "bgamesx",
+   "group": "games",
+   "status": "live",
+   "domain": "bgamesx.com",
+   "items": [
+    {
+     "id": "bgamesx.play-21-games-in-your-browser",
+     "status": "live",
+     "text": "Play 21 games in your browser or in the wallet"
+    },
+    {
+     "id": "bgamesx.see-your-game-items-in-your",
+     "status": "live",
+     "text": "See your game items in your wallet"
+    },
+    {
+     "id": "bgamesx.add-your-open-source-game-to",
+     "status": "live",
+     "text": "Add your open-source game to bGamesX"
+    },
+    {
+     "id": "bgamesx.buy-games-and-keep-them-in",
+     "status": "planned",
+     "text": "Buy games and keep them in your wallet"
+    },
+    {
+     "id": "bgamesx.pay-a-little-per-play-from",
+     "status": "planned",
+     "text": "Pay a little per play from your wallet"
+    }
+   ]
+  },
+  {
+   "id": "tokenblaster",
+   "group": "games",
+   "status": "live",
+   "domain": "tokenblaster.lol",
+   "name": "tokenblaster.lol",
+   "line": "An arcade of games played on the live BSV chain, plus BlastPad for launching coins.",
+   "items": [
+    {
+     "id": "tokenblaster.games-where-every-shot-is-a",
+     "status": "live",
+     "text": "Games where every shot is a real BSV transaction"
+    },
+    {
+     "id": "tokenblaster.game-guns-as-1sat-ordinals",
+     "status": "live",
+     "text": "Game guns as 1Sat ordinals"
+    },
+    {
+     "id": "tokenblaster.multiplayer-rooms",
+     "status": "live",
+     "text": "Multiplayer rooms"
+    },
+    {
+     "id": "tokenblaster.launch-a-coin-on-blastpad",
+     "status": "live",
+     "text": "Launch a coin on BlastPad"
+    }
+   ]
+  },
+  {
+   "id": "terrornode",
+   "group": "games",
+   "status": "live",
+   "domain": "terrornode.com",
+   "name": "TERRORNODE",
+   "line": "A team arcade shooter on BSV, in the tokenblaster.lol arcade.",
+   "items": [
+    {
+     "id": "terrornode.play-and-earn-its-coin-with",
+     "status": "live",
+     "text": "Play and earn its coin, with its own room and shop in bWalletX"
+    },
+    {
+     "id": "terrornode.soundtrack",
+     "status": "live",
+     "text": "Its soundtrack albums on bMusicX, with samples",
+     "href": "https://bmusicx.com"
+    }
+   ]
+  }
+ ]
+}

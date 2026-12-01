@@ -1,6 +1,6 @@
 # bWalletX: full site text
 
-Generated 2026-11-28 from https://bwalletx.com. Source pages are linked above each section.
+Generated 2026-12-01 from https://bwalletx.com. Source pages are linked above each section.
 
 ---
 
@@ -9068,139 +9068,814 @@ Source: https://bwalletx.com/roadmap
 
 # Roadmap.
 
-What bWalletX does today, what we are building now, and what is planned. No dates: things move to Live when they ship.
+What bWalletX and every app in [its family](https://bwalletx.com/family) do today, what we are building now, and what is planned. No dates: things move to Live when they ship.
 
-[Live now](#live)[Building now](#building)[Planned](#planned)[Releases](https://bwalletx.com/releases)
+Updated 1 December 2026. Every wallet release is on [Releases](https://bwalletx.com/releases).
 
-## Live Live now
-
-Shipped and working today. Every release is listed on [Releases](https://bwalletx.com/releases).
-
-### Wallet
-
-- [Web wallet, Android app, Chrome extension and a Mac Desktop app](https://bwalletx.com/get)
-- Sign in with a passkey (Face ID or fingerprint)
-- Send to a $name or address, with dollars shown first on every approval
-- Encrypted backups and restore from your 12 words
-- [Lock BSV and tokens until a date, recoverable from your 12 words](https://bwalletx.com/lock)
-- [Pots, standing orders and subscriptions, with one switch to pause spending](https://bwalletx.com/pots)
-- [bTrust: recovery slices for people you trust and an inheritance plan](https://bwalletx.com/btrust)
-- Themes and a card designer, with theme packs in the Store
-- Choose what sits on your home screen
-- [Restore old RelayX wallets and find their NFTs](https://bwalletx.com/migrate)
-- [NFTs: view, send, receive, full-screen viewer and 3D models](https://bwalletx.com/nfts)
-- [Swap into BSV and Buy BSV from the wallet](https://bwalletx.com/buy)
-- [Exchange: markets, token pages with charts, swipe to buy, sell or chat](https://bwalletx.com/exchange)
-- [Launch your own coin with a holders’ room and a launch curve](https://bwalletx.com/launchpad)
-- [Airdrop tokens or BSV to every holder with one approval](https://bwalletx.com/airdrops)
-- The Store: shops, departments and themes paid in BSV
-- [Sign in with bWalletX for other sites](https://bwalletx.com/connect)
-
-### Chat
-
-- [Token rooms with live chat, in the wallet and on bChatX](https://bwalletx.com/chat)
-- [Live Spaces with camera and screen sharing, and a calendar of scheduled Spaces](https://bwalletx.com/bspaces)
-- [Calls with screen sharing](https://bwalletx.com/bphone)
-- [bMail: one inbox with price-to-reach and signed agreements](https://bwalletx.com/bmail)
-- Feed: posts from bChatX, CoinGeek, Hodlocker and RelayX, with tips
-- Tip buttons on posts, tracks and rooms
-- [Address book with import and export, and finding friends who already use bWalletX](https://bwalletx.com/friends)
-
-### Music
-
-- [bMusicX: album store, artist pages and free first tracks](https://bmusicx.com)
-- [Pay-per-second listening, and Back this artist pays the artist directly](https://bwalletx.com/streaming-payments)
-- [Artist rank by money paid to the artist](https://bwalletx.com/artists)
-- Add a release: publish your music with a square cover, on chain
-
-### Video
-
-- [bVideoX: creators record their videos on chain in their own wallet](https://bvideox.com)
-- Full-screen video reels in the Feed
-- Video NFTs with cover art that play on iPhone
-
-### Games
-
-- [bGamesX: games and game tokens in one place](https://bgamesx.com)
-- TERRORNODE: play to earn its coin, with its own room and shop
-- [TokenBlaster: launch and trade coins, with a TokenBlaster shop in the Store](https://bwalletx.com/tokenblaster)
-- Game rooms dressed in each game’s colours
-
-### Names
-
-- [Get a $name that is also your paymail and chat handle](https://bwalletx.com/names)
-- [Names are signed by your own wallet, with a public log of every change](https://bwalletx.com/name-bindings)
-- Name Store: buy, sell and give names
-- [Link your X and Google accounts to your name](https://bwalletx.com/identity)
-
-### Agents and b
-
-- [Ask b: talk or type to b in the wallet](https://bwalletx.com/ask-b)
-- [Report to b: bug reports that never get lost](https://bwalletx.com/bugs)
-- [Agent accounts for your own bots, with the CLI and MCP server](https://bwalletx.com/agents)
-- [bBots](https://bwalletx.com/b-bots)
-- [Strategies with wallet-enforced rules and paper mode](https://bwalletx.com/strategies)
-- [Business agent from a single link, with checkout in chat](https://bwalletx.com/business-agents)
-
-### Site
-
-- [Release notes for every version](https://bwalletx.com/releases)
-- [b Creative: campaign films and pages](https://bwalletx.com/creative)
-- [bApps directory](https://bwalletx.com/bapps)
-- [Ideas and bug boards](https://bwalletx.com/ideas)
-- [Developer guides and open-source kit](https://bwalletx.com/developers)
-- [Brand guide](https://bwalletx.com/brand)
-
-## Building Building now
-
-### In progress
-
-- iPhone App Store edition of the latest version
-- Seedless sign-up: your 12 words sealed with your passkey, never shown
-- One web wallet at web.bwalletx.com with phone, tablet and desktop layouts
-- TERRORNODE album and soundtrack on bMusicX
-- Linking GitHub and LinkedIn to your name
-- Opening the Store to your own shops
-
-## Planned Planned
+- Live you can use it today
+- Early the site is up and the app is being built
+- Coming being built, not open yet
+- Placeholder a holding page for now
 
 Planned, not promised. Ideas you would like to see? Post them on [Ideas](https://bwalletx.com/ideas).
 
-### Wallet
+[bWalletX](#wallet-areas)[Start here](#start-here)[Money](#money)[Watch, listen, read](#watch-listen-read)[People](#people)[Work and business](#work)[For developers](#developers)[Games](#games)[Releases](https://bwalletx.com/releases)
+
+## bWalletX
+
+The wallet itself: your account, your money and your apps in one place.
+
+### Wallet Live
+
+Hold, pay and sign in everywhere.
+Live now
+
+- [Web wallet, Android app, Chrome extension and a Mac Desktop app](https://bwalletx.com/get)
+- [Start a wallet with a passkey: your 12 words are sealed with it, nothing to write down](https://bwalletx.com/seedless-login)
+- Unlock with Face ID or your fingerprint on your phone
+- Send to a $name or address, with dollars shown first on every approval
+- [Encrypted backups and restore from your 12 words](https://bwalletx.com/restore)
+- [Lock BSV and tokens until a date, recoverable from your 12 words](https://bwalletx.com/lock)
+- [Pots, standing orders and subscriptions, with one switch to pause spending](https://bwalletx.com/pots)
+- [bTrust: recovery slices for people you trust and an inheritance plan](https://bwalletx.com/btrust)
+- [Themes and a card designer, with theme packs in the Store](https://bwalletx.com/themes)
+- Choose what sits on your home screen
+- [Restore old RelayX wallets and find their NFTs](https://bwalletx.com/migrate)
+- [NFTs: view, send, receive, full-screen viewer and 3D models](https://bwalletx.com/nfts)
+- [Swap into BSV and buy BSV from the wallet](https://bwalletx.com/buy)
+- [Exchange: token pages with charts, swipe to buy, sell or chat](https://bwalletx.com/exchange)
+- [Launch your own coin with a holders’ room](https://bwalletx.com/launchpad)
+- [Airdrop tokens or BSV to every holder with one approval](https://bwalletx.com/airdrops)
+- Tokens show who issued them, with an ‘Issued by’ badge only the real issuer can get
+- Partnership shares: each partner’s shares move only with that partner’s approval
+- [Make your own PoWNote in bMint](https://bwalletx.com/pow-notes)
+- [bCredits shown in dollars and cents](https://bwalletx.com/credits)
+- [The Store: shops, departments and themes paid in BSV](https://bwalletx.com/store)
+- [Sign in with bWalletX on other sites, on your computer and your phone](https://bwalletx.com/connect)
+Building now
+
+- [bWallet on the iPhone App Store, waiting on Apple](https://bwalletx.com/iphone)
+- One web wallet at web.bwalletx.com with phone, tablet and desktop layouts
+- Opening the Store to your own shops
+- Passkey sign-up in the App Store and Google Play editions
+Planned
 
 - BTC and BCH cards beside BSV, view-only first
 - Link wallets from other networks to your bWalletX identity
 - Cross-chain atomic swaps, with no bridges or custodians
 - A page: keep BSV, BCH and BTC in one wallet
 - Auto-update for the Mac Desktop app
-- Wallet Frames: private content shown only inside the wallet
+- [Wallet Frames: private content shown only inside the wallet](https://bwalletx.com/wallet-frames)
 
-### Chat and mail
+[Features →](https://bwalletx.com/features)
+
+### Chat Live
+
+Rooms, Spaces, calls and mail, inside the wallet.
+Live now
+
+- [Token rooms with live chat, in the wallet and on bChatX](https://bwalletx.com/chat)
+- [Live Spaces with camera and screen sharing, and a calendar of scheduled Spaces](https://bwalletx.com/bspaces)
+- [Paid Spaces: pay at the door or by the minute](https://bwalletx.com/bspaces)
+- [Calls with screen sharing](https://bwalletx.com/bphone)
+- [bMail: one inbox with price-to-reach and signed agreements](https://bwalletx.com/bmail)
+- A one-row chat bar: tap + for photos, files and emoji; links show a preview
+- [Review, sign and seal documents in chat rooms](https://bwalletx.com/sign)
+- A Signed screen with every document you have signed
+- Photos and videos you share have their location removed
+- Feed: posts from bChatX, CoinGeek, Hodlocker and RelayX, with tips
+- [Tip buttons on posts, tracks and rooms](https://bwalletx.com/tips)
+- [Address book with import and export, and finding friends who already use bWalletX](https://bwalletx.com/friends)
+Planned
 
 - Real email in bMail at bmailx.com
 - One Messages view for bMail and bChatX rooms
 - Paid Spaces that pay on-stage speakers directly
-- A public calendar of scheduled Spaces
 
-### Music, video and games
+[Chat →](https://bwalletx.com/chat)
+
+### Music Live
+
+Albums, artists and listening that pays the artist.
+Live now
+
+- [bMusicX: album store, artist pages and free first tracks](https://bmusicx.com)
+- [Pay-per-second listening, and Back this artist pays the artist directly](https://bwalletx.com/streaming-payments)
+- [Artist rank by money paid to the artist](https://bwalletx.com/artists)
+- Add a release: publish your music with a square cover, on chain
+- [The TERRORNODE soundtrack albums on bMusicX, with samples](https://bmusicx.com)
+
+[bmusicx.com →](https://bmusicx.com)
+
+### Video Live
+
+Creators keep their videos in their own wallets.
+Live now
+
+- [bVideoX: creators record their videos on chain in their own wallet](https://bvideox.com)
+- Full-screen video reels in the Feed
+- Video NFTs with cover art that play on iPhone
+
+[bvideox.com →](https://bvideox.com)
+
+### Games Live
+
+Games and game tokens, played with your wallet.
+Live now
+
+- [bGamesX: games and game tokens in one place](https://bgamesx.com)
+- TERRORNODE: play to earn its coin, with its own room and shop
+- [TokenBlaster: launch and trade coins, with a TokenBlaster shop in the Store](https://bwalletx.com/tokenblaster)
+- Game rooms dressed in each game’s colours
+- Scam City: your fight keys work only on scammerscartel.com
+Building now
+
+- Scam City private messages, with keys that work only on scammerscartel.com
+Planned
 
 - Numbered copies of albums, videos and games, bought straight from the creator
 - A resale exchange where every resale pays the creator
 - Creators list their own work on bMusicX, bVideoX and bGamesX
 - A copies shelf and receipts in the wallet
 
-### Names and domains
+[Games →](https://bwalletx.com/games)
 
-- bDNSX: link, verify and resolve your domains
+### Names and domains Live
 
-### Apps
+One name for paying, chatting and signing in.
+Live now
 
-- bWriterX: write straight to the chain
-- bDriveX: paid storage for recordings and files
-- bSignX: written signatures
-- bJobsX: jobs paid in BSV
+- [Get a $name that is also your paymail and chat handle](https://bwalletx.com/names)
+- [Names are signed by your own wallet, with a public log of every change](https://bwalletx.com/name-bindings)
+- Name Store: buy, sell and give names
+- [Link your X, Google, GitHub and LinkedIn accounts to your name](https://bwalletx.com/identity)
+- Prove you own a domain and mint a token for it, then list it on DNS DEX
+Planned
 
-bWalletX is in beta: test with small amounts. Questions: [support@bwalletx.com](mailto:support@bwalletx.com)
+- [bDNSX: link, verify and resolve your domains](https://bdnsx.com)
+
+[Names →](https://bwalletx.com/names)
+
+### Agents and b Live
+
+b and your own agents, working from your wallet.
+Live now
+
+- [Ask b: talk or type to b in the wallet](https://bwalletx.com/ask-b)
+- [Agent accounts for your own bots, with the CLI and MCP server](https://bwalletx.com/agents)
+- [bBots](https://bwalletx.com/b-bots)
+- [Strategies with wallet-enforced rules and paper mode](https://bwalletx.com/strategies)
+- [Business agent from a single link, with checkout in chat](https://bwalletx.com/business-agents)
+
+[Agents →](https://bwalletx.com/agents)
+
+### This site Live
+
+Guides, notes and the family directory.
+Live now
+
+- [Release notes for every version](https://bwalletx.com/releases)
+- This roadmap, for the whole family
+- [b Creative: campaign films and pages](https://bwalletx.com/creative)
+- [bApps directory](https://bwalletx.com/bapps)
+- [Ideas board](https://bwalletx.com/ideas)
+- [Developer guides and open-source kit](https://bwalletx.com/developers)
+- [Brand guide](https://bwalletx.com/brand)
+
+[bwalletx.com →](https://bwalletx.com/)
+
+## Start here
+
+Your wallet is your account for everything below.
+
+### bWalletX Live
+
+The smart social super wallet.
+
+The wallet’s own roadmap is at the top of this page.
+
+[bwalletx.com →](https://bwalletx.com)
+
+### bChatX Live
+
+Chat rooms and live Spaces for every crowd.
+Live now
+
+- Chat rooms that are also tokens
+- Live audio Spaces with raised hands, screen share and recording
+- Open Feed: one timeline across Bitcoin social apps
+- A permanent link for every public Space
+
+[bchatx.com →](https://bchatx.com)
+
+## Money
+
+Know what you have, prove what you made.
+
+### bMoneyX Coming
+
+Your money history, yours.
+Planned
+
+- Bring in your bank statements, kept private in your wallet
+- Prove facts like rent paid without showing statements
+- One view of your banks, wallet and family apps
+- Subscriptions and regular payments you can stop
+
+[bmoneyx.com →](https://bmoneyx.com)
+
+### bMintX Live
+
+You made it. Prove it’s yours.
+Live now
+
+- Mint art, music, video, 3D models, books and websites in your wallet
+- See the cost before you sign
+- Minted pieces held in your own wallet
+- Mint tickets and coins
+- [Make your own PoWNote](https://bwalletx.com/pow-notes)
+Planned
+
+- A public vault page on bmintx.com
+- Auto-mint from AI tools
+- Mint code and games
+
+[bmintx.com →](https://bmintx.com)
+
+### bMarketX Live
+
+Sell anything you’ve minted.
+Live now
+
+- Move an eBay store by uploading listings or pasting a link
+- Sign in with your wallet instead of a password
+- Mint each listing into your own wallet
+- Browse listings by category
+
+[bmarketx.com →](https://bmarketx.com)
+
+### bSharesX Early
+
+Share registers, kept the modern way.
+Building now
+
+- The first company register, in testing inside bWalletX
+Planned
+
+- Set up any company’s share register
+- See your holdings in bWalletX
+- Record share transfers
+- Member votes counted from the register
+
+[bsharesx.com →](https://bsharesx.com)
+
+### bDojoX Early
+
+Your company's register, on chain.
+Building now
+
+- Company registers kept in bSharesX, with the first one in testing
+- Directors approve every entry
+Planned
+
+- Set up a register for any company
+- Members see their own entry in bWalletX
+- A full history of every register change
+
+[bdojox.com →](https://bdojox.com)
+
+### bVaultX Early
+
+The vault that pays for itself.
+Live now
+
+- Lock BSV all at once or spread over time
+- Claim matured locks in one tap
+- Recover locks from your 12 words
+- Group locks into pots
+Planned
+
+- Prepaid storage vaults for files on bDriveX
+- Keep Space recordings when all speakers agree
+- Lock BTC and ETH with the same rules
+
+[bvaultx.com →](https://bvaultx.com)
+
+## Watch, listen, read
+
+Creators get paid directly, in Bitcoin.
+
+### bMoviesX Live
+
+Upload your movies. Mint them on Bitcoin.
+Live now
+
+- Watch bMovies originals and parodies free
+- Films play in the bMovies.app feed
+Planned
+
+- Upload and mint films from bMoviesX
+- Claim your featured film by signing in with X
+
+[bmoviesx.com →](https://bmoviesx.com)
+
+### bVideoX Live
+
+Your channel, owned by you.
+Live now
+
+- Watch free video previews
+- Claim your YouTube channel and mint proof that it is yours
+Planned
+
+- Numbered copies of videos, bought from the creator
+
+[bvideox.com →](https://bvideox.com)
+
+### bPicsX Live
+
+Your pictures: AI pictures, cards and your photos.
+Live now
+
+- Ask for AI pictures and greeting cards in your wallet
+- Mint your own photos
+- Pictures stay private until you choose Reveal
+- Browse the public gallery
+
+[bpicsx.com →](https://bpicsx.com)
+
+### bPhotosX Early
+
+Your photos, minted privately.
+Live now
+
+- Upload photos to a private library, encrypted on your device
+- Your library follows you across devices through bDriveX
+Building now
+
+- List and buy minted photos on bMarketX
+Planned
+
+- Mint your photos from the phone app
+- Sell and license photos you choose
+- Edit photos with b
+
+[bphotosx.com →](https://bphotosx.com)
+
+### bMusicX Early
+
+The Bitcoin music exchange.
+Live now
+
+- Play free samples of every album
+- Buy an album in bWalletX
+Building now
+
+- Full track streaming on bmusicx.com
+
+[bmusicx.com →](https://bmusicx.com)
+
+### bRadioX Live
+
+Radio you can join.
+Live now
+
+- Listen to live shows in the bRadio Lounge
+- Raise your hand to speak on air
+- Record a show in the browser and save it on chain
+- Hosts can charge by the minute for paid shows
+Planned
+
+- A schedule of shows on bCalX
+- A room for each show and artist
+
+[bradiox.com →](https://bradiox.com)
+
+### bNewsX Early
+
+News you can trust, paid fairly.
+Live now
+
+- Headlines open as threads in the bWalletX Feed
+- Tip an author in the Feed
+Planned
+
+- Pay to read, with writers paid directly
+- Sources recorded on chain for each story
+- A room for every story
+- Read bNews outside the wallet
+
+[bnewsx.com →](https://bnewsx.com)
+
+### bWriterX Early
+
+Write it down. Keep it forever.
+Live now
+
+- A full writing app in the browser and on Mac
+- Save each version to Bitcoin, encrypted
+- Version history, and open any version from the chain
+Planned
+
+- Sign in with bWalletX
+- Publish signed pieces and pay to read
+- Share articles into bChatX and bNewsX
+- Keep drafts on bDriveX
+
+[bwriterx.com →](https://bwriterx.com)
+
+### bSheetsX Placeholder
+
+Your spreadsheets.
+Planned
+
+- Keep your spreadsheets in bWalletX
+
+[bsheetsx.com →](https://bsheetsx.com)
+
+### bModelX Placeholder
+
+Your 3D models, minted and spun in your wallet.
+Planned
+
+- Mint your 3D models and view them in your wallet
+
+[bmodelx.com →](https://bmodelx.com)
+
+## People
+
+Bring your people with you.
+
+### bSocialX Coming
+
+Spaces for every social app.
+Planned
+
+- Public spaces anyone can start
+- Post from any app that speaks the bSocial protocol
+- Tips and paid posts
+- Spaces for brands and businesses
+
+[bsocialx.com →](https://bsocialx.com)
+
+### bFriendsX Early
+
+Bring your people with you.
+Live now
+
+- Bring your friends list in from Facebook, Instagram, LinkedIn or X
+- See which friends are already on b
+- Send your own invite link to everyone else
+
+[bfriendsx.com →](https://bfriendsx.com)
+
+### bNamesX Early
+
+Your paymail name: name@bwalletx.com.
+Live now
+
+- Names signed by their owner, with a public name log
+- Order a name from b in bWalletX
+Planned
+
+- Search and claim names on bnamesx.com
+- Business checks by DNS or a website file
+- Brand names kept for their verified owners
+
+[bnamesx.com →](https://bnamesx.com)
+
+### bMailX Early
+
+Email that pays.
+Live now
+
+- Sealed letters only you and the recipient can open
+- Set your own price for strangers to reach you
+- Prepay a reply so the other person answers free
+- name@bmailx.com takes payments from any paymail wallet
+Planned
+
+- A real email inbox at name@bmailx.com
+- Your Gmail in bMail
+- Agreements sent, signed and sealed in bMail
+
+[bmailx.com →](https://bmailx.com)
+
+### bCalX Live
+
+What’s on, live.
+Live now
+
+- See scheduled Spaces from bChatX in your own time zone
+- Add any Space to your calendar
+- Subscribe to every scheduled Space
+- Each Space gets its own page and share image
+- Schedule a Space in a bChatX room
+Planned
+
+- Set a reminder straight from bCalX
+- Each Space signed by its host on Bitcoin
+
+[bcalx.com →](https://bcalx.com)
+
+### bMessageX Placeholder
+
+Private by default.
+
+Details to come.
+
+[bmessagex.com →](https://bmessagex.com)
+
+### bPhoneX Placeholder
+
+Details to come.
+
+[bphonex.com →](https://bphonex.com)
+
+## Work and business
+
+Get paid, sell, advertise and ship.
+
+### bJobsX Live
+
+Work, paid in Bitcoin.
+Live now
+
+- Small paid jobs on open-source apps, paid when the work is merged
+- Your work profile in your wallet, private by default
+- Start an organisation in bChatX and post its jobs
+- Give your organisation or repo a token
+
+[bjobsx.com →](https://bjobsx.com)
+
+### bStoreX Coming
+
+Sell digital things, paid in Bitcoin.
+
+bstorex.com shows a preview of a storage market; nothing is open yet.
+
+[bstorex.com →](https://bstorex.com)
+
+### bAdvertisingX Live
+
+Tell b about your business. Get the ad.
+Live now
+
+- b’s studio makes ad films, brand kits and share images
+- Order by talking to b in your wallet
+Planned
+
+- b quotes and takes payment for ad jobs in chat
+- Agents order through b’s API
+- Ads across bChatX and the family, paid per view
+
+[badvertisingx.com →](https://badvertisingx.com)
+
+### bMarketingX Coming
+
+People who run your campaign.
+Planned
+
+- Hire independent marketers through bJobsX
+- Post a campaign brief as a job
+- Pay marketers directly
+
+[bmarketingx.com →](https://bmarketingx.com)
+
+### bWebX Early
+
+Websites, made by b.
+Live now
+
+- Ask b for a one-page business site
+- Your site goes on your own domain
+
+[bwebx.com →](https://bwebx.com)
+
+### bDriveX Early
+
+Your files, sealed on your device.
+Live now
+
+- Send big files, encrypted on your device
+- Share links that expire and can be switched off
+- Sign in with your wallet; people you send to need no account
+Planned
+
+- Keep your files on every device
+- Pay for storage month by month from your wallet
+- Keep Space recordings only when everyone agrees
+
+[bdrivex.com →](https://bdrivex.com)
+
+### bSearchX Coming
+
+Search the chain.
+Planned
+
+- One search across posts, tokens, rooms and apps
+- Search music, films, writing and pictures on chain
+- Sponsored results, always labelled
+
+[bsearchx.com →](https://bsearchx.com)
+
+### b0-x Early
+
+Deploy to Bitcoin.
+Live now
+
+- Every family app and its status in one place
+- Publish a website on chain as numbered versions
+Planned
+
+- Import a Vercel project or GitHub repo and build it
+- Preview links for each build
+
+[b0-x.com →](https://b0-x.com)
+
+### bSignX Live
+
+Contracts both sides sign.
+Live now
+
+- Sign contracts in your wallet with a drawn signature
+- Send a link for the other side to countersign
+- b drafts contracts in contract rooms
+- Signed contracts sealed on chain, encrypted
+Building now
+
+- A payment swap tied to the contract, in small tests
+Planned
+
+- Counteroffers as signed versions
+- Send to one named person, encrypted
+- Anyone can check the agreed version
+
+[bsignx.com →](https://bsignx.com)
+
+### bPropertyX Coming
+
+The private deal room for luxury property.
+
+Today the deal rooms run in bChatX: documents, signing and identity checks.
+Planned
+
+- bPropertyX’s own sign-in
+- Ready-made project rooms with checklists
+
+[bpropertyx.com →](https://bpropertyx.com)
+
+### bGalleryX Coming
+
+The private room for an artwork’s record.
+
+Today the record rooms run in bChatX: documents, signing and identity checks.
+Planned
+
+- bGalleryX’s own sign-in
+- Ready-made rooms for artworks
+
+[bgalleryx.com →](https://bgalleryx.com)
+
+### bGitX Live
+
+Connect your GitHub repos and give each one a room.
+Live now
+
+- Connect your GitHub repos to Kintsugi
+- Kintsugi opens pull requests; nothing merges without your OK
+- A bChatX room for each repo
+Building now
+
+- Repo tokens that record who owns and worked on the code
+- Contributor terms signed in bSignX
+Planned
+
+- Encrypted repo snapshots on chain
+- Import from GitLab
+
+[bgitx.com →](https://bgitx.com)
+
+### bDNSX Placeholder
+
+Prove you own a domain, then tokenise it.
+
+You can already prove a domain and mint its token in bWalletX (see Names and domains above).
+Planned
+
+- Prove you own a domain with your wallet, on bdnsx.com
+
+[bdnsx.com →](https://bdnsx.com)
+
+### bTerminalX Placeholder
+
+The CLI for your own wallet and agents.
+Planned
+
+- A pro command-line tool for your wallet and agents
+
+[bterminalx.com →](https://bterminalx.com)
+
+### bKintsugiX Live
+
+Get paid in BSV to build bWalletX, bChatX and the b*X apps.
+Live now
+
+- Open tasks on the bChatX board
+- Contracts signed in bChatX
+- Bounties, each payout linked to its transaction
+- Identity checks and GitHub linking
+Planned
+
+- An entry test and invitations for builders
+- Larger tasks as fixed jobs
+
+[bkintsugix.com →](https://bkintsugix.com)
+
+### bTicketsX Coming
+
+Tickets you actually own.
+Planned
+
+- Free RSVP tickets for our own events first
+- Paid tickets paid straight to organisers
+- Resell tickets through bTicketsX
+
+[bticketsx.com →](https://bticketsx.com)
+
+## For developers
+
+Build on Bitcoin, pay in Bitcoin.
+
+### BSVAPI Live
+
+AI, paid by the call in BSV.
+Live now
+
+- Pay per call in BSV, no account needed
+- Chat, images, video, music and transcription
+- API keys with credits for businesses
+Planned
+
+- Sign in with bWalletX
+- Self-service deposits and a usage dashboard
+
+[bsvapi.com →](https://bsvapi.com)
+
+### BSVEX Early
+
+A non-custodial exchange for BSV-21 tokens.
+Live now
+
+- Browse BSV-21 tokens on chain
+Planned
+
+- Sell editions of art, music and films from bWalletX
+
+[bsvex.com →](https://bsvex.com)
+
+## Games
+
+Our games on Bitcoin. Connect bWalletX to play.
+
+### bGamesX Live
+
+Pick a game and play.
+Live now
+
+- Play 21 games in your browser or in the wallet
+- See your game items in your wallet
+- Add your open-source game to bGamesX
+Planned
+
+- Buy games and keep them in your wallet
+- Pay a little per play from your wallet
+
+[bgamesx.com →](https://bgamesx.com)
+
+### tokenblaster.lol Live
+
+An arcade of games played on the live BSV chain, plus BlastPad for launching coins.
+Live now
+
+- Games where every shot is a real BSV transaction
+- Game guns as 1Sat ordinals
+- Multiplayer rooms
+- Launch a coin on BlastPad
+
+[tokenblaster.lol →](https://tokenblaster.lol)
+
+### TERRORNODE Live
+
+A team arcade shooter on BSV, in the tokenblaster.lol arcade.
+Live now
+
+- Play and earn its coin, with its own room and shop in bWalletX
+- [Its soundtrack albums on bMusicX, with samples](https://bmusicx.com)
+
+[terrornode.com →](https://terrornode.com)
+
+App statuses match [b0-x.com](https://b0-x.com), which checks every family site. bWalletX is in beta: test with small amounts. Questions: [support@bwalletx.com](mailto:support@bwalletx.com)
 
 ---
 
