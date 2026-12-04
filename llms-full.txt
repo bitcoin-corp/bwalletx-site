@@ -7829,7 +7829,16 @@ Each release ships to the Android APK, the Chrome extension and the web wallet. 
 
 [Download bWalletX](https://bwalletx.com/download)
 
-## 5.2.65 2026-11-27
+## 5.2.65 2026-12-04
+
+- Sites you connect can now ask to see your balance, read-only. The “See your balance” line starts unticked, so nothing is shared until you tick it.
+- A token’s issuer can now set its icon. The new picture shows in bWalletX, and the original stays on chain.
+- When someone sends you an offer in a room, the bar at the top says who it’s from, with Accept and Counter buttons.
+- In Chat, rooms anyone can join now sit apart from rooms for a token’s holders: All · Rooms · Holders · Companies.
+- Scam City’s BSV ATMs open the wallet’s own Get BSV sheet, a site’s Open wallet button can open bWalletX, and apps such as bsvarcade.com can sign you in after asking. A name held for an X account can be claimed only by that account, with Continue with X.
+- The iPhone App Store build of this version follows after Apple’s review. Android, Chrome and web have it now.
+
+## 5.2.64 2026-11-27
 
 - Security fix: a token’s ‘Issued by’ badge can no longer be faked. The wallet now accepts only an issuer statement in its one exact signed form.
 - Scammers Cartel’s fight keys can be used only by scammerscartel.com. No other site you’ve connected can sign with them.
