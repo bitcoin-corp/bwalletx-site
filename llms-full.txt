@@ -1,6 +1,6 @@
 # bWalletX: full site text
 
-Generated 2026-12-01 from https://bwalletx.com. Source pages are linked above each section.
+Generated 2026-12-04 from https://bwalletx.com. Source pages are linked above each section.
 
 ---
 
@@ -761,7 +761,8 @@ What’s on, live.bcalx.com →](https://bcalx.com)
 Get paid, sell, advertise and ship.
 
 [### bJobsXLive
-Work, paid in Bitcoin.bjobsx.com →](https://bjobsx.com)[### bStoreXEarly
+Work, paid in Bitcoin.bjobsx.com →](https://bjobsx.com)[### bSchoolXComing
+Learn to build businesses on Bitcoin, in rooms.bschoolx.com →](https://bschoolx.com)[### bStoreXEarly
 Sell digital things, paid in Bitcoin.bstorex.com →](https://bstorex.com)[### bAdvertisingXLive
 Tell b about your business. Get the ad.badvertisingx.com →](https://badvertisingx.com)[### bMarketingXEarly
 People who run your campaigns.bmarketingx.com →](https://bmarketingx.com)[### bWebXEarly
@@ -9261,7 +9262,7 @@ The wallet’s own roadmap is at the top of this page.
 Chat rooms and live Spaces for every crowd.
 Live now
 
-- Chat rooms that are also tokens
+- Chat rooms: invite people, mention them, share files
 - Live audio Spaces with raised hands, screen share and recording
 - Open Feed: one timeline across Bitcoin social apps
 - A permanent link for every public Space
@@ -15743,7 +15744,7 @@ The signing key is derived (BRC-42) from the wallet's root identity private key 
 
 These are gaps today. Plan around them.
 
-- No hosted sign-in or OAuth-style redirect. There is no bwalletx.com page you can send users to and get a callback from, and no hosted verify endpoint. You run the two routes yourself. bChat's own endpoints (`/api/bitsign/auth/bwallet/*` on bChatX) accept requests from their own pages only and are not a public API.
+- No hosted verify endpoint for the two-route flow. If you want a hosted redirect instead, use Sign in with bWalletX over OAuth 2.1 / OpenID Connect at auth.bwalletx.com (see [Sign in with bWalletX for any app](https://bwalletx.com/sign-in-button#oauth)). Otherwise you run the two routes yourself. bChat's own endpoints (`/api/bitsign/auth/bwallet/*` on bChatX) accept requests from their own pages only and are not a public API.
 
 - No user profile. You get the identity key and nothing else: no $handle, paymail, name or picture, and no proof linking the key to them.
 
@@ -16233,7 +16234,7 @@ AttributeValues
 
 `href`Just go to this link on click
 
-`authorize-url` ComingStart an OAuth sign-in at auth.bwalletx.com (see below)
+`authorize-url` LiveStart an OAuth sign-in at auth.bwalletx.com (see below)
 
 Events: `bwalletx-signin` on every click (call `preventDefault()` to run your own flow, such as phone pairing), `bwalletx-signed-in`, `bwalletx-not-found` and `bwalletx-error`. The button is a real `<button>` with a label for screen readers, a visible focus ring, and no motion when the user has asked for reduced motion.
 
@@ -16275,14 +16276,44 @@ No JavaScript at all? The package's `assets/snippet.html` is the gold button in 
 
 The code is MIT licensed. The names bWalletX and bWallet and the "b" mark are trademarks and are not covered by the MIT licence: you can use them unchanged to offer sign-in. Full rules: BRAND.md and TRADEMARKS.md in the package.
 
-## Sign in with bWalletX for any app (OAuth) Coming
+## Sign in with bWalletX for any app (OAuth) Live
 
-Today the button signs the user in to your own server: the wallet signs a one-time challenge and your server checks it. We're also building a standard OAuth / OpenID Connect provider at auth.bwalletx.com, so apps that already use "Sign in with Google" can add bWalletX the same way, with the user approving each app in their wallet. When it's live, the same button starts it:
+The button can also start a standard OAuth 2.1 / OpenID Connect sign-in at auth.bwalletx.com, the same way "Sign in with Google" works. Your app sends the user to `/authorize`. They tap Open bWalletX (phone), the web wallet or the Chrome extension, and approve your app on one sheet. Their wallet signs the request with their identity key. You get back a code, swap it for an `id_token`, and read their identity key and $name. There's no password, nothing is paid, and you run no sign-in routes of your own.
 
 ``<bwalletx-signin authorize-url="https://auth.bwalletx.com/authorize"
-client-id="your-client-id" redirect-uri="https://example.com/callback"></bwalletx-signin>``
+client-id="your-client-id" redirect-uri="https://example.com/callback"
+scope="openid profile"></bwalletx-signin>``
 
-Not live yet. The button already builds the request (authorization code with PKCE), so your markup won't need to change.
+On click, the button makes the PKCE verifier, `state` and `nonce`, keeps them in `sessionStorage` under `bwalletx:oauth`, and goes to `/authorize`. On your callback page:
+
+``const q = new URLSearchParams(location.search);
+const { verifier, state } = JSON.parse(sessionStorage.getItem('bwalletx:oauth') || '{}');
+if (q.get('state') !== state) throw new Error('state mismatch');
+const tokens = await (await fetch('https://auth.bwalletx.com/token', {
+method: 'POST',
+headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+body: new URLSearchParams({
+grant_type: 'authorization_code', code: q.get('code'),
+client_id: 'your-client-id', redirect_uri: 'https://example.com/callback',
+code_verifier: verifier,
+}),
+})).json();
+const me = await (await fetch('https://auth.bwalletx.com/userinfo', {
+headers: { Authorization: 'Bearer ' + tokens.access_token },
+})).json();
+// me.sub = identity key (use it as the user id), me.handle = "$alice", me.paymail``
+
+Scopes: `openid` (identity key), `profile` ($name and paymail), `bitsign` (bit-sign verified level). Tokens are ES256, last 10 minutes, and verify against `https://auth.bwalletx.com/.well-known/jwks.json`. Codes work once. Apps are on an allowlist for now: ask at [support@bwalletx.com](mailto:support@bwalletx.com). Try it locally with `client-id="local-dev"` and `redirect-uri="http://localhost:3000/callback"`.
+
+- Live The button builds the request (authorization code + PKCE S256)
+
+- Live auth.bwalletx.com server: discovery, `/authorize`, `/token`, `/userinfo` and JWKS
+
+- Live The approval sheet in bWalletX: phone, web wallet and Chrome extension (bWalletX 5.2.64)
+
+- Coming Self-serve app registration
+
+- Coming A QR code so your phone can approve a sign-in on a desktop
 
 Questions: [support@bwalletx.com](mailto:support@bwalletx.com) · More for developers: [Developers](https://bwalletx.com/developers) · [Sign in guide](https://bwalletx.com/connect)
 
@@ -22153,7 +22184,7 @@ The signing key is derived (BRC-42) from the wallet's root identity private key 
 
 These are gaps today. Plan around them.
 
-- **No hosted sign-in or OAuth-style redirect.** There is no bwalletx.com page you can send users to and get a callback from, and no hosted verify endpoint. You run the two routes yourself. bChat's own endpoints (`/api/bitsign/auth/bwallet/*` on bChatX) accept requests from their own pages only and are not a public API.
+- **No hosted verify endpoint for the two-route flow.** If you want a hosted redirect instead, use Sign in with bWalletX over OAuth 2.1 / OpenID Connect at auth.bwalletx.com (see https://bwalletx.com/sign-in-button#oauth). Otherwise you run the two routes yourself. bChat's own endpoints (`/api/bitsign/auth/bwallet/*` on bChatX) accept requests from their own pages only and are not a public API.
 - **No user profile.** You get the identity key and nothing else: no $handle, paymail, name or picture, and no proof linking the key to them.
 - **The relay is ours.** `relay.bwallet.space` accepts any https origin, but it is a single service run by The Bitcoin Corporation with no published uptime or rate-limit guarantees (it currently allows about 60 frames a minute per channel).
 - **No test wallet.** There is no testnet build or headless bWalletX for automated tests. To test your server, sign with `new ProtoWallet(PrivateKey.fromRandom()).createSignature(...)` using the same arguments; it makes exactly the signature bWalletX makes.
