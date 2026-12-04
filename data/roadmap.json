@@ -1,6 +1,6 @@
 {
  "_about": "The bWalletX family roadmap. scripts/gen-roadmap.py builds roadmap.html from this file plus b0-x.com/sites.json (source: bitcoin-corp/b0x-site, sites.json), which supplies each app's name, promise and audited stage. Items: stable ids, status live | building | planned (later exported as bJobsX testing and build jobs). Features only: no security work, bug fixes or reports.",
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "b0x_sites": "https://b0-x.com/sites.json",
  "app_statuses": [
   "live",
@@ -148,13 +148,13 @@
     {
      "id": "w-wallet.buy-swap",
      "status": "live",
-     "text": "Swap into BSV and buy BSV from the wallet",
+     "text": "Swap into BSV and buy BSV from the wallet (not available in the UK)",
      "href": "/buy"
     },
     {
      "id": "w-wallet.exchange",
      "status": "live",
-     "text": "Exchange: token pages with charts, swipe to buy, sell or chat",
+     "text": "Exchange: token pages with charts, swipe to buy, sell or chat (not available in the UK)",
      "href": "/exchange"
     },
     {
@@ -271,6 +271,21 @@
      "status": "live",
      "text": "Token rooms with live chat, in the wallet and on bChatX",
      "href": "/chat"
+    },
+    {
+     "id": "w-chat.public-and-holders",
+     "status": "building",
+     "text": "Every token has two rooms: a public room anyone can join, and a private room for its holders"
+    },
+    {
+     "id": "w-chat.e2ee-rooms",
+     "status": "building",
+     "text": "Private rooms end-to-end encrypted: only members can read them, not even us"
+    },
+    {
+     "id": "w-chat.own-ai",
+     "status": "planned",
+     "text": "In a private room, bring your own AI key or invite b"
     },
     {
      "id": "w-chat.spaces",

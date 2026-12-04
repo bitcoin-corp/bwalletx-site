@@ -9080,7 +9080,7 @@ Source: https://bwalletx.com/roadmap
 
 What bWalletX and every app in [its family](https://bwalletx.com/family) do today, what we are building now, and what is planned. No dates: things move to Live when they ship.
 
-Updated 1 December 2026. Every wallet release is on [Releases](https://bwalletx.com/releases).
+Updated 4 December 2026. Every wallet release is on [Releases](https://bwalletx.com/releases).
 
 - Live you can use it today
 - Early the site is up and the app is being built
@@ -9112,8 +9112,8 @@ Live now
 - Choose what sits on your home screen
 - [Restore old RelayX wallets and find their NFTs](https://bwalletx.com/migrate)
 - [NFTs: view, send, receive, full-screen viewer and 3D models](https://bwalletx.com/nfts)
-- [Swap into BSV and buy BSV from the wallet](https://bwalletx.com/buy)
-- [Exchange: token pages with charts, swipe to buy, sell or chat](https://bwalletx.com/exchange)
+- [Swap into BSV and buy BSV from the wallet (not available in the UK)](https://bwalletx.com/buy)
+- [Exchange: token pages with charts, swipe to buy, sell or chat (not available in the UK)](https://bwalletx.com/exchange)
 - [Launch your own coin with a holders’ room](https://bwalletx.com/launchpad)
 - [Airdrop tokens or BSV to every holder with one approval](https://bwalletx.com/airdrops)
 - Tokens show who issued them, with an ‘Issued by’ badge only the real issuer can get
@@ -9156,8 +9156,13 @@ Live now
 - Feed: posts from bChatX, CoinGeek, Hodlocker and RelayX, with tips
 - [Tip buttons on posts, tracks and rooms](https://bwalletx.com/tips)
 - [Address book with import and export, and finding friends who already use bWalletX](https://bwalletx.com/friends)
+Building now
+
+- Every token has two rooms: a public room anyone can join, and a private room for its holders
+- Private rooms end-to-end encrypted: only members can read them, not even us
 Planned
 
+- In a private room, bring your own AI key or invite b
 - Real email in bMail at bmailx.com
 - One Messages view for bMail and bChatX rooms
 - Paid Spaces that pay on-stage speakers directly
