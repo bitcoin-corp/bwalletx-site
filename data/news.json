@@ -1,6 +1,294 @@
 {
- "updated": "2026-10-31",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "date": "2026-12-04",
+   "title": "Subscriptions in bWalletX are set in dollars and paid from a pot",
+   "summary": "The pot balance is the most anyone can take. Pause or cancel any time.",
+   "url": "/subscriptions",
+   "x": "https://x.com/bWalletX/status/2128791425626026086",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "bWalletX 5.2.65: Your balance, only if you tick it · Issuers can set their token icon",
+   "summary": "Sites you connect can now ask to see your balance, read-only. A token’s issuer can now set its icon.",
+   "url": "/releases#v5.2.65",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Pots: set money aside inside your wallet for savings, bills or a pension",
+   "summary": "Standing orders and subscriptions pay from them.",
+   "url": "/pots",
+   "x": "https://x.com/bWalletX/status/2128429039970881731",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "bWalletX Desktop: your whole wallet on a big screen",
+   "summary": "Money, chat, Spaces and Agent b side by side.",
+   "url": "/desktop",
+   "x": "https://x.com/bWalletX/status/2127704263446966461",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Come check out bSpacesX.com",
+   "summary": "",
+   "url": "https://bspacesx.com/",
+   "x": "https://x.com/bWalletX/status/2126763216382644368",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "bWalletX 5.2.64: Issuer badges can’t be faked · Fight keys stay with one site",
+   "summary": "Security fix: a token’s ‘Issued by’ badge can no longer be faked. Scammers Cartel’s fight keys can be used only by scammerscartel.com.",
+   "url": "/releases#v5.2.64",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "bWalletX 5.2.63: One signature per document · Never pay twice for a seal",
+   "summary": "Sealing a document in a chat room now takes one signature and one payment, even if the app closes or loses its connection part-way. If the wallet can’t yet tell whether a seal was paid, it holds it and keeps checking instead of letting you pay again.",
+   "url": "/releases#v5.2.63",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "bWalletX 5.2.62: A payment gets its own sheet · Honest permission wording",
+   "summary": "A payment no longer gets bundled into another permission sheet that’s already open, and the sheet can’t switch to the cautious layout under your finger. Permission wording for your payment-history labels now says plainly what a site can see, and the wallet’s own labels (paymail, recovered coins and others) can’t be granted to sites.",
+   "url": "/releases#v5.2.62",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "bWalletX 5.2.61: Phone sign-in brings you back · Payments counted once",
+   "summary": "On your phone, ‘Sign in with bWalletX’ on websites now works and brings you back to the site signed in. Fixes a sync error where a payment that first failed and was later mined could be counted twice.",
+   "url": "/releases#v5.2.61",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "bWalletX 5.2.60: Sealing works again",
+   "summary": "Sealing documents on bchatx.com works again: Allow on the Seal sheet no longer says ‘You cancelled’.",
+   "url": "/releases#v5.2.60",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Use bWalletX in your browser",
+   "summary": "No install, keys stay in your browser, and it works on any computer.",
+   "url": "/web",
+   "x": "https://x.com/bWalletX/status/2123717996333912208",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "bWalletX 5.2.57: Photos hide your location · Approvals count once",
+   "summary": "Photos and videos you share in chat, or use as an avatar or cover, now have their location removed. When you let a site do something once, that approval now covers just that one request.",
+   "url": "/releases#v5.2.57",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Get bWalletX on Android, Chrome, web or iPhone",
+   "summary": "",
+   "url": "/download",
+   "x": "https://x.com/bWalletX/status/2122993222368518481",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "bWalletX is a BRC100 wallet",
+   "summary": "",
+   "url": "/brc100",
+   "x": "https://x.com/bWalletX/status/2123139062592880968",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-17",
+   "title": "bWalletX for Android: the BSV wallet for tokens, media and apps",
+   "summary": "Download the app.",
+   "url": "/android",
+   "x": "https://x.com/bWalletX/status/2122630834008043587",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-16",
+   "title": "bWalletX for Chrome and Brave",
+   "summary": "The full wallet in the side panel, and a wallet websites can connect to.",
+   "url": "/extension",
+   "x": "https://x.com/bWalletX/status/2122268444938690845",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-15",
+   "title": "bJobsX is live",
+   "summary": "",
+   "url": "https://bjobsx.com/",
+   "x": "https://x.com/bWalletX/status/2121977326078443532",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-14",
+   "title": "bWalletX 5.2.56: Same balance everywhere · Clearer site requests",
+   "summary": "Your phone, Chrome and the web wallet now agree on your balance, and payments that never went out come back on their own. When a site asks you to sign something, the sheet now says what it’s for, and requests that other services could accept as you ask you every time.",
+   "url": "/releases#v5.2.56",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Sign in to bWalletX with Gmail and get yourname.gmail@bwalletx.com",
+   "summary": "A verified name that is your paymail, your token and your chat room.",
+   "url": "/gmail",
+   "x": "https://x.com/bWalletX/status/2121181283107705142",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "bWalletX in one minute: a short tour of the BSV wallet for tokens, media and apps",
+   "summary": "",
+   "url": "/video",
+   "x": "https://x.com/bWalletX/status/2120456503647752628",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "bWalletX 5.2.54: Unsent payments come back · Stuck payments cleaned up",
+   "summary": "Store payments that can’t be sent (for example when the wallet’s backup can’t save) are now released straight away: nothing is paid and your balance comes back. Payments already stuck that way are cleaned up the next time you open the Store.",
+   "url": "/releases#v5.2.54",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "The bWallet Lounge: talk to the team and other bWallet people",
+   "summary": "Type /b and the $b assistant answers.",
+   "url": "/lounge",
+   "x": "https://x.com/bWalletX/status/2120094119720612211",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-09",
+   "title": "bWalletX 5.2.53: Your coins, better protected · Your $name stays yours",
+   "summary": "Stronger protection for the coins your wallet sets aside. Tighter checks whenever a $name is claimed, renamed or handed over.",
+   "url": "/releases#v5.2.53",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-09",
+   "title": "Give each AI its own bWalletX account and budget",
+   "summary": "Daily caps, Stop all, an activity log, and the CLI or MCP to drive it.",
+   "url": "/agents",
+   "x": "https://x.com/bWalletX/status/2119731729187364931",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-08",
+   "title": "\"WELCOME TO TERRORNODE\" did 9M live transactions on the BSV Blockchain",
+   "summary": "During the stress test on 31 October.",
+   "url": "https://x.com/bWalletX/status/2119443995822846219",
+   "x": "https://x.com/bWalletX/status/2119443995822846219",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-08",
+   "title": "Your friends, their tokens and their rooms",
+   "summary": "Hold a friend's token to get into their room, then message, call or pay them in one tap.",
+   "url": "/friends",
+   "x": "https://x.com/bWalletX/status/2119369342986977376",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-07",
+   "title": "bWalletX 5.2.52: A simpler chat bar · Unlock with Face ID",
+   "summary": "The chat bar is now one row. On your phone, Settings › Security has an “Unlock with Face ID” switch (fingerprint on Android).",
+   "url": "/releases#v5.2.52",
+   "x": "https://x.com/bWalletX/status/2119135156719976886",
+   "source": "release"
+  },
+  {
+   "date": "2026-11-07",
+   "title": "bWalletX 5.2.51: Sign on the card back · Much faster phone seals",
+   "summary": "Signing on your phone now opens straight to the pad on the back of your card. Signing and sealing on your phone is much faster.",
+   "url": "/releases#v5.2.51",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-07",
+   "title": "How we're building bWalletX, post by post: what worked, what broke, and what's not done",
+   "summary": "",
+   "url": "/blog",
+   "x": "https://x.com/bWalletX/status/2119006952424407145",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "bWalletX 5.2.50: Your location stays private",
+   "summary": "Privacy: photos and videos that still carry the place they were taken (GPS location data) can no longer be revealed, made public or posted to the feed.",
+   "url": "/releases#v5.2.50",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Everything bWalletX does, on one page",
+   "summary": "Tokens, names, rooms, calls, market, media and minting.",
+   "url": "/features",
+   "x": "https://x.com/bWalletX/status/2117919789809012855",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Upload and encrypt large files with your bWalletX keys and send them to other users bMail inbox",
+   "summary": "",
+   "url": "https://bdrivex.com/",
+   "x": "https://x.com/bWalletX/status/2117503462560899563",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "bWalletX on iPhone today: install the web app from Safari in under a minute",
+   "summary": "It makes you back up before you can receive money.",
+   "url": "/iphone",
+   "x": "https://x.com/bWalletX/status/2117557404845912116",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Built a BSV app?",
+   "summary": "Add it to the Apps screen in bWallet and bWalletX. Free, reviewed by a person.",
+   "url": "/apps/add",
+   "x": "https://x.com/bWalletX/status/2117195015550120171",
+   "source": "x-timeline"
+  },
+  {
+   "date": "2026-11-01",
+   "title": "bWalletX 5.2.49: bCredits in dollars · Spanish phrases restore",
+   "summary": "bCredits now show in dollars and cents ($ and ¢), the same currency b charges in. Recovery phrases in Spanish, and other languages with accented words, are now recognised when you restore your wallet.",
+   "url": "/releases#v5.2.49",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-11-01",
+   "title": "Add Connect with bWalletX to your site",
+   "summary": "One script, a standard BRC-100 wallet, no API keys.",
+   "url": "/developers",
+   "x": "https://x.com/bWalletX/status/2116832625914446247",
+   "source": "x-timeline"
+  },
   {
    "date": "2026-10-31",
    "title": "Airdrops: tokens straight to your holders",
