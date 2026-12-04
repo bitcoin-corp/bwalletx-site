@@ -3,6 +3,32 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Sign in with bWalletX on a phone (@bwalletx/connect 0.9.0): bWalletX sends the user back to this root as
+         /#bwx=ok&…. Take that out of the address bar before any other script (nav.js loads analytics) can read it,
+         load connect for this visit only, finish the pairing, then go back to the page the sign-in started on
+         (store, orderform and api pick it up from sessionStorage 'bwx:returned'). -->
+    <script>
+      (function () {
+        var h = location.hash;
+        if (!/(^#|&)bwx=ok(&|$)/.test(h)) return;
+        try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) { /* no history API */ }
+        var s = document.createElement('script');
+        s.src = 'https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.9.0/dist/bwalletx-connect.global.js';
+        s.integrity = 'sha384-ljVpAVRFkV0Eog6yjxI9c5nJKl0Ri9p77SuIPOohuhh6O1SygKqR1cprJ7kJfrK5';
+        s.crossOrigin = 'anonymous';
+        s.onload = function () {
+          var C = window.bWalletXConnect;
+          if (!C || !C.resumeReturnedPairing) return;
+          C.resumeReturnedPairing({ hash: h }).then(function (r) {
+            if (!r || !r.page || r.page === location.origin + location.pathname) return;
+            // The pairing is saved in this browser now; tell that page (this tab only) to pick it up with restorePairing().
+            try { sessionStorage.setItem('bwx:returned', r.page); } catch (e) { /* private mode: the page asks again */ }
+            location.replace(r.page);
+          }, function () { /* nothing to finish: stay on the home page */ });
+        };
+        document.head.appendChild(s);
+      })();
+    </script>
     <title>bWalletX: the smart social super wallet</title>
     <meta
       name="description"
@@ -18,15 +44,15 @@
       property="og:description"
       content="Lock BSV, pots, history, token rooms, games and the Exchange in one non-custodial BSV wallet."
     />
-    <meta property="og:image" content="https://bwalletx.com/og-home-v4.png" />
+    <meta property="og:image" content="https://bwalletx.com/og-home-v5.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="bWalletX: the wallet with your token, your payments and your rooms. A wallet card showing Lock BSV, a token room and a game." />
+    <meta property="og:image:alt" content="bWalletX: one wallet, your whole Bitcoin life. Live today: every device, one name with two addresses, rooms and Spaces with b, and bMail that pays you." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@bWalletX" />
     <meta name="twitter:title" content="bWalletX: the wallet with your token, your payments and your rooms" />
     <meta name="twitter:description" content="Lock BSV, pots, history, token rooms, games and the Exchange in one non-custodial BSV wallet." />
-    <meta name="twitter:image" content="https://bwalletx.com/og-home-v4.png" />
+    <meta name="twitter:image" content="https://bwalletx.com/og-home-v5.png" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -45,7 +71,7 @@
       .tile-tag.soon { background: transparent; color: var(--muted); border: 1px dashed var(--edge); }
     </style>
     <link rel="preload" as="image" href="/media/hero-poster.jpg" />
-      <!-- ld:start -->
+    <!-- ld:start -->
     <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -133,6 +159,56 @@
           <p class="vtext">Decorative background loop: a gold ring turning slowly on black. No information is shown in the video.</p>
         </video>
         <div class="hero-shade" aria-hidden="true"></div>
+        <style>
+.bacc-sticker{gap:0;width:clamp(170px,26vw,390px);transform:rotate(-5deg)}.bacc-sticker img{width:100%;height:auto;display:block}.bacc-sticker:hover{transform:rotate(-2deg) scale(1.04)}
+.bacc-sticker.measuring{transform:none!important;transition:none!important}
+@media (max-width:1180px){.bacc-sticker{width:max(330px,26vw)}}@media (max-width:700px){.bacc-sticker{width:min(46vw,190px)}}
+.hodl-sticker{transition:transform .2s cubic-bezier(.2,.8,.2,1),opacity .45s ease}
+.hodl-sticker{opacity:0;visibility:hidden;top:clamp(220px,27vh,270px)}@media (min-width:701px){.hodl-sticker{left:61%;right:auto}}
+html.stickers-ready .hodl-sticker:not(.is-off){opacity:1;visibility:visible}
+.hodl-sticker.is-off{visibility:hidden;transition:transform .45s ease,opacity .45s ease,visibility 0s .45s}
+.hodl-sticker.is-off{opacity:0;pointer-events:none;transform:rotate(-10deg) perspective(600px) rotateY(80deg) scale(.9)}.bacc-sticker.is-off{transform:rotate(-5deg) perspective(900px) rotateY(80deg) scale(.9)}
+@media (prefers-reduced-motion:reduce){.hodl-sticker,.hodl-sticker.is-off{transition:none}}
+</style><!-- hodl-sticker:start --><a class="hodl-sticker" href="/hodl-my-b/0" aria-label="New: Hodl my b, Edition 0, the whole story"><img class="hs-e" src="/media/emoji/1f37a.svg" alt="" width="96" height="96" /><span class="hs-tab"><span class="hs-t">Hodl my b</span><span class="hs-s">Edition 0</span></span></a><!-- hodl-sticker:end --><a class="hodl-sticker bacc-sticker is-off" href="/b/acc" aria-label="bAcc: Bitcoin accelerationist" aria-hidden="true" tabindex="-1"><img src="/media/bacc-sticker.svg" alt="" width="240" height="200" /></a><script>
+/* Hodl my b + bAcc stickers (owner, 28 Oct): share one spot, centred over the word "super", below the
+   "Identity" pill, a little low. Each falls back to the right-hand spot when centring would overlap the
+   wordmark/headline (phones). They alternate every 5.5s. */
+(function(){
+  var hs=document.querySelector('.hodl-sticker:not(.bacc-sticker)'); if(!hs) return; var bs=document.querySelector('.bacc-sticker');
+  function superInfo(){var w=document.createTreeWalker(document.querySelector('main')||document.body,NodeFilter.SHOW_TEXT),n;
+    while((n=w.nextNode())){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)) continue; var i=n.data.search(/super/i); if(i>=0){var r=document.createRange(); r.setStart(n,i); r.setEnd(n,i+5); return {r:r.getBoundingClientRect(),el:n.parentNode};}} return null;}
+  function idBottom(){var b=0; document.querySelectorAll('.topbar a, .topbar nav').forEach(function(a){if(a.offsetParent){var r=a.getBoundingClientRect(); if(r.height&&r.bottom<300) b=Math.max(b,r.bottom);}}); return b;}
+  function hit(a,b){return a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top;}
+  function placeOne(el){
+    el.style.left=''; el.style.right=''; el.style.top='';
+    var sp=superInfo(); if(!sp) return; var su=sp.r, idb=idBottom();
+    var par=(el.offsetParent||document.body).getBoundingClientRect();
+    var hr=el.getBoundingClientRect(), h=hr.height, w=hr.width;
+    var bad=[]; document.querySelectorAll('.hero h1, .hero h2, .hero .wordmark, .hero img').forEach(function(e){
+      if(e.closest('.hodl-sticker')) return; var rs; if(e.tagName==='IMG') rs=e.getClientRects(); else {var rg=document.createRange(); rg.selectNodeContents(e); rs=rg.getClientRects();}
+      for(var i=0;i<rs.length;i++) if(!(rs[i].top>=su.top-1&&rs[i].bottom<=su.bottom+1&&rs[i].left<=su.left&&rs[i].right>=su.right)) bad.push(rs[i]);});
+    var top=Math.max(idb+14, su.top-h-(el===bs?30:18));
+    var left=Math.min(Math.max((su.left+su.right)/2-w/2, 8), innerWidth-w-8);
+    var box={left:left,right:left+w,top:top,bottom:top+h};
+    var ok=box.top>idb&&box.bottom<=su.top&&bad.every(function(b){return !hit(box,b);});
+    if(ok){ el.style.top=Math.round(top-par.top)+'px'; el.style.left=Math.round(left-par.left)+'px'; el.style.right='auto'; return; }
+    var fb={left:hr.left,right:hr.right,top:top,bottom:top+h};
+    bad.forEach(function(b){ if(hit(fb,b)) { top=Math.max(idb+8, b.top-h-8); fb.top=top; fb.bottom=top+h; } });
+    el.style.top=Math.round(top-par.top)+'px';
+  }
+  function place(){ placeOne(hs); if(bs){ bs.classList.add('measuring'); placeOne(bs); bs.classList.remove('measuring'); } }
+  if(document.readyState!=='loading') place(); else document.addEventListener('DOMContentLoaded',place);
+  addEventListener('resize',place);
+  // Reveal only once fonts (which move "super") and images are in, so the sticker never jumps.
+  var reveal=function(){ place(); requestAnimationFrame(function(){ document.documentElement.classList.add('stickers-ready'); }); };
+  var fontsReady=document.fonts?document.fonts.ready:Promise.resolve();
+  var loaded=new Promise(function(r){ if(document.readyState==='complete') r(); else addEventListener('load',r); });
+  Promise.all([fontsReady,loaded]).then(reveal); setTimeout(reveal,3000);
+  if(bs){ var on=0; setInterval(function(){ if(document.hidden) return; on=1-on; var a=on?bs:hs, b=on?hs:bs;
+    b.classList.add('is-off'); b.setAttribute('aria-hidden','true'); b.tabIndex=-1;
+    a.classList.remove('is-off'); a.removeAttribute('aria-hidden'); a.removeAttribute('tabindex'); }, 5500); }
+})();
+</script>
         <div class="wrap hero-in">
           <img class="hero-logo" src="/logo.svg" alt="bWalletX logo" width="109" height="96" />
           <p class="wordmark">bWallet<span class="gold">X</span></p>
@@ -154,13 +230,13 @@
           <div class="cta-row">
             <a
               class="btn btn-store"
-              href="/download/bwalletx-android-5.2.25.apk"
+              href="/download/bwalletx-android-5.2.64.apk"
               download
-              ><span>Android · Download APK (beta)</span><small>v5.2.25 beta · sideload</small></a
+              ><span>Android · Download APK (beta)</span><small>v5.2.64 beta · sideload</small></a
             ><a class="btn btn-store btn-ghost" href="/iphone"
               ><span>iPhone · Web app</span><small>Install from Safari · no App Store</small></a
             ><a class="btn btn-store btn-ghost" href="/extension"
-              ><span>Chrome · Download extension</span><small>v5.2.25 beta · zip + install steps</small></a
+              ><span>Chrome · Download extension</span><small>v5.2.64 beta · zip + install steps</small></a
             >
           </div>
           <a class="watch-link" href="/video" data-explainer
@@ -182,10 +258,10 @@
                 Tap <strong>Download APK (beta)</strong>. If Android asks, allow your browser to install unknown apps
                 (Settings &rsaquo; Apps &rsaquo; your browser &rsaquo; Install unknown apps).
               </li>
-              <li>Open the downloaded <code>bwalletx-android-5.2.25.apk</code> and tap Install.</li>
+              <li>Open the downloaded <code>bwalletx-android-5.2.64.apk</code> and tap Install.</li>
               <li>
                 Optional but recommended: check the SHA-256 checksum matches<br /><code class="sha"
-                  >2105d442c1064672772dcf418bd5bceee0bec1b64da426ef1aa326e643a2d7ba</code
+                  >722cdf1cd2e91c87648a0bdc9f5bc50f4b0971ef7777ee93f4ee570c0aa72b32</code
                 >
               </li>
             </ol>
@@ -241,7 +317,7 @@
       <section class="bapps" id="today" aria-labelledby="today-h">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="eyebrow">Live in 5.2.25</p>
+            <p class="eyebrow">Live in 5.2.64</p>
             <h2 id="today-h">What you can do today.</h2>
             <p class="lede">Each one is in the current bWalletX beta. Tap for how it works.</p>
           </div>
@@ -253,7 +329,7 @@
             <a class="tile" href="/games"><span class="tile-tag live">Live</span><span class="tile-name">Games</span><span class="tile-verb">32 games on Bitcoin in bGames, inside the wallet.</span></a>
             <a class="tile" href="/chat"><span class="tile-tag live">Live</span><span class="tile-name">Token rooms &amp; chat</span><span class="tile-verb">Hold a token, join its room. Private messages and push alerts too.</span></a>
             <a class="tile" href="/live"><span class="tile-tag live">Live</span><span class="tile-name">Live</span><span class="tile-verb">Token rooms for your holders, and 1:1 voice and video calls.</span></a>
-            <a class="tile" href="/identity"><span class="tile-tag live">Live</span><span class="tile-name">Identity</span><span class="tile-verb">Private by default. Verify with bit-sign only when you need to.</span></a>
+            <a class="tile" href="/identity"><span class="tile-tag live">Live</span><span class="tile-name">Identity</span><span class="tile-verb">Private by default. Verify with bChatX only when you need to.</span></a>
             <a class="tile" href="/handles"><span class="tile-tag live">Live</span><span class="tile-name">Handles</span><span class="tile-verb">Your $handle is your paymail, your token and your room.</span></a>
             <a class="tile" href="/exchange"><span class="tile-tag live">Live</span><span class="tile-name">Exchange</span><span class="tile-verb">Tokens, NFTs and $HANDLE tokens wallet to wallet, plus the 3D market.</span></a>
             <a class="tile" href="/launchpad"><span class="tile-tag live">Live</span><span class="tile-name">Launchpad</span><span class="tile-verb">Buy and sell TokenBlaster coins from the Exchange.</span></a>
@@ -263,15 +339,15 @@
       <section class="bapps" id="next" aria-labelledby="next-h">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="eyebrow">Shipped in 5.1.85, and next</p>
-            <h2 id="next-h">Coming next.</h2>
-            <p class="lede">Three of these shipped in 5.1.85. Token locking is in development, not in the current release. No dates until it ships.</p>
+            <p class="eyebrow">Live in 5.2.64</p>
+            <h2 id="next-h">New in the wallet.</h2>
+            <p class="lede">All four are in the current bWalletX beta.</p>
           </div>
           <div class="tiles">
             <a class="tile" href="/airdrops"><span class="tile-tag live">Live</span><span class="tile-name">Airdrops inbox</span><span class="tile-verb">Tokens sent straight to holders, with Keep and Hide.</span></a>
             <a class="tile" href="/launchpad"><span class="tile-tag live">Live</span><span class="tile-name">Launch your own coin</span><span class="tile-verb">Token links and a launch button inside the wallet.</span></a>
             <a class="tile" href="/live"><span class="tile-tag live">Live</span><span class="tile-name">bSpaces and room charges</span><span class="tile-verb">Live audio and video Spaces in token rooms (not in the store edition), and per-message room charges.</span></a>
-            <a class="tile" href="/token-locking"><span class="tile-tag soon">Coming</span><span class="tile-name">Token locking</span><span class="tile-verb">Lock tokens the way Lock BSV locks BSV. Lock curves and templates for BSV are already live.</span></a>
+            <a class="tile" href="/token-locking"><span class="tile-tag live">Live</span><span class="tile-name">Token locking</span><span class="tile-verb">Lock BSV-21 tokens until a date, with an on-chain receipt you can verify.</span></a>
           </div>
         </div>
       </section>
@@ -463,7 +539,7 @@
         </video>
             </div>
             <div class="card mini-apps">
-              <span class="mini">bChat</span><span class="mini">bMovies</span><span class="mini">bMusic</span
+              <span class="mini">bChatX</span><span class="mini">bMovies</span><span class="mini">bMusic</span
               ><span class="mini">bMint</span><span class="mini">bWriter</span><span class="mini">Suite</span
               ><span class="mini">1Sat Market</span><span class="mini">1satsocial</span><span class="mini">Tempo</span>
             </div>
@@ -567,6 +643,32 @@
         </div>
       </section>
 
+      <section class="bapps" id="sites" aria-labelledby="sites-h">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Part of bWalletX</p>
+            <h2 id="sites-h">One wallet. Every site.</h2>
+            <p class="lede">Each of these sites runs on bWalletX. Sign in once with your wallet and they all work together.</p>
+          </div>
+          <div class="tiles">
+            <a class="tile" href="https://chat.bwalletx.com"><span class="tile-tag live">Live</span><span class="tile-name">bChatX</span><span class="tile-verb">Chat, token rooms and live Spaces. Sign in with bWalletX.</span></a>
+            <a class="tile" href="https://bmailx.com"><span class="tile-tag live">Live</span><span class="tile-name">bMailX</span><span class="tile-verb">Email that pays. Your name@bmailx.com comes with your bWalletX name.</span></a>
+            <a class="tile" href="https://bmessagex.com"><span class="tile-tag live">Live</span><span class="tile-name">bMessageX</span><span class="tile-verb">Channels and direct messages, Slack-style, on your bChatX rooms. Sign in with bWalletX.</span></a>
+            <a class="tile" href="https://bradiox.com"><span class="tile-tag live">Live</span><span class="tile-name">bRadioX</span><span class="tile-verb">Live shows in the bRadio Lounge. Raise your hand to speak.</span></a>
+            <a class="tile" href="https://bcalx.com"><span class="tile-tag live">Live</span><span class="tile-name">bCalX</span><span class="tile-verb">The calendar of live Spaces. Add one to your calendar in a tap.</span></a>
+            <a class="tile" href="https://bjobsx.com"><span class="tile-tag live">Live</span><span class="tile-name">bJobsX</span><span class="tile-verb">Work paid in Bitcoin, person to person. Your $name already takes payments.</span></a>
+            <a class="tile" href="https://bnewsx.com"><span class="tile-tag live">Live</span><span class="tile-name">bNewsX</span><span class="tile-verb">The news market. Headlines you discuss on chain in the bWalletX Feed.</span></a>
+            <a class="tile" href="https://bmusicx.com"><span class="tile-tag live">Live</span><span class="tile-name">bMusicX</span><span class="tile-verb">Stream music by the second; every second pays the artist.</span></a>
+            <a class="tile" href="https://bstorex.com"><span class="tile-tag live">Live</span><span class="tile-name">bStoreX</span><span class="tile-verb">The Store on the web. Themes and emoji themes, $1 each, paid in Bitcoin.</span></a>
+            <a class="tile" href="https://bmintx.com/flick-off"><span class="tile-tag live">Live</span><span class="tile-name">bMintX</span><span class="tile-verb">FLICK OFF: bring your X timeline and YouTube channel onto Bitcoin, priced at cost.</span></a>
+            <a class="tile" href="https://bvideox.com"><span class="tile-tag live">Live</span><span class="tile-name">bVideoX</span><span class="tile-verb">Your YouTube channel, owned by you. Every video keeps its original date.</span></a>
+            <a class="tile" href="https://bfriendsx.com"><span class="tile-tag soon">Coming</span><span class="tile-name">bFriendsX</span><span class="tile-verb">Bring your people with you: your friends graph, owned by your wallet.</span></a>
+            <a class="tile" href="https://bdojox.com"><span class="tile-tag live">Live</span><span class="tile-name">bDojoX</span><span class="tile-verb">A launchpad for startups on chain: form your company and raise in BSV.</span></a>
+            <a class="tile" href="https://bdrivex.com"><span class="tile-tag soon">Coming</span><span class="tile-name">bDriveX</span><span class="tile-verb">Send and keep any file, sealed on your device.</span></a>
+            <a class="tile" href="https://bwalletx.com/b-family#bsearchx"><span class="tile-tag soon">Coming</span><span class="tile-name">bSearchX</span><span class="tile-verb">Search the chain: fast search across posts, apps and tokens.</span></a>
+          </div>
+        </div>
+      </section>
       <section class="bapps" aria-labelledby="bapps-h">
         <div class="wrap">
           <div class="section-head reveal">
@@ -575,15 +677,15 @@
             <p class="lede">Bitcoin apps from The Bitcoin Corporation. Open any of them in your browser today. <a href="/bapps">See every bApp &rarr;</a></p>
           </div>
           <div class="tiles">
-            <a class="tile" href="https://www.bitcoinchat.online" target="_blank" rel="noopener"
+            <a class="tile" href="https://chat.bwalletx.com" target="_blank" rel="noopener"
               ><img
                 class="tile-mark tile-img"
-                src="https://www.bitcoinchat.online/bchat-apple-touch-icon.png"
+                src="https://www.bit-sign.online/bchat-apple-touch-icon.png"
                 alt=""
                 width="40"
                 height="40"
                 loading="lazy"
-              /><span class="tile-name">bChat</span><span class="tile-verb">Chat with keys, not accounts</span></a
+              /><span class="tile-name">bChatX</span><span class="tile-verb">Chat with keys, not accounts</span></a
             >
             <a class="tile" href="https://www.bmovies.app" target="_blank" rel="noopener"
               ><img
@@ -845,9 +947,9 @@
                   <circle cx="9" cy="12" r="2.2" />
                   <path d="M14 10h4M14 14h3" /></svg
               ></span>
-              <h3>KYC via bit-sign</h3>
+              <h3>KYC via bChatX</h3>
               <p>
-                Verify once with bit-sign, powered by Veriff. You get a private certificate that lives in your wallet.
+                Verify once with bChatX, powered by Veriff. You get a private certificate that lives in your wallet.
               </p>
             </article>
             <article class="card sec reveal">
@@ -900,13 +1002,13 @@
           <div class="cta-row center">
             <a
               class="btn btn-store"
-              href="/download/bwalletx-android-5.2.25.apk"
+              href="/download/bwalletx-android-5.2.64.apk"
               download
-              ><span>Android · Download APK (beta)</span><small>v5.2.25 beta · sideload</small></a
+              ><span>Android · Download APK (beta)</span><small>v5.2.64 beta · sideload</small></a
             ><a class="btn btn-store btn-ghost" href="/iphone"
               ><span>iPhone · Web app</span><small>Install from Safari · no App Store</small></a
             ><a class="btn btn-store btn-ghost" href="/extension"
-              ><span>Chrome · Download extension</span><small>v5.2.25 beta · zip + install steps</small></a
+              ><span>Chrome · Download extension</span><small>v5.2.64 beta · zip + install steps</small></a
             >
           </div>
           <div class="store-badges center" aria-label="bWallet in the app stores">
@@ -925,11 +1027,11 @@
       <div class="wrap foot-in">
         <a class="brand" href="/"><img src="/logo.svg" alt="" width="27" height="24" /><span>bWallet<span class="gold">X</span></span></a>
         <p>
-          By The Bitcoin Corporation Ltd. Based on the open-source
+          By The Bitcoin Corporation Ltd (company no. 16735102, registered in England &amp; Wales). Based on the open-source
           <a href="https://github.com/yours-org/yours-wallet" rel="noopener">Yours Wallet</a> (MIT); not affiliated with
           or endorsed by its authors.
         </p>
-        <p><a href="https://x.com/bWalletX" target="_blank" rel="noopener">@bWalletX on X</a> · <a href="https://bwalletx.com/twetch" target="_blank" rel="noopener">Twetch</a> · <a href="/privacy.html">Privacy policy</a></p>
+        <p><a href="https://x.com/bWalletX" target="_blank" rel="noopener">@bWalletX on X</a> · <a href="https://bwalletx.com/twetch" target="_blank" rel="noopener">Twetch</a> · <a href="https://chat.bwalletx.com/u/bwalletx" target="_blank" rel="noopener">bChatX</a> · <a href="/privacy.html">Privacy policy</a> · <a href="/b-Aware">Report a security issue</a></p>
       </div>
     </footer>
     <dialog class="vbox" id="explainer" aria-label="bWalletX explainer video">

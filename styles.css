@@ -1136,10 +1136,9 @@ a.btn-store {
   .topbar nav[aria-label='Pages'] {
     order: 3;
     width: 100%;
-    gap: 18px;
-    overflow-x: auto;
+    flex-wrap: wrap;
+    gap: 6px 18px;
     padding-bottom: 6px;
-    scrollbar-width: none;
   }
   .topbar nav[aria-label='Pages'] a {
     white-space: nowrap;
@@ -1153,10 +1152,9 @@ a.btn-store {
 }
 .section-nav .wrap {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
 }
 .section-nav a {
   color: #c9c9c4;
@@ -1177,6 +1175,10 @@ a.btn-store {
 @media (max-width: 859px) {
   .section-nav .wrap {
     justify-content: flex-start;
+  }
+  .section-nav a {
+    padding: 4px 10px;
+    font-size: 0.78rem;
   }
 }
 .topbar nav.section-nav {
@@ -1473,3 +1475,30 @@ body {
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+/* Hodl my b sticker on the home hero. Text comes from STICKER in scripts/hodl-my-b.py. */
+.hodl-sticker{position:absolute;z-index:3;top:clamp(140px,18vh,200px);right:clamp(16px,6vw,96px);width:clamp(112px,11vw,150px);display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;transform:rotate(-10deg);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.hodl-sticker .hs-e{width:100%;height:auto;filter:drop-shadow(0 0 0 #fff) drop-shadow(3px 0 0 #fbf6e9) drop-shadow(-3px 0 0 #fbf6e9) drop-shadow(0 3px 0 #fbf6e9) drop-shadow(0 -3px 0 #fbf6e9) drop-shadow(0 14px 22px rgba(0,0,0,.55))}
+.hodl-sticker .hs-tab{display:flex;flex-direction:column;align-items:center;gap:3px;background:linear-gradient(180deg,#ffe58a,#ffd24d 55%,#f5b800);color:#111;border-radius:10px;padding:6px 10px 7px;box-shadow:0 8px 20px -6px rgba(245,184,0,.6)}
+.hodl-sticker:hover{transform:rotate(-4deg) scale(1.06)}
+.hodl-sticker:focus-visible{outline:2px solid #ffd24d;outline-offset:6px;border-radius:12px}
+.hodl-sticker .hs-t{font:700 clamp(14px,1.4vw,17px)/1 'Space Grotesk',sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.hodl-sticker .hs-s{font:600 10px/1 var(--mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase}
+@media (max-width:640px){.hodl-sticker{top:140px;right:12px;width:92px}.hodl-sticker .hs-t{font-size:13px}}
+@media (prefers-reduced-motion:reduce){.hodl-sticker{transition:none}.hodl-sticker:hover{transform:rotate(-10deg)}}
+
+/* Android testers wanted box (download, android, testers) */
+.testers-box { margin: 28px 0; padding: 22px 20px; border-radius: 18px; background: #101114; border: 1px solid #F5B80088; max-width: 40em; }
+.testers-box h2 { margin: 0 0 8px; font-size: clamp(1.25rem, 4vw, 1.6rem); line-height: 1.25; }
+.testers-box p { margin: 0 0 12px; color: #c9ccd2; }
+.testers-box ol { margin: 0 0 16px; padding-left: 1.4em; line-height: 1.6; background: none; border: 0; }
+.testers-box li { margin: 6px 0; }
+.pay-list { list-style: none; padding: 0; margin: 0 0 16px; }
+.pay-list li { padding: 8px 0; border-bottom: 1px solid #ffffff14; }
+.pay-list .pay-when { color: #9a9ea6; display: inline-block; min-width: 4.5em; }
+.testers-box .tb-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 12px; }
+.testers-box .tb-row .btn { text-decoration: none; text-align: center; flex: 1 1 200px; display: inline-flex; justify-content: center; }
+.testers-box .tb-note { font-size: 0.85rem; color: #8a8a86; margin: 0; }
+.testers-box .tb-row .btn { font: 600 1rem var(--hf); padding: 14px 22px; border-radius: 16px; }
+.testers-iphone { font-size: 0.9rem; color: #8a8a86; margin: -12px 0 28px; }
+.t a[href*="play.google.com"] { overflow-wrap: anywhere; }

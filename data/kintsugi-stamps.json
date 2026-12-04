@@ -1,0 +1,1226 @@
+[
+ {
+  "contract_id": "KS-2026-0001",
+  "txid": "fb9b36f2840fdb3e7f2509e9e343592d455c8e70f8355eb77e03deb5219bdf44"
+ },
+ {
+  "contract_id": "KS-2026-0002",
+  "txid": "87a59f2d1f8ae5d43af69bc4eadbea1873c475d0d830dfaac9c9a85a15aeb502"
+ },
+ {
+  "contract_id": "KS-2026-0003",
+  "txid": "a45a8bf86fe3a9d56b02da2b07574808f95ab6e7960c2b95db9778db7f5f0a94"
+ },
+ {
+  "contract_id": "KS-2026-0004",
+  "txid": "87857239e721442c8f60fa4d5dc75217a871136ce38e01e3883124f92c72ebbf"
+ },
+ {
+  "contract_id": "KS-2026-0005",
+  "txid": "75a722b5bf38b1aeab9965bd6484f2f51d459b26ae516f6c5ba0c4e7e9da6763"
+ },
+ {
+  "contract_id": "KS-2026-0006",
+  "txid": "98769c7317a4d89ec277a1c48f3e0828baf6730560671de55de5cfe1ba1cd3c2"
+ },
+ {
+  "contract_id": "KS-2026-0007",
+  "txid": "d7cc6f3734d0ec691940a2fc621feb295e406e3c54c7e82e22dded07ddd1f1cd"
+ },
+ {
+  "contract_id": "KS-2026-0008",
+  "txid": "50016b6c723ccd773367834e8f12c2ae8ca1f92784e6f4d7584b45e03e7dab1d"
+ },
+ {
+  "contract_id": "KS-2026-0009",
+  "txid": "510804de5d7670f518ba755a46ff5944726d241a47f0c1311c2d34b409956dd9"
+ },
+ {
+  "contract_id": "KS-2026-0010",
+  "txid": "36ac1ceedc24d3e0a5cc3173ae1862074ba7b2bbaff4d9ccfddc7cdbc36e2b78"
+ },
+ {
+  "contract_id": "KS-2026-0011",
+  "txid": "535a5a59f791c563ff48425f7dab52097e912ca8566da9aca44c5f37a8e3465a"
+ },
+ {
+  "contract_id": "KS-2026-0012",
+  "txid": "a5df4271b521f782894e78007fd391c8bd1c61413d0b11739589631871c348ee"
+ },
+ {
+  "contract_id": "KS-2026-0013",
+  "txid": "b5ce3817c51ad89a283932552a3aacf9348359fdfaf36b05f0033e5d16ec6656"
+ },
+ {
+  "contract_id": "KS-2026-0014",
+  "txid": "b6bf54ff15f23ddd2123dbd7cdc68890cf50fc285ed76107b1b1e7fdb8169a08"
+ },
+ {
+  "contract_id": "KS-2026-0015",
+  "txid": "e2506935a3f8fc73f49f684af0680d553df50e375b94cbd2585fab180527bbcd"
+ },
+ {
+  "contract_id": "KS-2026-0016",
+  "txid": "68d840e141b8b3bc915c3bb87c1ca18a9fdbac8cf88673f19505527a6bc49d76"
+ },
+ {
+  "contract_id": "KS-2026-0017",
+  "txid": "fa14f9922f396018cda01fdb8a65699bdc6d424ae21dea268bb018995131a5b2"
+ },
+ {
+  "contract_id": "KS-2026-0018",
+  "txid": "a3cd613738a1aa76ba3f982245f68026694850e6c5985c1563b9efe8698dcd60"
+ },
+ {
+  "contract_id": "KS-2026-0019",
+  "txid": "bf3cf4f5d3adea3fdc803d9a10bb504361e3ebf5bdbe3c3c31fca493a3214939"
+ },
+ {
+  "contract_id": "KS-2026-0020",
+  "txid": "6cc573aa758d09dd33e24445b9b7bdffa9a7d43428718ae1dd73a82af718da61"
+ },
+ {
+  "contract_id": "KS-2026-0021",
+  "txid": "13108076bb2b9895978dcfc4164424e831cfce0e1513a15022af8ca014b96a19"
+ },
+ {
+  "contract_id": "KS-2026-0022",
+  "txid": "b4bf83eb925c2e2570b8acf5b2358141eb802b994b0adcbd8c1ce95a8113645f"
+ },
+ {
+  "contract_id": "KS-2026-0023",
+  "txid": "e0ac2a389fca8f4fe6208325039298178066004d726f0324c647f4e169298144"
+ },
+ {
+  "contract_id": "KS-2026-0024",
+  "txid": "9991de003a277908d80a4b8c69640ef4eab154eed42beeb8899afe11447926bc"
+ },
+ {
+  "contract_id": "KS-2026-0025",
+  "txid": "8023b397c360b5962754394ac48ac6f88c21185f1c751410dd29cf9ae127b603"
+ },
+ {
+  "contract_id": "KS-2026-0026",
+  "txid": "119c99876019f27a75204d9d4154f8008cd8543f9d70cdf1e383551833dcfbd1"
+ },
+ {
+  "contract_id": "KS-2026-0027",
+  "txid": "988e5ec91087d8a70f92757582953538ab8b19ac999e40cac5abe1d232c03655"
+ },
+ {
+  "contract_id": "KS-2026-0028",
+  "txid": "34a68ac4a6903abece8069b758aa0f3704aa06dc1c4986c2c883a251fa404086"
+ },
+ {
+  "contract_id": "KS-2026-0029",
+  "txid": "d4d5f630352cd42633d4fe872df7cd55d63dcb3e5ceadcc376932ba54d375d07"
+ },
+ {
+  "contract_id": "KS-2026-0030",
+  "txid": "2ef5c897c27f6728bd71d4eb3c4a75166552b9f3be58f4fa5047adc1378eae81"
+ },
+ {
+  "contract_id": "KS-2026-0031",
+  "txid": "9d7e7b141702fcd0720b4115d30922dfd989c796e0bb7336c4a629aac14f2f88"
+ },
+ {
+  "contract_id": "KS-2026-0032",
+  "txid": "8f9c23030a70398eaaba64c91857f52d3857b2a802f4b0f3b0e41ba959dc72b8"
+ },
+ {
+  "contract_id": "KS-2026-0033",
+  "txid": "a756512e554bdb2587ba157d4b6949a4dcf2e7250e891f56a2a0d7c8792cd94e"
+ },
+ {
+  "contract_id": "KS-2026-0034",
+  "txid": "5a9c4c02f08b2a0d3b5c7d4e06dcbb419e2f9e4464747e44423c919103035943"
+ },
+ {
+  "contract_id": "KS-2026-0035",
+  "txid": "4df763fb62fc69d45a82f02d5c87e92cb95332c90e567d01afca0bc76494068f"
+ },
+ {
+  "contract_id": "KS-2026-0036",
+  "txid": "7f8f82f9a6271798feff77ed61df821c854de19fbbaa0f003e75ceaf1c8d1d02"
+ },
+ {
+  "contract_id": "KS-2026-0037",
+  "txid": "4e65b775faaefeab44ae06308dfd7fa3f4cb848778e14d6d56d00cb925a90941"
+ },
+ {
+  "contract_id": "KS-2026-0038",
+  "txid": "c8f860eae65b3961c89c775b3566c6f9105a346df56ae7ca2e8628d27aad5e76"
+ },
+ {
+  "contract_id": "KS-2026-0039",
+  "txid": "7f3ed17f09fbb212cd0530de8d1360c8f9ce435c5f82c7a686ac7d15e860d207"
+ },
+ {
+  "contract_id": "KS-2026-0040",
+  "txid": "34677584a974ce58075d9eb9e4552aa04e7d422a421dc7cc4de6b70b3f779051"
+ },
+ {
+  "contract_id": "KS-2026-0041",
+  "txid": "2a537c38568e16eb1f0041b1a652184a6b8ee7485cbd2fb6fdc0afd79ea4e86f"
+ },
+ {
+  "contract_id": "KS-2026-0042",
+  "txid": "88e6772bd7d4f7d30ff8efaad21cd86205cea4df78af6aa789ddd48107278ee4"
+ },
+ {
+  "contract_id": "KS-2026-0043",
+  "txid": "6161a91019e0d62ad49d01ceec6b4e0e9c48c449792d7d357ed7639fa893375b"
+ },
+ {
+  "contract_id": "KS-2026-0044",
+  "txid": "668f218f290c1b95aa4b71ea30e7264b5d75db4991f9f03f36c889b962f40fbd"
+ },
+ {
+  "contract_id": "KS-2026-0045",
+  "txid": "2ca4d4ff55c80605d39124b2e62aa3403182a83e3ad92aa6855941537737c2b4"
+ },
+ {
+  "contract_id": "KS-2026-0046",
+  "txid": "750855bfb841434bd4f3773139a8bb2ebc9e3b85f848b7d20053858fe93931d6"
+ },
+ {
+  "contract_id": "KS-2026-0047",
+  "txid": "ae696592b26e233537133d11d8734cc2443baf4d99853104a7412113d17b1e49"
+ },
+ {
+  "contract_id": "KS-2026-0048",
+  "txid": "4146e7e3eb90280092df75e57ad36da2434caf47657a90b9b3aa7374a0f10afa"
+ },
+ {
+  "contract_id": "KS-2026-0049",
+  "txid": "072ccbd886f50f6af75a26ab153bdd396e92fdbe114de9d3bc74238c12340a4e"
+ },
+ {
+  "contract_id": "KS-2026-0050",
+  "txid": "4dd98ca3039551b9660164c84ea05e18e85fe92de53408806c6c66b72021dd15"
+ },
+ {
+  "contract_id": "KS-2026-0051",
+  "txid": "0136d08556cf6f730e723a6a1bc406b5faf67fc5d7973f219cfb62cc0b55c274"
+ },
+ {
+  "contract_id": "KS-2026-0052",
+  "txid": "c28c315966c43ee74cefa9a797707304a2c33596f62d11f6bd5eced3596ce488"
+ },
+ {
+  "contract_id": "KS-2026-0053",
+  "txid": "deede31808697c1d9b436afacfe59f6751e806a59770079021b1b0f206dd031c"
+ },
+ {
+  "contract_id": "KS-2026-0054",
+  "txid": "7c92bdb43401663a8b6a51b24f9a0bf772530a6a7d67f38ffb61cb571215de5c"
+ },
+ {
+  "contract_id": "KS-2026-0055",
+  "txid": "f6e11b1874baecabd6e2cffa6f9fdcbc0b9bc5560abb788a47aa5770af0fe2c0"
+ },
+ {
+  "contract_id": "KS-2026-0056",
+  "txid": "70325fd86eb3c3c3a8bf0167e3f998cd8a3d13a512cc1086ca6e84a02c868380"
+ },
+ {
+  "contract_id": "KS-2026-0057",
+  "txid": "752d65482000cf36ede471f57843dd1cd4f75983510848a26db3ef019d5fcf4b"
+ },
+ {
+  "contract_id": "KS-2026-0058",
+  "txid": "c17f3c0a0dbb1d909b182f7a3f11469fe5cf130e1537c6e82ea8f762b8dc13fc"
+ },
+ {
+  "contract_id": "KS-2026-0059",
+  "txid": "82be2c8c4441f72691b3543568033cf3082a70c9d928e679f64c2b170770890f"
+ },
+ {
+  "contract_id": "KS-2026-0060",
+  "txid": "52a8fd8588cc5049d3d1189d0c946f0dd90721b3c16473ccbfde2490658a653f"
+ },
+ {
+  "contract_id": "KS-2026-0061",
+  "txid": "740637152c4b57acf43ca507dac4f2dbb3eac1801b5af12389dd2f430f9726fb"
+ },
+ {
+  "contract_id": "KS-2026-0062",
+  "txid": "daa8e634bf24f7594fc03fe83acb009fbb8bdcce7c8ade223d3ec676101a2f66"
+ },
+ {
+  "contract_id": "KS-2026-0063",
+  "txid": "5149d9413e93348ba0dfdc6a34589ead0b67391fd5b6c3f99df95ea92cf8c6bc"
+ },
+ {
+  "contract_id": "KS-2026-0064",
+  "txid": "4bbecca504bb96e6e089558168b931f4995e16dd9a059798fb76a3c8556e8a11"
+ },
+ {
+  "contract_id": "KS-2026-0065",
+  "txid": "fcfd217962d4eced599077b68a41eb20f519c26a5efca602d1bffec628a064ee"
+ },
+ {
+  "contract_id": "KS-2026-0066",
+  "txid": "9f9e0249ba36868116368775946b90433e1b5d590b994faabfd34e197cfcc94f"
+ },
+ {
+  "contract_id": "KS-2026-0067",
+  "txid": "3f0f8f8e29683904d38c0faa0a7ee45701e6e318f565b10a60ba1600a240116f"
+ },
+ {
+  "contract_id": "KS-2026-0068",
+  "txid": "0d2addd2afb6839007d582b54d73e896aa3d1f68ae6c423c165ebc535b288e3a"
+ },
+ {
+  "contract_id": "KS-2026-0069",
+  "txid": "e494d301abcc8e0366f4e42383af8059ff4d0fc2c796f80f0e3f275f1cc0b9a5"
+ },
+ {
+  "contract_id": "KS-2026-0070",
+  "txid": "f7786b454eab75c3a4cb27827ef33a4a51ecc56ffd034cc33956c65d5c71f7b9"
+ },
+ {
+  "contract_id": "KS-2026-0071",
+  "txid": "d007bf71f081c8ce5a05278aed9d38bf622e11c76fb0b3a927730fabfa1b1e2d"
+ },
+ {
+  "contract_id": "KS-2026-0072",
+  "txid": "178b0d3dea7ee0225049022adaef4b0b3a7cf8f4ec0b830284369907facb8ff5"
+ },
+ {
+  "contract_id": "KS-2026-0073",
+  "txid": "4247ab6a9c996f049d22d369089f8a10cf0aa3c6e478fe79a2d92d600a0ce89c"
+ },
+ {
+  "contract_id": "KS-2026-0074",
+  "txid": "8236698864bd71efa059b20f37cd438e280802e516a7a8e5a11a0e2ca86369d5"
+ },
+ {
+  "contract_id": "KS-2026-0075",
+  "txid": "73bab5c07a934a81fb872aabaa01844e35d096d838185f06e9f1f6d85cb91cdb"
+ },
+ {
+  "contract_id": "KS-2026-0076",
+  "txid": "542516b204edfa89d828920e7207703f608f0250943a12b3b4487a37adc6372c"
+ },
+ {
+  "contract_id": "KS-2026-0077",
+  "txid": "497a7e0853a3624c9f0cd3943aae9d75f117c52fce1f80fbdc1c926c97d64a2c"
+ },
+ {
+  "contract_id": "KS-2026-0078",
+  "txid": "3faf9c6b61bc2781628c160c91ac71481bede42406bc62968d3f97e8bded320b"
+ },
+ {
+  "contract_id": "KS-2026-0079",
+  "txid": "ac25b6bdda55e9b950b6a67c26dd6694a46f9054570d7e2f4a403d2bf2a210e7"
+ },
+ {
+  "contract_id": "KS-2026-0080",
+  "txid": "e5cabc6ce2b3dc687337dcfe1c806f10535feb6f9a14440bace0c401d8e35c8d"
+ },
+ {
+  "contract_id": "KS-2026-0081",
+  "txid": "14facb4efb60b85fe8026a9abd9b7cdfd8e56954c7f2a1a5cf1e060584cf90b0"
+ },
+ {
+  "contract_id": "KS-2026-0082",
+  "txid": "f54754a6cd688b9c044468c2d0708a1e719a553558edb0b9a90fe2bc578fd1db"
+ },
+ {
+  "contract_id": "KS-2026-0083",
+  "txid": "e986246db8d583765340a06afd725bfc79ff45fbd89117dad8a6303986d5cb14"
+ },
+ {
+  "contract_id": "KS-2026-0084",
+  "txid": "211370f6ba17e4dd2f048dc80fb07836eb8de2d9661f17cb8b1d8321d897ad2b"
+ },
+ {
+  "contract_id": "KS-2026-0085",
+  "txid": "8f8d7ff87ac14e0c5ef291374c379bd55b31a14020e1bd74fb61d62eb5285934"
+ },
+ {
+  "contract_id": "KS-2026-0086",
+  "txid": "b52d09c4ea5b4d4af36c175c8ed00bcbb5de16c363f9a97e0745b4865cb573e1"
+ },
+ {
+  "contract_id": "KS-2026-0087",
+  "txid": "137602c447d0b82ca6470e3b5ef410cb3a84b3d7bebc18ee254bc966f405fd2b"
+ },
+ {
+  "contract_id": "KS-2026-0088",
+  "txid": "84a5f4a47cc730c58757af22d07ab1ade61dec9fbe23fc9568ce25311f48afb2"
+ },
+ {
+  "contract_id": "KS-2026-0089",
+  "txid": "075c9fab673e34e956d43f544141b73e96770af37c12969b89db326ca48b5896"
+ },
+ {
+  "contract_id": "KS-2026-0090",
+  "txid": "794e2923b13a705bf8d138b6cdb8c0a13275fd4bfadadf896c442990d7a196c5"
+ },
+ {
+  "contract_id": "KS-2026-0091",
+  "txid": "25c39f2bb21ac88b616a868f69a5861fb8f7be767c4aa6595046f1445902c75a"
+ },
+ {
+  "contract_id": "KS-2026-0092",
+  "txid": "172d6ecf4711049dd3cff46d0c9baae04e7643574c9455976d7d469de63a3d97"
+ },
+ {
+  "contract_id": "KS-2026-0093",
+  "txid": "2a3fef32203066c0172fcaaaf95e0a7446162e954fa4c88255ee998b37960176"
+ },
+ {
+  "contract_id": "KS-2026-0094",
+  "txid": "56333e20e014fb8c92fe464bc69e4bea69fa8917e3f8ad9c387b8bd5d9011c8e"
+ },
+ {
+  "contract_id": "KS-2026-0095",
+  "txid": "c8b0ba5f101b877879f25a79c0b3266fb512ca3dc07bf38780784e393042e31d"
+ },
+ {
+  "contract_id": "KS-2026-0096",
+  "txid": "1421a96724e99b721224547cc3f15bbc578c94bea7badff88a75653ad424aff8"
+ },
+ {
+  "contract_id": "KS-2026-0097",
+  "txid": "d175ff916d730ce82d50aab3c6e1e5805053c1a36e932e937271ee02c0c7ad04"
+ },
+ {
+  "contract_id": "KS-2026-0098",
+  "txid": "9b2903b15d3189d15ed773e5e2c631d75bc3ea6319758befb7ee35aaf8859ae3"
+ },
+ {
+  "contract_id": "KS-2026-0099",
+  "txid": "98e6ae6ff97a4a70c228e2db60a83f4c30fdd7881a08d52fba4ad4c96543f9de"
+ },
+ {
+  "contract_id": "KS-2026-0100",
+  "txid": "f0efbe0c0acc140518a941615d63d3df95bb1aed433bf2d490904f8d514ec2e5"
+ },
+ {
+  "contract_id": "KS-2026-0101",
+  "txid": "136cfd939ee343fc388ef251bd3a2e8c325606c6832dc8d301e0efde76838eb3"
+ },
+ {
+  "contract_id": "KS-2026-0102",
+  "txid": "504d772e185f3fc63a78f0cc9e21a85c53a667bea02c9945956d8d4bf1fbe48d"
+ },
+ {
+  "contract_id": "KS-2026-0103",
+  "txid": "688087fa24336892c952e0357547d9b1dbcd3e0432c8a788a70e30601670f77e"
+ },
+ {
+  "contract_id": "KS-2026-0104",
+  "txid": "72478985bedc85eca922d2de66e4c408761b0e6463acbef481afcc25b742a8bb"
+ },
+ {
+  "contract_id": "KS-2026-0105",
+  "txid": "9ad588ea007bff23940a0fae3a2a80cab9d2ab6c18d7a9ac505dcb67c37453dd"
+ },
+ {
+  "contract_id": "KS-2026-0106",
+  "txid": "6eda75b3d8878798ccb306615824514815f01d1c8e177ffaec9c84402a9192fe"
+ },
+ {
+  "contract_id": "KS-2026-0107",
+  "txid": "5f24b3004b816587e78fa80c63b020d19104112e3d70d73298e57a444a84e9f2"
+ },
+ {
+  "contract_id": "KS-2026-0108",
+  "txid": "111a447702a58f306038e1b2e1ffe4b309394040a235794fddc96da317413996"
+ },
+ {
+  "contract_id": "KS-2026-0109",
+  "txid": "277dff7625ce4201f8689bf0d448d43757a1241d887a6d426577ef265394808d"
+ },
+ {
+  "contract_id": "KS-2026-0110",
+  "txid": "f8633681b53678a2933eb42fa8b1966f38f554a748c48f9fb296757aca04e08c"
+ },
+ {
+  "contract_id": "KS-2026-0111",
+  "txid": "7c0cc1e70aa486699c676436719ea349c5737632e19989aae77b23593f246315"
+ },
+ {
+  "contract_id": "KS-2026-0112",
+  "txid": "fa685f7a4273d1ee3f768bc9e86a5b10549283b13ac2b23d560888651dc0ab62"
+ },
+ {
+  "contract_id": "KS-2026-0113",
+  "txid": "68ca7caa9e420baf97aead7264017952a299b7fe22285b960bdafa309aaf2925"
+ },
+ {
+  "contract_id": "KS-2026-0114",
+  "txid": "abf43c97e800e48757a3eb105e4b5ca602a036247b03d7ae6250dd9b87888d0f"
+ },
+ {
+  "contract_id": "KS-2026-0115",
+  "txid": "d4297d6a9ea52236aecc529c9d830637a075371db5e90081714931769009822d"
+ },
+ {
+  "contract_id": "KS-2026-0116",
+  "txid": "041d0830747616b9f8a98c6d36bca2f4596688cc2524baa4f03d9ca7bde5bee9"
+ },
+ {
+  "contract_id": "KS-2026-0117",
+  "txid": "7453565e5b2ba145deb249b78c370869aed1152a41bc96963d5dde00bd99eac8"
+ },
+ {
+  "contract_id": "KS-2026-0118",
+  "txid": "e6630ce068ecbd01fde2044710658b8f9218227767188a554475df50f8a697fa"
+ },
+ {
+  "contract_id": "KS-2026-0119",
+  "txid": "8a92977218bb4f5bafbdca021dc1811a945d4e8057f3e1651f59f9577644ed32"
+ },
+ {
+  "contract_id": "KS-2026-0120",
+  "txid": "c119a9a4f70c253a0fbf05d023df521917f47b2aef97b2d5b427cc0b99c62992"
+ },
+ {
+  "contract_id": "KS-2026-0121",
+  "txid": "0f7426fae4d620a4fc17079a8caa37809b0a11751fd414b7c27a6fcb5f4f4d3b"
+ },
+ {
+  "contract_id": "KS-2026-0122",
+  "txid": "643df1f8f15e0a6bd170e2d6cf8bb35cf790b1d3607cc53c73264d910d22de31"
+ },
+ {
+  "contract_id": "KS-2026-0123",
+  "txid": "3fa1d15aee1fe76635599f3c6a1866eaff8ee6bf3ef111424a98ea22e7b6b555"
+ },
+ {
+  "contract_id": "KS-2026-0124",
+  "txid": "4ea5bb36ed0fb736771a303df8b675e2d053fa2c4fa495f4eef755f16f02b355"
+ },
+ {
+  "contract_id": "KS-2026-0125",
+  "txid": "baeacfd2073cdc0813622cf42c2f2bb09c3db283661687157fcddde13d56b2c2"
+ },
+ {
+  "contract_id": "KS-2026-0126",
+  "txid": "6bf2f3b9ddbe0017e4022de64b74dd9648d033e5dde09971237d1dc04956bbb4"
+ },
+ {
+  "contract_id": "KS-2026-0127",
+  "txid": "b9ce00010951130be976f9cc36bce5282606f87c4c7279a0266a0cf63054181c"
+ },
+ {
+  "contract_id": "KS-2026-0128",
+  "txid": "dec36330940c2810f15447b49258110f05f724b12762b217698edc2392d5ada1"
+ },
+ {
+  "contract_id": "KS-2026-0129",
+  "txid": "f61746f7fe3b99770dadac310721095ef5c259d1a8cc18e51b878ffc61a1522a"
+ },
+ {
+  "contract_id": "KS-2026-0130",
+  "txid": "fc42c7640a53ec79e0a3424e1dbd06e9ac0d65dcec94c6f78cd58e685296e4df"
+ },
+ {
+  "contract_id": "KS-2026-0131",
+  "txid": "9ceb305d5294379b866deec45660bf3e3373c010ae15dc6a80aea95a7646cba0"
+ },
+ {
+  "contract_id": "KS-2026-0132",
+  "txid": "ab7f9c8e41956aa00d33a5d8db29216daab5170c5c77931f8d325a6a0af9a065"
+ },
+ {
+  "contract_id": "KS-2026-0133",
+  "txid": "6e955c24cba8461678d9bf515470833e91716ab74b8d3a1d8e1f1c6a376186da"
+ },
+ {
+  "contract_id": "KS-2026-0134",
+  "txid": "dc8a7e7ccfc13144465fc6ce40c19c52bb47398db19973edb2b887acb9937a9f"
+ },
+ {
+  "contract_id": "KS-2026-0135",
+  "txid": "6d5631e59e00bbb5d3bb164d1fcfb640792b128321b702f96ce41173802a26b9"
+ },
+ {
+  "contract_id": "KS-2026-0136",
+  "txid": "72f748fdefd8443f4d17caeafc119e7c8f6762288f5e6994a146d967b47df593"
+ },
+ {
+  "contract_id": "KS-2026-0137",
+  "txid": "af137ded966327ebad3f2f896d6e3e3a9b555eed80f90f49442e877ea30c014e"
+ },
+ {
+  "contract_id": "KS-2026-0138",
+  "txid": "864e7a7e9864344e1238db562217f53ee3b6eba27b813576427d5d3e4238333f"
+ },
+ {
+  "contract_id": "KS-2026-0139",
+  "txid": "ec00c91532009b945353f4684134b36a3ae1cbc43c83759ddd5a032c6e85911a"
+ },
+ {
+  "contract_id": "KS-2026-0140",
+  "txid": "491bc2e41334f3ba06cd2c46cbe53a7a944cb09d7adb168f58054ea136d6fd47"
+ },
+ {
+  "contract_id": "KS-2026-0141",
+  "txid": "355292c9ab4157b3fec6f11914a9ba76367a8ae3fe7157fedb9c2b51f3536b0d"
+ },
+ {
+  "contract_id": "KS-2026-0142",
+  "txid": "206ff31c4869bb5cd27835def8ca92f7dd0d66cd26f937277a253287fd2dc9a2"
+ },
+ {
+  "contract_id": "KS-2026-0143",
+  "txid": "a0e836bdf9d46c66312e779288dd578c3d7317319ab364f5f38ddcb130b89c13"
+ },
+ {
+  "contract_id": "KS-2026-0144",
+  "txid": "777763a597563c26d053356c568d32d67d5956d993f3e2b9458b5827c73966f8"
+ },
+ {
+  "contract_id": "KS-2026-0145",
+  "txid": "6d4b4d10a14e216f4e3306e6b4ae11e00ef0a1414d273a6c173b6e03cd7e0510"
+ },
+ {
+  "contract_id": "KS-2026-0146",
+  "txid": "3cf02731c5bb9e9c7b90a885da9dd05f889bfb1543b0c4401b3fb02a8e1b819e"
+ },
+ {
+  "contract_id": "KS-2026-0147",
+  "txid": "066670b98762f0fe11d7eebe823fb35a0111905bf68ebd73c699e817712a5fc9"
+ },
+ {
+  "contract_id": "KS-2026-0148",
+  "txid": "7c4a643fa839da97ee66a650fab8467c74d865007539828b61a6c5a707de276d"
+ },
+ {
+  "contract_id": "KS-2026-0149",
+  "txid": "d927fbbccd84975eefa7d18b3ae91e8fde6773ce613651ae4c68810b3ac1dbf6"
+ },
+ {
+  "contract_id": "KS-2026-0150",
+  "txid": "b6c600ab03484392ec9fe5739c4d37ad00c41f611e2933aa97e16077d55ddb3c"
+ },
+ {
+  "contract_id": "KS-2026-0151",
+  "txid": "7581795e03374cec41136e4f2208261f3d39d19047e3db3bed658831de91dd51"
+ },
+ {
+  "contract_id": "KS-2026-0152",
+  "txid": "4734318fee8651f0904ed3b2c7dc6124ca3d67db1afde633710517cb873a09b5"
+ },
+ {
+  "contract_id": "KS-2026-0153",
+  "txid": "5df9891c766532b3262639ae8dadfd3d6f5e2996e98bcf671d92635c3fa30f70"
+ },
+ {
+  "contract_id": "KS-OFFER-0001",
+  "txid": "9dfb09ebb811441d6431ca01a7bb7ad9925b13fcf6fd023bd4de658fb7391683"
+ },
+ {
+  "contract_id": "KS-OFFER-0002",
+  "txid": "4d28748bbb8ec80c45e56c10068c4b76abf98c176a6a3372fa6f0f2bfc5ce249"
+ },
+ {
+  "contract_id": "KS-OFFER-0003",
+  "txid": "d82829c133f04c9d4997c77d159fb4b8f8dd44cb370a712854e9275bdb7ab1d7"
+ },
+ {
+  "contract_id": "KS-OFFER-0004",
+  "txid": "54fb37a584a3cc253d825b0b7320e792bc650b82a1c7e8d0c68993ca7fa91273"
+ },
+ {
+  "contract_id": "KS-OFFER-0005",
+  "txid": "2cfcc003709f3f09b03a957e68d7c85f5a720c7df644ad623d355586bd561787"
+ },
+ {
+  "contract_id": "KS-OFFER-0006",
+  "txid": "d442ed2c095720d351aa6a6a0ec26197a9ba78bdfba0b1ed0946038000a9ef20"
+ },
+ {
+  "contract_id": "KS-OFFER-0007",
+  "txid": "c93c319c3021a07b7ca267e5173290ea93b2b8cba9282a73816d5cb61ad6dcb2"
+ },
+ {
+  "contract_id": "KS-OFFER-0008",
+  "txid": "24a6d8693e6ae90e0771d601ed6c2079d5c50e8d6baf1c2a624c5aac486e5418"
+ },
+ {
+  "contract_id": "KS-OFFER-0009",
+  "txid": "e963bee2706f7baa1e5c11756b41b2047d481c78339fa7f2cce37bc86bc227ee"
+ },
+ {
+  "contract_id": "KS-OFFER-0010",
+  "txid": "994c5b9eae500c216194a61b6c67a699ee7ed5a2d29b86489623420da4f43afc"
+ },
+ {
+  "contract_id": "KS-OFFER-0011",
+  "txid": "cca3de608ec9e10dd5e420691c80e53b81664005118d2a0378f12c6044bad880"
+ },
+ {
+  "contract_id": "KS-OFFER-0012",
+  "txid": "6d018c798f634f0d75c0952c1969c60cf25ace4211424714a5e64fab26c6e70e"
+ },
+ {
+  "contract_id": "KS-OFFER-0013",
+  "txid": "cb8c647a744875d3cc4ac76eeceba3e30882b74adf93ae6f5d8f945253854379"
+ },
+ {
+  "contract_id": "KS-OFFER-0014",
+  "txid": "8672846e074a3b0a4a2910982242e789c0fb112811a62981956e08b027f93179"
+ },
+ {
+  "contract_id": "KS-OFFER-0015",
+  "txid": "5220b3e0fc3182ce6acc28ac044f7d9b657c9a183ee29ffa2c18bd8843df3c33"
+ },
+ {
+  "contract_id": "KS-OFFER-0016",
+  "txid": "11978e879771a21a3dc951b6edd93907d97ca25f57d1c72491c37a70d93925bf"
+ },
+ {
+  "contract_id": "KS-OFFER-0017",
+  "txid": "c23330d2e11bc90347fa188a111615f71f99a5fca522802bfdc32b45a70493fa"
+ },
+ {
+  "contract_id": "KS-OFFER-0018",
+  "txid": "ba1da86ad6c7c52c267ec43c240a2765a0994411556e6abcbb14f52cc1f982b0"
+ },
+ {
+  "contract_id": "KS-OFFER-0019",
+  "txid": "67c9c3918892136f4c6a31b6e36873473b2145f83aa1b467eaf957c63b228217"
+ },
+ {
+  "contract_id": "KS-OFFER-0020",
+  "txid": "770dcb2c50b286cf50940868c2db6cb6b8b6621b18a38387ac77c4e0c94020bb"
+ },
+ {
+  "contract_id": "KS-OFFER-0021",
+  "txid": "15ab58baa30863a9fcc5888f57d9281f914e5799d26eed5fde33adac0948faeb"
+ },
+ {
+  "contract_id": "KS-OFFER-0022",
+  "txid": "fb236b1779332fb96bbc4c4f078d77caac2f9e1637141ba233e3953a73d46758"
+ },
+ {
+  "contract_id": "KS-OFFER-0023",
+  "txid": "5150d05b96559ab5197bb340498161d8b2beb9739cb9c8e7580f07c3b34a1a81"
+ },
+ {
+  "contract_id": "KS-OFFER-0024",
+  "txid": "c04a9ea91a91262a4c0829ca4aaa17ebd6b5279a2e880e1c0d526bf82a377427"
+ },
+ {
+  "contract_id": "KS-OFFER-0025",
+  "txid": "0bf9ab4885c34e4d45333271ba42bd75ca7a3ba2b2d377ccadf788ae426f8051"
+ },
+ {
+  "contract_id": "KS-OFFER-0026",
+  "txid": "4f3c0a60b120090f8021eca7ea7f079e325a15130abc771f007a47452f048693"
+ },
+ {
+  "contract_id": "KS-OFFER-0027",
+  "txid": "0e4d409df95448020600cff2d4de084f193a6bbd13e605095a41b78111d2136a"
+ },
+ {
+  "contract_id": "KS-OFFER-0028",
+  "txid": "e975c8a583c8ae7a63b249a0dbdd0e0821b934ac7074c33252e17f0fad49c737"
+ },
+ {
+  "contract_id": "KS-OFFER-0029",
+  "txid": "dadf1ce4e63b4bc723631c710e3c1d874f04f028262fab9839c34be5a62a26cb"
+ },
+ {
+  "contract_id": "KS-OFFER-0030",
+  "txid": "ce7d9b1ec1eb9fdbb682b40c35ef4117d23d82799fd441973db5e3eddde16a26"
+ },
+ {
+  "contract_id": "KS-OFFER-0031",
+  "txid": "1648bce773e626a063311eceb351e08d21d1df8914b7ef271d704930ebbd8f73"
+ },
+ {
+  "contract_id": "KS-OFFER-0032",
+  "txid": "af24fa816c69fbd69f8ea880a3c95d1d7c59674e3864a8311ecc38f3ef2dae0a"
+ },
+ {
+  "contract_id": "KS-OFFER-0033",
+  "txid": "a00323eaac6a2ffb6c698467e72ffa9b84e69d6415497f48837fa86270d5ff54"
+ },
+ {
+  "contract_id": "KS-OFFER-0034",
+  "txid": "7ed0c57786abbec231e3f128ec42e99ed87f22acb0d2fe21b594ddc48e131b0b"
+ },
+ {
+  "contract_id": "KS-OFFER-0035",
+  "txid": "225ed3e67fd13db86236ccc0522c205aa2dcec52613feb08ece0097cb4cdb85b"
+ },
+ {
+  "contract_id": "KS-OFFER-0036",
+  "txid": "890be2be7a6d1fca588ec5a18efe9bae90ab9cd6790d9081040e961c81935b91"
+ },
+ {
+  "contract_id": "KS-OFFER-0037",
+  "txid": "321d4b4eb9efbb3a1370f327e0b8b139431b3619ddc5b4f2918b7befd40cf662"
+ },
+ {
+  "contract_id": "KS-OFFER-0038",
+  "txid": "7bca194f28e113788dcff00208044e19ece29dc07fc1a5bff17a74e0eadf0eed"
+ },
+ {
+  "contract_id": "KS-OFFER-0039",
+  "txid": "28339e436f562698f9dbe8da62cd42853e4426732419720ee2d298ef3632a4b4"
+ },
+ {
+  "contract_id": "KS-OFFER-0040",
+  "txid": "dedbaf3f33208a8b73936fc5b4145b93f0a987fd8db195f0466bfdbe82380984"
+ },
+ {
+  "contract_id": "KS-OFFER-0041",
+  "txid": "57428a6305927e5df83da37cca0b1e621168f99c75d29739dae9ff356ae663a3"
+ },
+ {
+  "contract_id": "KS-OFFER-0042",
+  "txid": "15cf7a81640ae3060bbc09d9ead63cc4344b0f8222247da2d1660cb7aca778f0"
+ },
+ {
+  "contract_id": "KS-OFFER-0043",
+  "txid": "f47c6243c352b08d599bed1c912041ec4f4ecee64d06e22c5ecaa2b79e9db616"
+ },
+ {
+  "contract_id": "KS-OFFER-0044",
+  "txid": "143735fd96725d220f57f80571de78bacc7483e9c3e5a098881ff8935f4e5c58"
+ },
+ {
+  "contract_id": "KS-OFFER-0045",
+  "txid": "a559165aa53924cfedda39928963522f511431ab91996129bdc8ad231d55167b"
+ },
+ {
+  "contract_id": "KS-OFFER-0046",
+  "txid": "889e9120f7efbba4b6d219f64fd72081e1939ebe92a27754f8b038433a86ede1"
+ },
+ {
+  "contract_id": "KS-OFFER-0047",
+  "txid": "046870f0b3a43fab066d6a78fb34e78e55d26bc7e475c9ed84b94a049738da78"
+ },
+ {
+  "contract_id": "KS-OFFER-0048",
+  "txid": "b1926705be4f5565a0e90c5fdafaa706c331f34072d4fe8df9f50b24bb89a3ab"
+ },
+ {
+  "contract_id": "KS-OFFER-0049",
+  "txid": "b8a4bc61a17f68ff55948e176b14c0561c8bd4dd97554c83c6939ff4cb972fe7"
+ },
+ {
+  "contract_id": "KS-OFFER-0050",
+  "txid": "c219aef7e623da6259a2728afcb2f8ecb103daff881067c810d0a4cc82c096fc"
+ },
+ {
+  "contract_id": "KS-OFFER-0051",
+  "txid": "b08face4f8c855b5f530a10caf2f8342110a388e708629a8743f267776bf8029"
+ },
+ {
+  "contract_id": "KS-OFFER-0052",
+  "txid": "c9ea4d758215b84a5b19ba97b92c35cba56465a6b12b83e6712087cb8ca06a4c"
+ },
+ {
+  "contract_id": "KS-OFFER-0053",
+  "txid": "d58ef2bd2a0cd578dcc72578464a86eb661099f5812284c32f1c08b4ce6225b0"
+ },
+ {
+  "contract_id": "KS-OFFER-0054",
+  "txid": "82f33d37ad612dbfc04b902f68fb364cf976a5a8a837ad552f4111570164dd1d"
+ },
+ {
+  "contract_id": "KS-OFFER-0055",
+  "txid": "fa0d85f6900f4d6676d381a1b1e94d09407c9e848abcd90b6bce272ea1503223"
+ },
+ {
+  "contract_id": "KS-OFFER-0056",
+  "txid": "c220e9bd66a11c3676f97ae379ad23fa0fc52a8b40c5ce58b6509cc67dd678f6"
+ },
+ {
+  "contract_id": "KS-OFFER-0057",
+  "txid": "5052ba55ffd99a853278bad0d7c62522de62d58dc32fccdcc71c2e58367e8433"
+ },
+ {
+  "contract_id": "KS-OFFER-0058",
+  "txid": "c1bab9a35d4578fdec86579869b9add4f5c0aa331958041883ea94e0ede22a77"
+ },
+ {
+  "contract_id": "KS-OFFER-0059",
+  "txid": "06c01af24e0f467eb3bc3458f6f7e73353a842b3cecf775ee8670d75ac2d2770"
+ },
+ {
+  "contract_id": "KS-OFFER-0060",
+  "txid": "efccb6783482d0bb7552f3479f7effc72cccae88f1aa28268b81e5f4b1506688"
+ },
+ {
+  "contract_id": "KS-OFFER-0061",
+  "txid": "b07efa8532c665c6b12f908b6c40d363a6ebad673776a3406706eeb324e95875"
+ },
+ {
+  "contract_id": "KS-OFFER-0062",
+  "txid": "408fa04fb50e4b9eb832f00d5a343fa0037ddd7343609c2a67f47d9d9aa2f6bc"
+ },
+ {
+  "contract_id": "KS-OFFER-0063",
+  "txid": "a15394e14687d86e893839fce9f28b7211cfa6632e66bb3230e88e8315b65bc6"
+ },
+ {
+  "contract_id": "KS-OFFER-0064",
+  "txid": "440c6674a5f95fe832da7f6df7a1a8fcf13dd9169f2f40261f4f454341b8e190"
+ },
+ {
+  "contract_id": "KS-OFFER-0065",
+  "txid": "51191780cf22401a04bce68b7c322340c4ac7446e8432d0c3da808b8b2d49232"
+ },
+ {
+  "contract_id": "KS-OFFER-0066",
+  "txid": "4a7a0eb2383b0eaf0700c25b50b137239d559592280695e7a74d7c569c14e251"
+ },
+ {
+  "contract_id": "KS-OFFER-0067",
+  "txid": "793a270f08fe9f2e7a575d2a185247fb53eceeea9ef683b3e60f7f5c4ea7b548"
+ },
+ {
+  "contract_id": "KS-OFFER-0068",
+  "txid": "1e62412aac5e6bf124257b134603b6058414cf34e340ddd1ba1a652b1cf30b7e"
+ },
+ {
+  "contract_id": "KS-OFFER-0069",
+  "txid": "550b7469dd775e013a3d28df157b5a1685f8f6d72fe9ea0e3418f6eb2edc86b0"
+ },
+ {
+  "contract_id": "KS-OFFER-0070",
+  "txid": "0afb2a27b3cfe68b3b01823532ca8dc231949a0fc80c08d9fa4642ddfd58a232"
+ },
+ {
+  "contract_id": "KS-OFFER-0071",
+  "txid": "6557c65930aa160cc70f4450ddde43661088864591da9ebfb8edc4b864539127"
+ },
+ {
+  "contract_id": "KS-OFFER-0072",
+  "txid": "39051bf584c67c654edfe4cb441ca2a9cd5918552e4ad771a84a7ce75675628c"
+ },
+ {
+  "contract_id": "KS-OFFER-0073",
+  "txid": "f1bb5ef94ab4be1fd6482fea6d4769333d78209c294e7038e7d7000a3ee1a290"
+ },
+ {
+  "contract_id": "KS-OFFER-0074",
+  "txid": "c20fd64987e3f187f3d26e50e155445d850bbcf98afad486391fcb631955fbdc"
+ },
+ {
+  "contract_id": "KS-OFFER-0075",
+  "txid": "34fb57be55b56a4d98f2c9d6b1f89a97b35550f178754ba3186dfb48c566d2e7"
+ },
+ {
+  "contract_id": "KS-OFFER-0076",
+  "txid": "f36c71c489df9c99611fc0753d358de7826f0cae906f3f166c4c87f58a150685"
+ },
+ {
+  "contract_id": "KS-OFFER-0077",
+  "txid": "ed71f4be2dd751d0dcca888e98c6f05f0daa4fba238bc025ca81f65b392ecff7"
+ },
+ {
+  "contract_id": "KS-OFFER-0002-v2",
+  "txid": "4fc1a525219c9a38f701fb71b392c80f3b025579157817cf32b2e0eb179026b2"
+ },
+ {
+  "contract_id": "KS-OFFER-0003-v2",
+  "txid": "26ed16b199cd1349472b9ec576721281483b8382c4f1a295344c4508a1eb7eba"
+ },
+ {
+  "contract_id": "KS-OFFER-0004-v2",
+  "txid": "e62d3fa7c704d3114298537e119a06fd4063de2e79a9c311fdeeb0c0fa919163"
+ },
+ {
+  "contract_id": "KS-OFFER-0005-v2",
+  "txid": "3df1f16ec33d91087706c0f709fe2255fdbbc0f838b42a0f19737156dd94dd34"
+ },
+ {
+  "contract_id": "KS-OFFER-0006-v2",
+  "txid": "a24128634c067cc27f9ec7beff6ceba7b7e0e24baeaa2089fd2e82fbd4e27928"
+ },
+ {
+  "contract_id": "KS-OFFER-0007-v2",
+  "txid": "8599d6722b2609960d35204b55863d9a63ac4f8c43c771fb78ee3e6b62f8e13c"
+ },
+ {
+  "contract_id": "KS-OFFER-0008-v2",
+  "txid": "22c8a21c109a0bba13059839ea7e8ab32f5c680643bf4a02fd9169be91a4408f"
+ },
+ {
+  "contract_id": "KS-OFFER-0009-v2",
+  "txid": "24576909c07a91bee9bd5bfc32cd233cdf151b46b8f7168f9e5c4a9db2de7d8a"
+ },
+ {
+  "contract_id": "KS-OFFER-0010-v2",
+  "txid": "7c3f0865beabc8255ef6afdcbcb93d9c1a5a66ad1e5ba12654de7cdac715112a"
+ },
+ {
+  "contract_id": "KS-OFFER-0011-v2",
+  "txid": "21a795c0d4035d57f88980fff3ab3cdbab3b244f2f5f0df497a370a5d525f754"
+ },
+ {
+  "contract_id": "KS-OFFER-0012-v2",
+  "txid": "ff1619802e619a5ed976d478d0c7cf8cf49bd3acd726d4ff48004e53f95f27ed"
+ },
+ {
+  "contract_id": "KS-OFFER-0013-v2",
+  "txid": "f32d7626fbe0257c1a29f6503f0ca96d9a4bd3f2f6206f650888ccd6a700b0c4"
+ },
+ {
+  "contract_id": "KS-OFFER-0014-v2",
+  "txid": "02a96f7a3b2669df5266ebfabcba594cd41d7ce7a55ed630773b3de9b90cf5e9"
+ },
+ {
+  "contract_id": "KS-OFFER-0015-v2",
+  "txid": "fd857554ccde2aa2c4d0b9b6a9f818f20b88fe8c9d533bc06df4218f9c52ee63"
+ },
+ {
+  "contract_id": "KS-OFFER-0016-v2",
+  "txid": "c156892a6b7fc32d5b06e80e420ce9dad7ec3200da5d74f8d6d1402faab809f3"
+ },
+ {
+  "contract_id": "KS-OFFER-0017-v2",
+  "txid": "b357c64e4f448b0f5917b9c0611a79b3b071ec7f6fd314283cc6a790cfa6364c"
+ },
+ {
+  "contract_id": "KS-OFFER-0018-v2",
+  "txid": "589ed5b39ecdda9e173734dca8c909717a5e29c9886d0f3f622b20dda1133768"
+ },
+ {
+  "contract_id": "KS-OFFER-0019-v2",
+  "txid": "6f60ad414fefa620417661c2039ee3c3ac18bc92239df43b26f3aeb7055f06d0"
+ },
+ {
+  "contract_id": "KS-OFFER-0020-v2",
+  "txid": "183f67a5b66c728106775c8509e4a3984b03b1314636ad4c542f2ecd7a63d09d"
+ },
+ {
+  "contract_id": "KS-OFFER-0021-v2",
+  "txid": "30aaacf3cbe6be04c9e3a5927a5995604aa2fad1a702dba65cee128e7257ddda"
+ },
+ {
+  "contract_id": "KS-OFFER-0022-v2",
+  "txid": "81bf5d02f3d3acb5559f5c15986edd947ddb405721875e6d0ce932ab99085a73"
+ },
+ {
+  "contract_id": "KS-OFFER-0023-v2",
+  "txid": "33096046986840b3f04096b2ce60093a25ee7ce3aeff2d6c7b8d32e2f86de234"
+ },
+ {
+  "contract_id": "KS-OFFER-0024-v2",
+  "txid": "3e76c3071649f3b96f0bb4772cbf90a8973b88b062329041312886304f372970"
+ },
+ {
+  "contract_id": "KS-OFFER-0025-v2",
+  "txid": "bd8fb67998f8d1023b4f90538277647882b35b0c8a0209e933d3c4f264c34df1"
+ },
+ {
+  "contract_id": "KS-OFFER-0026-v2",
+  "txid": "e77a8d65dccf7b248c8a5842e66be1c2c1de1152964cde361e04d1102d7e5f43"
+ },
+ {
+  "contract_id": "KS-OFFER-0027-v2",
+  "txid": "381a6eb90e2955b17e50b31b0b6f1e182fe56f10529a61f2e57d4039733eabaa"
+ },
+ {
+  "contract_id": "KS-OFFER-0028-v2",
+  "txid": "685b71745d12df5555732631d8d39c21f49d2911778087c96f120aa20f81ae1c"
+ },
+ {
+  "contract_id": "KS-OFFER-0029-v2",
+  "txid": "2e132ab598ed88c268cd66e08d0fd362d49c2b2cd96010742c113e290625e5fa"
+ },
+ {
+  "contract_id": "KS-OFFER-0030-v2",
+  "txid": "10e9620ba75f18210d370c146138a00e937deff18c27725c58e9062e08326dd7"
+ },
+ {
+  "contract_id": "KS-OFFER-0031-v2",
+  "txid": "94f09b9347eb433139e13ac32c1bc12320a3a92820d326c7b41d11f01d5eb79e"
+ },
+ {
+  "contract_id": "KS-OFFER-0032-v2",
+  "txid": "c9b00a5bbff3fed34f6af076b2d0b42fa0ef1ed92c79aeb05e9b5d7a220c9b67"
+ },
+ {
+  "contract_id": "KS-OFFER-0033-v2",
+  "txid": "f4e0533f479f5a204e105983ecb809a2eb7d7738c728cf8d0a78843865c956d7"
+ },
+ {
+  "contract_id": "KS-OFFER-0034-v2",
+  "txid": "020d99b4f1e057dd86f8c67aaaf8a6edd5245f7bbe4f57f80a46387cc38353d6"
+ },
+ {
+  "contract_id": "KS-OFFER-0035-v2",
+  "txid": "801e844d7320f2e7911015283f0a5b9b0da1f3200434836239fce562f4e98209"
+ },
+ {
+  "contract_id": "KS-OFFER-0036-v2",
+  "txid": "adc4491f41daff01f5cf8fc874ab516c8a7eb414d14a9447e296c09c3af957e4"
+ },
+ {
+  "contract_id": "KS-OFFER-0037-v2",
+  "txid": "f4855088692ee450d8d5d5f96e75e564e9689c5d37e084c4ea18576fdcf9d0f8"
+ },
+ {
+  "contract_id": "KS-OFFER-0038-v2",
+  "txid": "c295f0b473559134860c4ebad4f59331c7042a96412e8a7927f8e5ea5922114c"
+ },
+ {
+  "contract_id": "KS-OFFER-0039-v2",
+  "txid": "d1c05b3c993fc2263bc18def6f1c02fd3e0b3d0913bcafc2fa49175cdcdc3af2"
+ },
+ {
+  "contract_id": "KS-OFFER-0040-v2",
+  "txid": "3b9b5a9670566034de66cd8de5de6ec14aab091cf5c7597d968f299856d64b90"
+ },
+ {
+  "contract_id": "KS-OFFER-0041-v2",
+  "txid": "148f4227dd933e67fb14b2e5b1416ef840fed339131b5a353778812341a2c797"
+ },
+ {
+  "contract_id": "KS-OFFER-0042-v2",
+  "txid": "d1a4559633ffb9784536563da0cf066617e4a20cae61dad9df588478fb4fbc0b"
+ },
+ {
+  "contract_id": "KS-OFFER-0043-v2",
+  "txid": "927cd5d234d5224d3ddc7af0d7f9b54be04ed9e497622433fd50c491ae0f0aba"
+ },
+ {
+  "contract_id": "KS-OFFER-0044-v2",
+  "txid": "1972b5545500ea36c6aa402ee90c819f8ce8d4ebd9ea3207a2bb76e57ede6a35"
+ },
+ {
+  "contract_id": "KS-OFFER-0045-v2",
+  "txid": "7867d134912b5f7c3015934a596294355d221db564187ae547562130e3450619"
+ },
+ {
+  "contract_id": "KS-OFFER-0046-v2",
+  "txid": "a37c21f851ca36731a0698799f15bfd3136dfbf2e85dfdbefffb0f7c5bf04b97"
+ },
+ {
+  "contract_id": "KS-OFFER-0047-v2",
+  "txid": "c1decc77176f789c0e64469bfe426b662d38ceed665d5b793f4eac69cc94c825"
+ },
+ {
+  "contract_id": "KS-OFFER-0048-v2",
+  "txid": "2fd17d0ac1f53f34177d2f373bad0c9aecd14e32285addd677eb24f430a4f154"
+ },
+ {
+  "contract_id": "KS-OFFER-0049-v2",
+  "txid": "038c98358db8dfc5b8f9b74052e62feabe918e15c62ce5e5ff0c2678e0112ecc"
+ },
+ {
+  "contract_id": "KS-OFFER-0050-v2",
+  "txid": "7dec7fed85d89d7250587692178522e0e944766c422eb21333533e490924341f"
+ },
+ {
+  "contract_id": "KS-OFFER-0051-v2",
+  "txid": "0982b98a69b79371bf3a2aa1320bfbd9be43d7e811378768ac6ce2220ecfe386"
+ },
+ {
+  "contract_id": "KS-OFFER-0052-v2",
+  "txid": "0f4d0cca27ab8eb4dad095b48d2b68c59726ffb365422fdb27f25ca32ba3115f"
+ },
+ {
+  "contract_id": "KS-OFFER-0053-v2",
+  "txid": "764094f2c0b570e6061701652ccdf1b4240f34469ad6532cce917f58b3a1c693"
+ },
+ {
+  "contract_id": "KS-OFFER-0054-v2",
+  "txid": "89dc4df285e6bd9a874107fbc61c7d0314d2db61aa05ac83488119437c10bf5f"
+ },
+ {
+  "contract_id": "KS-OFFER-0055-v2",
+  "txid": "14432d2f4c2e8d84c36d934e61dd37eb2e3f10c52b34a9897cc05fc3efee1755"
+ },
+ {
+  "contract_id": "KS-OFFER-0056-v2",
+  "txid": "74999fdba8ffb94f40cf6f4eebf47e50add82ba52515e7d9fa7cda9bc0fff920"
+ },
+ {
+  "contract_id": "KS-OFFER-0057-v2",
+  "txid": "1e6e22b56b89a8284e30c1034f38d0d7085dd400cc7c8418feeed5ae3c164053"
+ },
+ {
+  "contract_id": "KS-OFFER-0058-v2",
+  "txid": "24c0f5cc1372429c15748320d2c98e799de304558f7e4184be0b330625f3bab2"
+ },
+ {
+  "contract_id": "KS-OFFER-0059-v2",
+  "txid": "710a358f533c9dc8b744b1a9be8830bdc23cb1de6e003c3658742053d965064d"
+ },
+ {
+  "contract_id": "KS-OFFER-0060-v2",
+  "txid": "a3bea852f87c68041da78a301846045854a5d1bd8377769c8d8013814eba9009"
+ },
+ {
+  "contract_id": "KS-OFFER-0061-v2",
+  "txid": "32161bb35f5f38eb2bd762d87a8fd6cc98fa0fa0226c3d036ed07a7b90d64b40"
+ },
+ {
+  "contract_id": "KS-OFFER-0062-v2",
+  "txid": "5509230fe519829eadeedb2bca5f55cdbe3e4223e9c5ab078e80bd594170cae1"
+ },
+ {
+  "contract_id": "KS-OFFER-0063-v2",
+  "txid": "a1497daaff2eefbf67c8d75735e9f5538159164b3117eee882feda6b543dc711"
+ },
+ {
+  "contract_id": "KS-OFFER-0064-v2",
+  "txid": "6796dbb5fcc1d4782b20c771dbc55be5a5d34a3f204a022b3a92547adfcfc698"
+ },
+ {
+  "contract_id": "KS-OFFER-0065-v2",
+  "txid": "f145ca43f1bcf5257e55374c8527424ee94ad3180eedaa09136031722def2cde"
+ },
+ {
+  "contract_id": "KS-OFFER-0066-v2",
+  "txid": "b3cbe08839140ba32ba4f7421d9a0ecfcd8fda586c3d5ba65305e13f8023b17c"
+ },
+ {
+  "contract_id": "KS-OFFER-0067-v2",
+  "txid": "4cc3742a639f3c929556e3ea465d0486a281f9137d3a237d4a2085d3f6d3e0f7"
+ },
+ {
+  "contract_id": "KS-OFFER-0068-v2",
+  "txid": "da802d8b7e2e4806b8088f9943ee94e1b8301af129a727ef6bc385e3259ba171"
+ },
+ {
+  "contract_id": "KS-OFFER-0069-v2",
+  "txid": "a16afc76124a07f085eea09777b3d5b74e87b9ed47a606000c7664cc20200717"
+ },
+ {
+  "contract_id": "KS-OFFER-0070-v2",
+  "txid": "b548f39964682ac0439048fd05386d08df3765ca83527b65b69ae2d55762de02"
+ },
+ {
+  "contract_id": "KS-OFFER-0071-v2",
+  "txid": "426a4f6fa611a75b84d5b187d6c0d839f714fcf3f182710b7f51d768edad61ae"
+ },
+ {
+  "contract_id": "KS-OFFER-0072-v2",
+  "txid": "aa6d57ffac9614645f95ac93fd01fe7de805e89e5a7a2ea0ea48f0371d09d793"
+ },
+ {
+  "contract_id": "KS-OFFER-0073-v2",
+  "txid": "563f301677d7ed56c85589dcbb1ffe37ef5f1ac1ccb8529a9ced06e75eb8506b"
+ },
+ {
+  "contract_id": "KS-OFFER-0074-v2",
+  "txid": "398c4bf0c4fea78ecac49d6c7ece7824f4b2c579dc8cca146d7cd534fffcb99e"
+ },
+ {
+  "contract_id": "KS-OFFER-0075-v2",
+  "txid": "838e9d68aa9662614fef908e5043b9a51f27ba1bce329eba646bb56dba07b3a0"
+ },
+ {
+  "contract_id": "KS-OFFER-0076-v2",
+  "txid": "4227092514780bcfc9804c743b3319226e05d73c59ae5c2182ca188371227ba2"
+ },
+ {
+  "contract_id": "KS-OFFER-0077-v2",
+  "txid": "daea4c05a1b5eb54a90e1de2a91571b7eeb9f57fcf78cfee64e61f44a538093a"
+ }
+]

@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- @bwalletx/connect 0.9.0, pinned and checked by SRI. First in <head>. bWalletX's phone return (#bwx=ok&…) only lands on the site root, and index.html strips it there before any other script runs. -->
+    <script src="https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.9.0/dist/bwalletx-connect.global.js" integrity="sha384-ljVpAVRFkV0Eog6yjxI9c5nJKl0Ri9p77SuIPOohuhh6O1SygKqR1cprJ7kJfrK5" crossorigin="anonymous" defer></script>
+    <title>bWalletX API · Connect your wallet</title>
+    <link rel="canonical" href="https://bwalletx.com/api" />
+    <meta name="description" content="Connect to the bWalletX API: try BRC-100 calls live with your wallet, then pick a route. BRC-100 in the browser, Sign in with bWalletX, or a local agent wallet and MCP server. No API keys." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bwalletx.com/api" />
+    <meta property="og:site_name" content="bWalletX" />
+    <meta property="og:title" content="Connect to the bWalletX API" />
+    <meta property="og:description" content="Connect your wallet right on the page, then pick a route: the browser, sign-in, or a local agent wallet. No API keys." />
+    <meta property="og:image" content="https://bwalletx.com/og-api.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Connect to the bWalletX API: the browser, sign-in, or a local agent wallet. No API keys." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@bWalletX" />
+    <meta name="twitter:title" content="Connect to the bWalletX API" />
+    <meta name="twitter:description" content="Connect your wallet right on the page, then pick a route: the browser, sign-in, or a local agent wallet. No API keys." />
+    <meta name="twitter:image" content="https://bwalletx.com/og-api.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      .ext h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 18px 0 10px; letter-spacing: -.03em; }
+      .ext h2 { margin: 48px 0 10px; font-size: 1.4rem; }
+      .ext p, .ext li { line-height: 1.6; }
+      .ext .small { color: #8a8a86; font-size: 0.85rem; }
+      .ext code { background: #17191e; padding: 2px 7px; border-radius: 6px; overflow-wrap: anywhere; }
+      /* Code wraps instead of scrolling sideways, so nothing hides off the edge on a phone. */
+      .ext pre { background: #0b0c0f; border: 1px solid #ffffff12; border-radius: 12px; padding: 12px 14px; margin: 12px 0; font-size: 0.8rem; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+      .ext pre code { background: none; padding: 0; }
+      .kicker { font: 600 .78rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: #8a8a86; margin: 8px 0 0; }
+
+      .try { margin: 28px 0 8px; padding: 22px 20px; border-radius: 20px; background: #101114; border: 1px solid #F5B80055; box-shadow: 0 0 60px -20px rgba(245, 184, 0, .45); }
+      .try h2 { margin: 0 0 6px; }
+      .try .btns { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 4px; }
+      .try .btn { padding: 12px 20px; border-radius: 14px; }
+      .try .btn-store { min-width: 0; }
+      .try .btn[disabled] { opacity: .55; cursor: default; }
+      .say { margin: 12px 0 0; color: #d8d4c8; min-height: 1.6em; }
+      .say.err { color: #ffb4a8; }
+      .facts { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; margin: 16px 0 0; padding: 14px 16px; border-radius: 14px; background: #0b0c0f; border: 1px solid #ffffff10; }
+      .facts dt { color: #8a8a86; font-size: .85rem; }
+      .facts dd { margin: 0; font: 500 .9rem 'IBM Plex Mono', ui-monospace, monospace; color: #f1ead9; overflow-wrap: anywhere; min-width: 0; }
+      .facts .copy { margin-left: 8px; font: 600 .72rem var(--hf); color: #F5B800; background: none; border: 1px solid #F5B80066; border-radius: 999px; padding: 2px 9px; cursor: pointer; }
+      .get { margin: 14px 0 0; padding-left: 20px; }
+      /* Try-it console: phone-first, everything wraps, nothing scrolls sideways. */
+      .con { margin: 22px 0 0; padding: 18px 0 0; border-top: 1px solid #ffffff12; min-width: 0; }
+      .con h3 { margin: 0 0 4px; font: 700 1.1rem var(--hf); }
+      .calls { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+      .calls button { font: 500 .8rem 'IBM Plex Mono', ui-monospace, monospace; color: #d8d4c8; background: #0b0c0f; border: 1px solid #ffffff1c; border-radius: 999px; padding: 7px 12px; cursor: pointer; }
+      .calls button:hover { border-color: #F5B80088; color: #f1ead9; }
+      .calls button[aria-pressed="true"] { background: #F5B800; border-color: #F5B800; color: #000; font-weight: 600; }
+      .pane { margin: 16px 0 0; padding: 16px; border-radius: 16px; background: #0b0c0f; border: 1px solid #ffffff10; min-width: 0; }
+      .pane .what { margin: 0 0 12px; color: #c9c4b6; font-size: .92rem; }
+      .pane label { display: block; margin: 12px 0 6px; font: 600 .78rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #8a8a86; }
+      .pane textarea, .pane input { display: block; width: 100%; box-sizing: border-box; background: #101114; color: #f1ead9; border: 1px solid #ffffff1c; border-radius: 10px; padding: 10px 12px; font: 500 .85rem/1.5 'IBM Plex Mono', ui-monospace, monospace; }
+      .pane textarea { min-height: 84px; resize: vertical; }
+      .pane textarea:focus, .pane input:focus { outline: none; border-color: #F5B800aa; }
+      .pane .btns { margin: 14px 0 0; }
+      .pane .btn { padding: 10px 18px; border-radius: 12px; font-size: .92rem; }
+      .pane .btn-store { min-width: 0; }
+      .io { margin: 14px 0 0; }
+      .io h4 { margin: 14px 0 0; font: 600 .78rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #8a8a86; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      @media (max-width: 480px) { .try { padding: 18px 14px; } .pane { padding: 12px; } }
+      .io pre { margin: 6px 0 0; max-height: 360px; overflow-y: auto; overflow-x: hidden; }
+      .io pre.err code { color: #ffb4a8; }
+      .io .copy { font: 600 .72rem var(--hf); letter-spacing: 0; text-transform: none; color: #F5B800; background: none; border: 1px solid #F5B80066; border-radius: 999px; padding: 2px 9px; cursor: pointer; }
+      [hidden] { display: none !important; }
+
+      .routes { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 18px 0; }
+      .route { display: flex; flex-direction: column; padding: 18px; border-radius: 18px; background: #101114; border: 1px solid #ffffff12; min-width: 0; }
+      .route h3 { margin: 0 0 4px; font: 700 1.1rem var(--hf); }
+      .route p { margin: 0; color: #c9c4b6; font-size: .92rem; }
+      .route .more { margin-top: auto; padding-top: 6px; font-size: .9rem; }
+      .route .more a { color: #F5B800; }
+
+      .tag { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: #ffffff14; color: #cfcabd; }
+      .tag.live { background: #F5B800; color: #000; }
+      .status { list-style: none; padding: 0; margin: 12px 0; }
+      .status li { padding: 10px 0; border-bottom: 1px solid #ffffff0d; display: flex; gap: 12px; align-items: baseline; }
+      .status .tag { flex: none; min-width: 78px; text-align: center; }
+      .status small { color: #8a8a86; }
+      .status code, .route p code { font-size: .82em; }
+    </style>
+  </head>
+  <body>
+    <div class="beta-banner">bWalletX is in <strong>beta</strong>: test with small amounts.</div>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="30" /><span>bWallet<span class="gold">X</span></span></a>
+        <nav aria-label="Pages">
+          <a href="/features">Features</a><a href="/exchange">Exchange</a><a href="/social">Social</a><a href="/agent">Agents</a><a href="/extension">Extension</a><a href="/developers">Developers</a>
+        </nav>
+        <span class="nav-cta"><a class="dl-btn" href="/get">Download</a><a class="web-btn" href="https://web.bwalletx.com" target="_blank" rel="noopener">Web &rarr;</a></span>
+      </div>
+    </header>
+    <script src="/nav.js"></script>
+    <main class="ext">
+      <p class="kicker">bWalletX API</p>
+      <h1>Connect to the bWallet<span class="gold">X</span> API</h1>
+      <p class="lede">bWalletX speaks BRC-100, the open wallet standard. Connect your wallet below and run real calls against it in the console. Then pick how you want to build. No API keys, no sign-up.</p>
+
+      <section class="try" aria-labelledby="try-h">
+        <h2 id="try-h">Try it now</h2>
+        <p class="small">Read-only. This page never asks for a payment and never spends.</p>
+        <div class="btns">
+          <button type="button" class="btn btn-store" id="bwx-connect">Connect bWalletX</button>
+          <button type="button" class="btn btn-ghost" id="bwx-off" hidden>Disconnect</button>
+        </div>
+        <p class="say" id="bwx-say" aria-live="polite">Not connected.</p>
+
+        <dl class="facts" id="bwx-facts" hidden>
+          <dt>Identity key</dt><dd><span id="f-key"></span><button type="button" class="copy" id="f-copy">Copy</button></dd>
+          <dt>Network</dt><dd id="f-net"></dd>
+          <dt>Wallet version</dt><dd id="f-ver"></dd>
+          <dt>Connected via</dt><dd id="f-via"></dd>
+          <dt>Name</dt><dd id="f-name"></dd>
+        </dl>
+
+        <div id="bwx-get" hidden>
+          <ul class="get">
+            <li>On a computer: <a href="/extension">install the bWalletX extension</a> for Chrome or Brave, then reload this page.</li>
+            <li>On a phone: open <b>bwalletx.com/api</b> in the browser inside the bWalletX app.</li>
+            <li>Phone or web wallet: tap Connect again and pair with the QR code or Open bWalletX.</li>
+          </ul>
+        </div>
+
+        <div class="con" id="bwx-con" hidden>
+          <h3>Console</h3>
+          <p class="small">Pick a call to run it against your own wallet. Edit the arguments and press Run to try again. Only read-only calls and a test signature are on the list; nothing here can pay or change your wallet.</p>
+          <ul class="calls" id="con-calls" aria-label="BRC-100 calls"></ul>
+          <div class="pane" id="con-pane">
+            <p class="what" id="con-what"></p>
+            <div id="con-msg-box" hidden>
+              <label for="con-msg">Message</label>
+              <input id="con-msg" type="text" autocomplete="off" spellcheck="false" />
+            </div>
+            <label for="con-args">Arguments (JSON)</label>
+            <textarea id="con-args" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+            <div class="btns">
+              <button type="button" class="btn btn-store" id="con-run">Run</button>
+              <button type="button" class="btn btn-ghost" id="con-code">Copy code</button>
+              <button type="button" class="btn btn-ghost" id="con-reset">Reset</button>
+            </div>
+            <p class="say" id="con-say" aria-live="polite"></p>
+            <div class="io" id="con-io" hidden>
+              <h4>Request</h4>
+              <pre><code id="con-req"></code></pre>
+              <h4>Response <button type="button" class="copy" id="con-copy">Copy full</button></h4>
+              <pre id="con-res-pre"><code id="con-res"></code></pre>
+            </div>
+          </div>
+        </div>
+        <p class="small" id="bwx-note" hidden>The name comes from our public paymail lookup (<code>pay.bwallet.space</code>), which is the only request this page makes for you. Disconnect makes this page forget your wallet.</p>
+      </section>
+
+      <h2>Pick your route</h2>
+      <div class="routes">
+        <div class="route">
+          <h3>Connect in the browser</h3>
+          <p>One script finds bWalletX by BRC-100 discovery. You get the full wallet interface, the same as <code>window.CWI</code>.</p>
+          <pre><code>&lt;script src="https://bwalletx.com/connect.js"&gt;&lt;/script&gt;
+const { wallet, identityKey } = await bWalletX.connect();
+const { signature } = await wallet.createSignature({ data, protocolID: [1, 'my app'], keyID: '1' });</code></pre>
+          <p class="more"><a href="/developers">Developers quick start &rarr;</a> · <a href="https://www.npmjs.com/package/@bwalletx/connect">@bwalletx/connect</a></p>
+        </div>
+        <div class="route">
+          <h3>Sign in with bWalletX</h3>
+          <p>The wallet signs a one-time challenge from your server. Your server checks it with <code>@bsv/sdk</code>. The identity key is the user ID.</p>
+          <pre><code>&lt;script src="https://bwalletx.com/connect.js"&gt;&lt;/script&gt;
+const r = await bWalletX.signIn({ challenge: (identityKey) =&gt; post('/auth/bwalletx/challenge', { identityKey }) });
+await post('/auth/bwalletx/verify', { identityKey: r.identityKey, nonce: r.nonce, signature: r.signature });</code></pre>
+          <p class="more"><a href="/connect">Sign-in guide &rarr;</a> · <a href="/sign-in-button">the button</a></p>
+        </div>
+        <div class="route">
+          <h3>Local agent API and MCP</h3>
+          <p><code>bwalletx serve</code> runs an agent account as a BRC-100 wallet on <code>localhost:3321</code>, where sites already look for a desktop wallet. <code>bwalletx mcp</code> gives AI agents the same account, inside your limits.</p>
+          <pre><code>npm i -g bwalletx
+bwalletx serve -a trader --origin localhost:3000   # key-file agent accounts only
+claude mcp add bwalletx -- npx -y bwalletx mcp</code></pre>
+          <p class="more"><a href="/cli">CLI &rarr;</a> · <a href="/mcp">MCP &rarr;</a></p>
+        </div>
+        <div class="route">
+          <h3>Public read APIs</h3>
+          <p>Open endpoints, no key: look up names and profiles for a wallet, and let agents list and buy Store items with their own wallet.</p>
+          <pre><code>curl 'https://pay.bwallet.space/api/paymail/lookup?key=&lt;identityKey&gt;'
+curl https://pay.bwallet.space/api/paymail/id/npg@bwalletx.com
+curl https://bwalletx.com/api/agent/products</code></pre>
+          <p class="more"><a href="https://docs.bwalletx.com/developers/public-apis/">Public APIs &rarr;</a> · <a href="/.well-known/agent.json">agent.json</a></p>
+        </div>
+      </div>
+
+      <h2>What works today</h2>
+      <ul class="status">
+        <li><span class="tag live">&check; Live</span><span>Try-it console &check; on this page: run read-only BRC-100 calls (<code>getPublicKey</code>, <code>listOutputs</code>, <code>listActions</code> and more) and a test <code>createSignature</code> against your own wallet, then copy the code</span></li>
+        <li><span class="tag live">&check; Live</span><span>Connect from Chrome or Brave with the bWalletX extension, or from the browser inside the bWalletX app</span></li>
+        <li><span class="tag live">&check; Live</span><span>Phone pairing on this page: on a computer without the extension, scan the QR with bWalletX; on a phone, Connect opens bWalletX and it brings you back here (bWalletX 5.2.61 or later)</span></li>
+        <li><span class="tag live">&check; Live</span><span>Every BRC-100 call (sign, encrypt, pay, keys), each one approved by the user in their wallet</span></li>
+        <li><span class="tag live">&check; Live</span><span>Sign in with bWalletX: <code>connect.js</code> and <code>@bwalletx/connect</code> 0.9.0 on npm. You run the two server routes</span></li>
+        <li><span class="tag live">&check; Live</span><span>Phone and web wallet pairing by QR code, on the <a href="/connect">sign-in guide</a></span></li>
+        <li><span class="tag live">&check; Live</span><span><code>bwalletx serve</code> on localhost:3321 and <code>bwalletx mcp</code> (CLI 0.5.0 on npm)</span></li>
+        <li><span class="tag live">&check; Live</span><span>Public read APIs: paymail names, profiles and the name log, and the agent Store API</span></li>
+        <li><span class="tag">Not built</span><span>Webhooks. <small>Nothing calls your server when something happens in a wallet.</small></span></li>
+        <li><span class="tag">Not built</span><span>An account API with API keys. <small>No server-side access to a user's wallet or balance; everything goes through the user's own wallet.</small></span></li>
+        <li><span class="tag">Not built</span><span>Hosted sign-in or an OAuth-style redirect. <small>You verify the signature on your own server.</small></span></li>
+        <li><span class="tag">Not built</span><span>A test wallet. <small>No testnet build or headless bWalletX; test your server with <code>ProtoWallet</code> from <code>@bsv/sdk</code>.</small></span></li>
+      </ul>
+
+      <p class="small" style="margin-top: 40px">Full guides: <a href="https://docs.bwalletx.com/developers/connect/">docs.bwalletx.com</a> · All the tools: <a href="/build-on-b">Build on b</a> · Questions: <a href="mailto:support@bwalletx.com">support@bwalletx.com</a></p>
+    </main>
+    <!-- connect.js is the fallback if the CDN copy of @bwalletx/connect (first in <head>) is blocked. -->
+    <script src="/connect.js" defer></script>
+    <script>
+      (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        var wallet = null, method = null, identityKey = null;
+        var btnConnect = $('bwx-connect'), btnOff = $('bwx-off');
+        var VIA = { extension: 'bWalletX extension', 'in-app': 'bWalletX app', pairing: 'Paired phone', wallet: 'Wallet' };
+        var LIB_TAG = '<script src="https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.9.0/dist/bwalletx-connect.global.js"\n  integrity="sha384-ljVpAVRFkV0Eog6yjxI9c5nJKl0Ri9p77SuIPOohuhh6O1SygKqR1cprJ7kJfrK5" crossorigin="anonymous"></' + 'script>';
+
+        // The console's allowlist. These are the ONLY wallet methods this page will ever call from the console:
+        // read-only calls plus createSignature. Nothing that spends or changes state (createAction, signAction,
+        // internalizeAction, relinquish*, acquireCertificate, ...) is here, and run() refuses any name not listed.
+        var CALLS = Object.freeze({
+          getPublicKey: Object.freeze({ args: { identityKey: true }, what: 'Your identity public key. Apps use it as your user ID.' }),
+          getNetwork: Object.freeze({ args: {}, what: 'Which network the wallet is on: mainnet or testnet.' }),
+          getVersion: Object.freeze({ args: {}, what: 'The wallet’s name and version.' }),
+          getHeight: Object.freeze({ args: {}, what: 'The current block height, as the wallet sees it.' }),
+          isAuthenticated: Object.freeze({ args: {}, what: 'Whether the wallet is unlocked and ready.' }),
+          listOutputs: Object.freeze({ args: { basket: 'default', limit: 5 }, what: 'Coins in a basket of your wallet. Read-only: it lists, it doesn’t move anything.' }),
+          listActions: Object.freeze({ args: { labels: [], limit: 5 }, what: 'Your recent transactions (actions). Read-only.' }),
+          createSignature: Object.freeze({ args: { protocolID: [1, 'bwalletx api test'], keyID: '1', counterparty: 'anyone' }, sign: true, what: 'Signs your message with a key derived from your identity key. Your wallet asks you first. Nothing is sent anywhere.' }),
+        });
+        var ORDER = ['getPublicKey', 'getNetwork', 'getVersion', 'getHeight', 'isAuthenticated', 'listOutputs', 'listActions', 'createSignature'];
+        // createSignature takes only these keys from the box; the data always comes from the Message field.
+        var SIG_KEYS = ['protocolID', 'keyID', 'counterparty'];
+        var PAYMENT_PROTOCOL = '3241645161d8'; // BRC-29 payment keys: never sign with these here.
+
+        function allowed(name) { return Object.prototype.hasOwnProperty.call(CALLS, name); }
+
+        function say(msg, isErr) { var el = $('bwx-say'); el.textContent = msg; el.className = 'say' + (isErr ? ' err' : ''); }
+        function conSay(msg, isErr) { var el = $('con-say'); el.textContent = msg; el.className = 'say' + (isErr ? ' err' : ''); }
+        function short(k) { return k && k.length > 12 ? k.slice(0, 4) + '…' + k.slice(-4) : k || ''; }
+        function why(e) {
+          var m = (e && e.message) || String(e || '');
+          if (/denied|reject|cancel|declin|refus/i.test(m)) return 'You said no in the wallet. Nothing happened.';
+          return m || 'Something went wrong.';
+        }
+        function show(id, on) { $(id).hidden = !on; }
+        function copy(text, btn, label) {
+          function done(ok) { btn.textContent = ok ? 'Copied' : 'Copy failed'; setTimeout(function () { btn.textContent = label; }, 1500); }
+          function fallback() {
+            var t = document.createElement('textarea');
+            t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+            document.body.appendChild(t); t.select();
+            var ok = false;
+            try { ok = document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(t);
+            done(ok);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
+          else fallback();
+        }
+
+        // Back from bWalletX on a phone: index.html finished the pairing and sent the user back here (this tab only).
+        var resumedHere = false;
+        try { resumedHere = sessionStorage.getItem('bwx:returned') === location.origin + location.pathname; sessionStorage.removeItem('bwx:returned'); } catch (e) { /* private mode */ }
+
+        async function findWallet() {
+          var lib = window.bWalletXConnect;
+          if (lib && lib.connectBwalletX) {
+            // No extension or bWalletX browser: pair. A computer shows a QR to scan with bWalletX; a phone shows
+            // "Open bWalletX" and bWalletX brings the user back (via the home page), where the pairing is reused once.
+            var modal = lib.pairingModal ? lib.pairingModal({ title: 'Connect bWalletX' }) : undefined;
+            try { return await lib.connectBwalletX({ reusePairing: resumedHere, pairing: modal }); }
+            finally { resumedHere = false; if (modal) modal.close(); }
+          }
+          if (window.bWalletX && window.bWalletX.connect) {
+            var r = await window.bWalletX.connect();
+            return { wallet: r.wallet, method: 'extension' };
+          }
+          throw new Error('The connect script did not load. Check your connection and reload.');
+        }
+
+        async function lookupName(key) {
+          try {
+            var ctl = new AbortController();
+            var t = setTimeout(function () { ctl.abort(); }, 5000);
+            var res = await fetch('https://pay.bwallet.space/api/paymail/lookup?key=' + encodeURIComponent(key), { signal: ctl.signal });
+            clearTimeout(t);
+            if (!res.ok) return 'No name yet';
+            var j = await res.json();
+            return j && j.paymail ? '$' + j.alias + ' (' + j.paymail + ')' : 'No name yet';
+          } catch (e) {
+            return 'Lookup failed';
+          }
+        }
+
+        /* ---------- console ---------- */
+        var current = null, runId = 0, fullResponse = '';
+
+        function isBytes(v) { return v.length > 8 && v.every(function (n) { return typeof n === 'number' && n >= 0 && n < 256 && n % 1 === 0; }); }
+        function hexOf(a) { return a.map(function (b) { return ('0' + (b & 255).toString(16)).slice(-2); }).join(''); }
+        // A shortened copy for display: long strings and byte arrays are cut, long lists show the first 10.
+        function trunc(v, depth) {
+          depth = depth || 0;
+          if (typeof v === 'string') return v.length > 72 ? v.slice(0, 40) + '…' + v.slice(-16) + ' (' + v.length + ' chars)' : v;
+          if (Array.isArray(v)) {
+            if (isBytes(v)) { var h = hexOf(v); return '<' + v.length + ' bytes> ' + (h.length > 48 ? h.slice(0, 28) + '…' + h.slice(-12) : h); }
+            if (depth > 6) return '[…]';
+            var out = v.slice(0, 10).map(function (x) { return trunc(x, depth + 1); });
+            if (v.length > 10) out.push('… ' + (v.length - 10) + ' more');
+            return out;
+          }
+          if (v && typeof v === 'object') {
+            if (depth > 6) return '{…}';
+            var o = {};
+            Object.keys(v).forEach(function (k) { o[k] = trunc(v[k], depth + 1); });
+            return o;
+          }
+          return v;
+        }
+        // JSON with short lists of plain values kept on one line, e.g. "protocolID": [1, "bwalletx api test"].
+        function pretty(v, ind) {
+          ind = ind || '';
+          var n = ind + '  ';
+          if (Array.isArray(v)) {
+            if (!v.length) return '[]';
+            if (v.every(function (x) { return x === null || typeof x !== 'object'; })) {
+              var one = '[' + v.map(function (x) { return JSON.stringify(x === undefined ? null : x); }).join(', ') + ']';
+              if (one.length <= 60) return one;
+            }
+            return '[\n' + v.map(function (x) { return n + pretty(x, n); }).join(',\n') + '\n' + ind + ']';
+          }
+          if (v && typeof v === 'object') {
+            var ks = Object.keys(v).filter(function (k) { return v[k] !== undefined && typeof v[k] !== 'function'; });
+            if (!ks.length) return '{}';
+            return '{\n' + ks.map(function (k) { return n + JSON.stringify(k) + ': ' + pretty(v[k], n); }).join(',\n') + '\n' + ind + '}';
+          }
+          var j = JSON.stringify(v);
+          return j === undefined ? 'null' : j;
+        }
+        function fitArgs() { var t = $('con-args'); t.rows = Math.min(14, Math.max(3, t.value.split('\n').length + 1)); }
+
+        function parseArgs() {
+          var text = $('con-args').value.trim() || '{}';
+          var a;
+          try { a = JSON.parse(text); } catch (e) { throw { plain: 'The arguments aren’t valid JSON: ' + e.message }; }
+          if (!a || typeof a !== 'object' || Array.isArray(a)) throw { plain: 'The arguments must be a JSON object, like {}.' };
+          return a;
+        }
+
+        // Build the exact args object the wallet gets.
+        function buildArgs(name, a) {
+          if (!CALLS[name].sign) return a;
+          var out = {};
+          SIG_KEYS.forEach(function (k) { if (k in a) out[k] = a[k]; });
+          if (Array.isArray(out.protocolID) && String(out.protocolID[1]).trim() === PAYMENT_PROTOCOL) {
+            throw { plain: 'That protocol ID is for payment keys. This page won’t sign with it.' };
+          }
+          out.data = Array.from(new TextEncoder().encode($('con-msg').value));
+          return out;
+        }
+
+        function select(name) {
+          if (!allowed(name)) return;
+          current = name;
+          runId++; // a reply to an older run won't show up under this call
+          [].forEach.call($('con-calls').querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.dataset.call === name ? 'true' : 'false'); });
+          $('con-what').textContent = CALLS[name].what;
+          $('con-args').value = pretty(CALLS[name].args);
+          fitArgs();
+          show('con-msg-box', !!CALLS[name].sign);
+          if (CALLS[name].sign) $('con-msg').value = 'bwalletx.com/api test ' + new Date().toISOString();
+          $('con-run').disabled = false;
+          show('con-io', false);
+          conSay(CALLS[name].sign ? 'Edit the message if you like, then press Run. Your wallet will ask you to approve.' : '');
+          if (!CALLS[name].sign) run();
+        }
+
+        async function run() {
+          var name = current;
+          if (!allowed(name)) { conSay('That call isn’t allowed on this page.', true); return; }
+          if (!wallet) { conSay('Not connected. Press Connect bWalletX first.', true); return; }
+          var args;
+          try { args = buildArgs(name, parseArgs()); } catch (e) { conSay(e.plain || why(e), true); return; }
+          var my = ++runId;
+          $('con-req').textContent = 'await wallet.' + name + '(' + pretty(trunc(args)) + ')';
+          $('con-res').textContent = '…';
+          $('con-res-pre').className = '';
+          fullResponse = '';
+          show('con-io', true);
+          if (typeof wallet[name] !== 'function') { showError(my, name, { message: 'not supported' }, true); return; }
+          $('con-run').disabled = true;
+          conSay(CALLS[name].sign ? 'Approve the signature in bWalletX…' : 'Waiting for the wallet…');
+          try {
+            var res = await wallet[name].call(wallet, args);
+            if (my !== runId) return;
+            fullResponse = JSON.stringify(res === undefined ? null : res, null, 2);
+            $('con-res').textContent = pretty(trunc(res === undefined ? null : res));
+            conSay('Done.');
+          } catch (e) {
+            showError(my, name, e, false);
+          } finally {
+            if (my === runId) $('con-run').disabled = false;
+          }
+        }
+
+        function showError(my, name, e, missing) {
+          if (my !== runId) return;
+          var m = (e && e.message) || String(e || '');
+          var msg;
+          if (missing || /not (yet )?(implemented|supported)|unsupported|unknown (method|call)|no such method|is not a function/i.test(m) || (e && /NOT_IMPLEMENTED|UNSUPPORTED/.test(e.code || ''))) {
+            msg = 'Your wallet doesn’t support ' + name + '.';
+          } else if (/denied|reject|cancel|declin|refus/i.test(m)) {
+            msg = 'You said no in the wallet. Nothing happened.';
+          } else if (/lock|not authenticated/i.test(m)) {
+            msg = 'Your wallet is locked. Unlock it and press Run again.';
+          } else {
+            msg = 'The wallet answered with an error: ' + (m || 'no details');
+          }
+          var detail = { error: { code: (e && e.code) || null, message: m || null } };
+          fullResponse = pretty(detail);
+          $('con-res').textContent = fullResponse;
+          $('con-res-pre').className = 'err';
+          $('con-run').disabled = false;
+          conSay(msg, true);
+        }
+
+        function snippet(name) {
+          var a;
+          try { a = parseArgs(); } catch (e) { a = CALLS[name].args; }
+          var lines = [LIB_TAG, '<script type="module">', '  const { wallet } = await bWalletXConnect.connectBwalletX();', '  await bWalletXConnect.waitIfLocked(wallet);'];
+          if (CALLS[name].sign) {
+            lines.push('  const message = ' + JSON.stringify($('con-msg').value) + ';');
+            lines.push('  const result = await wallet.createSignature({');
+            lines.push('    data: Array.from(new TextEncoder().encode(message)),');
+            SIG_KEYS.forEach(function (k) { if (k in a) lines.push('    ' + k + ': ' + pretty(a[k], '    ') + ','); });
+            lines.push('  });');
+          } else {
+            lines.push('  const result = await wallet.' + name + '(' + JSON.stringify(a, null, 2).replace(/\n/g, '\n  ') + ');');
+          }
+          lines.push('  console.log(result);', '</' + 'script>');
+          return lines.join('\n');
+        }
+
+        ORDER.forEach(function (name) {
+          var li = document.createElement('li');
+          var b = document.createElement('button');
+          b.type = 'button'; b.dataset.call = name; b.textContent = name; b.setAttribute('aria-pressed', 'false');
+          b.addEventListener('click', function () { select(name); });
+          li.appendChild(b); $('con-calls').appendChild(li);
+        });
+        $('con-run').addEventListener('click', run);
+        $('con-args').addEventListener('input', fitArgs);
+        $('con-reset').addEventListener('click', function () { if (current) select(current); });
+        $('con-code').addEventListener('click', function () { if (current) copy(snippet(current), $('con-code'), 'Copy code'); });
+        $('con-copy').addEventListener('click', function () { if (fullResponse) copy(fullResponse, $('con-copy'), 'Copy full'); });
+
+        function resetConsole() {
+          current = null; runId++; fullResponse = '';
+          [].forEach.call($('con-calls').querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', 'false'); });
+          $('con-what').textContent = 'Pick a call above.';
+          $('con-args').value = '';
+          fitArgs();
+          $('con-run').disabled = true;
+          show('con-msg-box', false); show('con-io', false);
+          conSay('');
+        }
+        resetConsole();
+
+        /* ---------- connect ---------- */
+        btnConnect.addEventListener('click', async function () {
+          btnConnect.disabled = true;
+          show('bwx-get', false);
+          say('Looking for bWalletX…');
+          try {
+            var found = await findWallet();
+            wallet = found.wallet; method = found.method;
+            say('Found it. Approve in bWalletX…');
+            var lib = window.bWalletXConnect;
+            if (lib && lib.waitIfLocked) await lib.waitIfLocked(wallet);
+            else await wallet.waitForAuthentication({}).catch(function () {});
+            identityKey = (await wallet.getPublicKey({ identityKey: true })).publicKey;
+            var net = await wallet.getNetwork({}).then(function (r) { return r.network; }, function () { return 'not reported'; });
+            var ver = await wallet.getVersion({}).then(function (r) { return r.version; }, function () { return 'not reported'; });
+            $('f-key').textContent = short(identityKey);
+            $('f-key').title = identityKey;
+            $('f-net').textContent = net;
+            $('f-ver').textContent = ver;
+            $('f-via').textContent = VIA[method] || method;
+            $('f-name').textContent = 'Looking up…';
+            show('bwx-facts', true); show('bwx-note', true); show('bwx-con', true);
+            btnConnect.hidden = true; btnOff.hidden = false;
+            say('Connected. Try a call in the console below.');
+            $('f-name').textContent = await lookupName(identityKey);
+          } catch (e) {
+            wallet = null;
+            if (e && e.message === 'cancelled') {
+              say('Not connected.');
+            } else if (e && e.code === 'RETURNED_IN_ANOTHER_TAB') {
+              say('You connected bWalletX in another tab. Carry on there, or reload this page.');
+            } else if (e && (e.code === 'NOT_FOUND' || e.code === 'NOT_INSTALLED')) {
+              say('bWalletX isn’t in this browser.', true);
+              show('bwx-get', true);
+            } else {
+              say('Could not connect: ' + why(e), true);
+            }
+          } finally {
+            btnConnect.disabled = false;
+          }
+        });
+
+        btnOff.addEventListener('click', function () {
+          var lib = window.bWalletXConnect;
+          if (method === 'pairing' && lib && lib.clearPairing) { try { lib.clearPairing(); } catch (e) {} }
+          wallet = null; method = null; identityKey = null;
+          ['bwx-facts', 'bwx-con', 'bwx-note', 'bwx-get'].forEach(function (id) { show(id, false); });
+          resetConsole();
+          btnConnect.hidden = false; btnOff.hidden = true;
+          say('Disconnected. This page has forgotten your wallet.');
+        });
+
+        $('f-copy').addEventListener('click', function () { if (identityKey) copy(identityKey, $('f-copy'), 'Copy'); });
+        // After the deferred connect script has run (it loads before DOMContentLoaded).
+        if (resumedHere) document.addEventListener('DOMContentLoaded', function () { btnConnect.click(); });
+      })();
+    </script>
+  </body>
+</html>

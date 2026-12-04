@@ -81,7 +81,7 @@
     <main>
       <p><a href="/">← bWalletX</a></p>
       <h1>Privacy Policy</h1>
-      <p class="meta">bWalletX (Beta) · Effective 6 October 2026</p>
+      <p class="meta">bWalletX (Beta) · Effective 6 October 2026 · Updated 15 November 2026</p>
 
       <p class="notice">
         bWalletX is published by The Bitcoin Corporation Ltd and is based on the open-source Yours Wallet (MIT licence).
@@ -92,12 +92,14 @@
       <h2>Summary</h2>
       <p>
         bWalletX is non-custodial: your private keys and recovery phrase never leave your device, and we can't move your
-        money. To run chat, names, contacts and calls, our own service (bit-sign, operated by The Bitcoin Corporation
+        money. To run chat, names, contacts and calls, our own service (bChatX, operated by The Bitcoin Corporation
         Ltd) keeps the data listed under
         <a href="#service">What our service keeps</a>, linked to your wallet's identity key. If you use bChat on a
         phone, our push server also keeps your device's push token and notification settings so it can notify you (see
-        <a href="#push">Notifications</a>). We use all of this only to run those features. We don't collect your email
-        (unless you choose Continue with Google), phone number, location, advertising identifiers, analytics or crash
+        <a href="#push">Notifications</a>). We use all of this only to run those features. Conversations with b, our
+        assistant, are different: b is our team, and we read and keep them to fix bugs and improve the app, whether a
+        message was free or paid (see <a href="#b">Conversations with b</a>). We don't collect your email
+        address, phone number, location, advertising identifiers, analytics or crash
         reports, and we don't track you, sell your data or use it for advertising.
       </p>
 
@@ -138,7 +140,7 @@
         </li>
         <li>
           <b>Names and payments to names:</b> when you send to a $handle, paymail or OpNS name, or look up your own
-          name, the app asks 1Sat indexers (including OpNS), bit-sign and the paymail service of the address's domain
+          name, the app asks 1Sat indexers (including OpNS), bChatX and the paymail service of the address's domain
           (for example HandCash for <code>@handcash.io</code>) to resolve that name to a payment destination. Those
           services see the name being looked up.
         </li>
@@ -155,9 +157,10 @@
           <b>$b assistant (optional):</b> nothing is sent until you allow it in the app. In bWallet from the App Store
           and Google Play, $b uses your own AI provider key (Anthropic, OpenAI or OpenRouter) and your message and the
           recent conversation go straight from your phone to that provider. In bWalletX's pay-per-message mode, they go
-          to our server (bitcoinchat.online), which passes them to Anthropic; our server also sees the payment's
+          to our server (bChatX), which passes them to Anthropic; our server also sees the payment's
           transaction id and your bChat sign-in, and Anthropic does not. Your keys, balances, addresses, contacts, chats
-          and files are never sent. You can withdraw consent in Settings › b agent.
+          and files are never sent. You can withdraw consent in Settings › b agent. What we keep from these
+          conversations is under <a href="#b">Conversations with b</a>.
         </li>
         <li>
           <b>Websites you open</b> in the in-app browser receive the requests you make and the responses you approve.
@@ -171,7 +174,7 @@
 
       <h2 id="service">What our service keeps</h2>
       <p>
-        Chat, names, contacts and calls run on bit-sign (<code>bitcoinchat.online</code>), operated by The Bitcoin
+        Chat, names, contacts and calls run on bChatX (<code>bchatx.com</code>; formerly bit-sign and bitcoinchat.online), operated by The Bitcoin
         Corporation Ltd. When you use those features it stores:
       </p>
       <ul>
@@ -194,24 +197,92 @@
         can delete your account and this data from Settings (Delete account), or by contacting us.
       </p>
 
+      <h2 id="b">Conversations with b</h2>
+      <p>
+        b is the bWalletX team's assistant: an AI model (Claude, from Anthropic) run by our server at The Bitcoin
+        Corporation Ltd, answering on our behalf. When you talk to b, you are talking to our company. Chats with b aren't
+        secret from us, because b is us. They travel encrypted over HTTPS, and our team reads them so we can help you.
+        Your keys and 12 words are different: they never leave your device.
+      </p>
+      <ul>
+        <li><b>Free and paid alike:</b> all of this applies the same way, whether a message came from your free allowance or you paid for it.</li>
+        <li>
+          <b>What we keep:</b> each message you send b and b's reply, linked to your account, encrypted on our server.
+        </li>
+        <li>
+          <b>Why:</b> to fix bugs and improve the app and b. We are a small team and we read what people tell b so we can act
+          on it quickly. We never sell conversations, and we don't use them for advertising.
+        </li>
+        <li><b>Training:</b> if we ever use conversations to train or tune a model, we&rsquo;ll remove personal details first and leave out anyone who has opted out. To opt out, email <a href="mailto:support@bwalletx.com?subject=b%20opt-out">support@bwalletx.com</a> with the subject &lsquo;b opt-out&rsquo;. This doesn&rsquo;t stop our team reading your chats. Using your own AI key does.</li>
+        <li><b>Who can read them:</b> only our team and our server can read what we keep. Anthropic processes each message to write the reply.</li>
+        <li><b>How long:</b> up to 180 days. Our team removes older chats.</li>
+        <li>
+          <b>Bug reports:</b> if b sees that a message is a bug, an idea or a complaint, we also put a copy on our
+          team's bug list, with your account and the kind of device you use, so we can follow it up. That copy is not
+          deleted after 180 days. A short summary with no names or quotes may appear on
+          <a href="/bugs">bwalletx.com/bugs</a> or <a href="/ideas">/ideas</a> once we have reviewed it. Ask us and we'll remove your reports.
+        </li>
+        <li>
+          <b>Secrets removed:</b> the wallet refuses to send anything that looks like a recovery phrase, private key or
+          password, and our server strips secrets again before a chat is kept. That check looks only for secrets.
+          Names, amounts and anything else you type stay in the chat. Never type your recovery phrase, private keys or
+          passwords to b.
+        </li>
+        <li>
+          <b>AI provider:</b> each message, with the recent conversation, is sent to our AI provider (Anthropic) to
+          write b's reply. If you use your own AI key instead, your messages go from your device to the provider you
+          chose, under its terms, and they don't come through us. Anything you report to b still comes to us.
+        </li>
+        <li>
+          <b>If a message is paid for:</b> the price is what it costs us to answer, with no margin added. Our server
+          works it out before b replies, from the length of the conversation and the longest reply b could give, so it
+          is a ceiling, and a short reply costs us less than was paid. There is a very small minimum, and a tiny extra
+          amount that ties each payment to its message. Older versions of the app pay a higher fixed price instead.
+        </li>
+        <li>
+          <b>Payment records:</b> the amount, the time, the transaction id and your account, so we can check each
+          payment and stop it being used twice. We keep these until you delete your account. We keep b's answer for 24
+          hours in case it gets lost on the way to you.
+        </li>
+        <li>
+          <b>Deletion:</b> email <a href="mailto:support@bwalletx.com">support@bwalletx.com</a> to ask us to delete
+          your conversations with b and your reports. Deleting your account in Settings doesn't remove these, so please
+          email us as well.
+        </li>
+      </ul>
+      <p>More at <a href="/ask-b#b-is-us">bwalletx.com/ask-b</a>.</p>
+
       <h2 id="kyc">Verified identity (KYC certificates)</h2>
       <p>
-        Identity verification is optional. If you choose to verify, you are sent to bit-sign, which uses Veriff to check
-        your identity document. bit-sign and Veriff keep the verification record under their own privacy policies.
-        bit-sign then issues a private certificate that is stored in your wallet on your device. bWalletX does not
+        Identity verification is optional. If you choose to verify, you are sent to bChatX, which uses Veriff to check
+        your identity document. bChatX and Veriff keep the verification record under their own privacy policies.
+        bChatX then issues a private certificate that is stored in your wallet on your device. bWalletX does not
         upload that certificate anywhere by itself: you choose which details, if any, to reveal to an app or service,
         and only when you approve it.
       </p>
 
-      <h2 id="social">Continue with X or Google (bWalletX only)</h2>
+      <h2 id="social">Link your accounts (bWalletX only)</h2>
       <p>
-        If you choose Continue with X or Continue with Google when creating an account, you sign in on X or Google in
-        your browser and our sign-in service (the bWalletX paymail server, run by The Bitcoin Corporation Ltd) receives
-        your X @name or Gmail address, your display name and your profile photo from them. The app uses these to fill in
-        your name and photo and, if you claim it, to register a verified paymail such as
-        <code>yourname.x@bwalletx.com</code>. We keep that registration so the paymail keeps working. We don't receive
-        your X or Google password, and we don't post anything or read anything else from your account. This option isn't
-        in bWallet from the App Store and Google Play.
+        Creating a wallet needs no social account. Later, you can choose to link X, Google, GitHub, LinkedIn or HandCash
+        under Settings › Identity › Link your accounts. You sign in on that service in your browser and it confirms the
+        account is yours. Your wallet then signs the link with its identity key, so a badge on your profile shows it.
+        The link keeps a one-way hash of the account id and, where there is one, the public handle: your X @name, GitHub
+        login or HandCash $handle. For LinkedIn the badge shows your display name. For Google we keep only an "email
+        verified" tick: your email address is never stored, shown or put into a handle. The link is saved on your device
+        and the bWalletX paymail server (run by The Bitcoin Corporation Ltd) keeps a public copy so others can see the
+        badge. We don't receive your passwords for these services, and we don't post anything or read anything else from
+        your accounts. Linked accounts never hold or unlock your keys. You can unlink an account on the same screen. This
+        option isn't in bWallet from the App Store and Google Play.
+      </p>
+
+      <h2 id="passkey">Passkey wallets</h2>
+      <p>
+        If you create or protect a wallet with a passkey, an encrypted copy of your recovery phrase is made so you can
+        restore with that passkey. It can only be opened with your passkey, which stays in your passwords app or device.
+        The copy is kept on your device and in the recovery file you save, and our service (bChatX) keeps a copy of the
+        encrypted data, without any device label or wallet address, so you can restore on a new device. We can't read
+        it. Removing the passkey in Settings deletes the copy on your device. To ask us to delete the server copy, email
+        <a href="mailto:support@bwalletx.com">support@bwalletx.com</a>.
       </p>
 
       <h2 id="push">Notifications</h2>
@@ -220,7 +291,7 @@
         They're generated on your device.
       </p>
       <p>
-        <b>Push notifications (bChat).</b> When you're signed in to bChat, the app registers your device with our push
+        <b>Push notifications (bChatX).</b> When you're signed in to bChatX, the app registers your device with our push
         server, <code>push.bwalletx.com</code>, run by The Bitcoin Corporation Ltd on a server we rent from Hetzner, so
         you can be told about room mentions and direct messages while the app is closed. On a phone this is on by
         default once you sign in to bChat, and your phone asks for permission first; in the web wallet and Chrome
@@ -275,16 +346,132 @@
         stop. Payment never depends on ratings or reviews. Ask us to delete your tester record at any time.
       </p>
 
+      <h2 id="newsletter">Newsletter, tester news and investor updates</h2>
+      <p>
+        <b>Who we are.</b> The Bitcoin Corporation Ltd (company no. 16735102), Flat 6, 315 Barking Road, London E13 8EE,
+        is the controller. Contact: support@bwalletx.com.
+      </p>
+      <p><b>What we collect, and why.</b></p>
+      <ul>
+        <li>
+          <b>Your email, your name if you give it, and the lists you choose</b> (monthly round-up, tester news): to send
+          you what you asked for. Lawful basis: your consent (UK GDPR Art 6(1)(a)).
+        </li>
+        <li>
+          <b>When you signed up and confirmed, the page you signed up on, and your IP address at sign-up:</b> to show you
+          agreed, as the law requires, and to spot abuse. Lawful basis: legal obligation (6(1)(c)) for the record of your
+          consent, and legitimate interests (6(1)(f)) for your IP address and spotting abuse.
+        </li>
+        <li>
+          <b>For investor updates: your name, email and anything you tell us:</b> to check you're on our register of
+          members, then send the updates. Lawful basis: your consent (6(1)(a)); the check is in our legitimate interests
+          (6(1)(f)), so updates go only to shareholders.
+        </li>
+      </ul>
+      <p>
+        <b>We email only after you confirm.</b> If you don't click the confirmation link, we may send you <b>one</b>
+        reminder to confirm, and nothing else. No newsletter goes to an unconfirmed address.
+      </p>
+      <p><b>Who handles it.</b></p>
+      <ul>
+        <li>
+          It is stored by The Bitcoin Corporation Ltd on our own server (<code>push.bwalletx.com</code>, which we rent
+          from Hetzner).
+        </li>
+        <li>
+          <b>Resend</b> sends our emails for us, as our processor under a data processing agreement. Your email address
+          may be processed in the United States, under the UK Addendum to the EU Standard Contractual Clauses in our
+          agreement with Resend.
+        </li>
+        <li><b>Never sold or shared for advertising.</b> We never put it on chain.</li>
+      </ul>
+      <p><b>How long we keep it.</b></p>
+      <ul>
+        <li>
+          <b>While you're subscribed.</b> If you unsubscribe, we stop emailing you at once and keep your record, marked
+          unsubscribed, so we never email you again by mistake. Ask us and we'll delete everything except your email
+          address and the date.
+        </li>
+        <li><b>Unconfirmed sign-ups:</b> 3 years from the day you signed up, then deleted.</li>
+        <li><b>Proof of your consent:</b> while you're subscribed, plus 3 years.</li>
+        <li><b>Investor-update requests:</b> kept with our decision; ask us to delete them at any time.</li>
+      </ul>
+      <p><b>Your choices and rights.</b></p>
+      <ul>
+        <li>
+          <b>Unsubscribe in one click</b> from the link in any email. It takes effect at once and stops all our
+          newsletter emails.
+        </li>
+        <li>You can ask to see, correct or delete your data, or object to how we use it: write to support@bwalletx.com.</li>
+        <li>You can complain to the Information Commissioner's Office: ico.org.uk, 0303 123 1113.</li>
+      </ul>
+      <p>
+        <b>Investor updates aren't offers.</b> They go only to existing shareholders. Nothing we email is an offer of
+        shares or tokens.
+      </p>
+
+      <h2 id="marketers">b partners and bMarketingX: registering your interest</h2>
+      <p>
+        <b>Who we are.</b> The Bitcoin Corporation Ltd (company no. 16735102), Flat 6, 315 Barking Road, London E13 8EE,
+        is the controller. Contact: support@bwalletx.com.
+      </p>
+      <p>
+        <b>What we collect:</b> your name, your email, and a portfolio link if you give one, plus when you signed up and
+        confirmed, which of our sites you signed up on, and the IP address you signed up from. There's no ID check and no
+        tax details at this stage.
+      </p>
+      <p><b>What we send:</b></p>
+      <ul>
+        <li>an email with a link to confirm;</li>
+        <li><b>if you don't confirm, one reminder after 3 days, and nothing more;</b></li>
+        <li>once you've confirmed, we'll email you once when applications open.</li>
+      </ul>
+      <p>When you confirm, your name, email and portfolio link are also emailed to our director, so he can contact you when applications open.</p>
+      <p><b>Why, and the lawful basis:</b></p>
+      <ul>
+        <li>
+          Emailing you about applications: <b>your consent</b> (UK GDPR Art 6(1)(a)). Withdraw it any time by writing to
+          support@bwalletx.com, and we'll delete your sign-up.
+        </li>
+        <li>Keeping a record of your request, and spotting abuse: <b>our legitimate interests</b> (6(1)(f)).</li>
+      </ul>
+      <p><b>How long we keep it:</b></p>
+      <ul>
+        <li>
+          <b>If you confirmed:</b> until 6 months after applications open, then deleted or anonymised. If applications haven't opened
+          within 12 months of your sign-up, we delete or anonymise it then.
+        </li>
+        <li>
+          <b>If you never confirmed:</b> we keep the unconfirmed request for 3 years from sign-up, then delete or anonymise it. We never
+          email it again after the one reminder.
+        </li>
+      </ul>
+      <p>
+        <b>Who handles it.</b> It's stored on our own server (<code>push.bwalletx.com</code>, which we rent from Hetzner).
+        <b>Resend</b> sends our emails, as our processor. Your email address may be processed in the United States, under
+        the UK Addendum to the EU Standard Contractual Clauses in our agreement with Resend. It's never sold or used for
+        advertising, and never put on chain.
+      </p>
+      <p>
+        <b>Your rights.</b> You can ask to see, correct or delete your data, or object to how we use it, at
+        support@bwalletx.com. You can complain to the Information Commissioner's Office: ico.org.uk, 0303 123 1113.
+      </p>
+      <p>
+        <b>When applications open,</b> applying involves an ID check and tax details. Our full partner and marketer privacy
+        notice explains those, and you'll see it before you apply.
+      </p>
+
       <h2>Your choices</h2>
       <ul>
-        <li>You can delete your account and the data our service keeps from Settings (Delete account).</li>
+        <li>You can delete your account and the data our service keeps from Settings (Delete account). Your conversations with b and your reports are separate: email support@bwalletx.com to have those deleted.</li>
+        <li>The steps, and what deleting does and does not remove, are on our <a href="https://www.bwallet.space/delete">Delete your data</a> page.</li>
         <li>You can delete all app data on your device by signing out in Settings, or by uninstalling the app.</li>
         <li>You can turn biometric unlock off from the lock screen at any time.</li>
         <li>
           You can turn push notifications and message previews off in Settings › Notifications, and remove this device's
           push registration by signing out of bChat.
         </li>
-        <li>You can withdraw consent for the $b assistant in Settings › b agent.</li>
+        <li>You can withdraw consent for the $b assistant in Settings › b agent, and ask us to delete your conversations with b by emailing support@bwalletx.com.</li>
         <li>You can change the remote wallet storage provider in Settings → Wallet Backup.</li>
       </ul>
 

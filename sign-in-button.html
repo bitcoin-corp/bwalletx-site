@@ -3,6 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- @bwalletx/connect 0.9.0, pinned and checked by SRI. First in <head>. bWalletX's phone return (#bwx=ok&…) only lands on the site root, and index.html strips it there before any other script runs. -->
+    <script src="https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.9.0/dist/bwalletx-connect.global.js" integrity="sha384-ljVpAVRFkV0Eog6yjxI9c5nJKl0Ri9p77SuIPOohuhh6O1SygKqR1cprJ7kJfrK5" crossorigin="anonymous" defer></script>
     <title>Add Sign in with bWalletX to your site</title>
     <link rel="canonical" href="https://bwalletx.com/sign-in-button" />
     <meta name="description" content="The standard Sign in with bWalletX button: one tag, gold, dark or light, four sizes, React wrapper, SVG files and brand rules. Also works with bWallet." />
@@ -47,7 +49,6 @@
       .rules > div { border: 1px solid #ffffff14; border-radius: 14px; padding: 4px 18px; }
       #log { font: 12px ui-monospace, monospace; color: #8a8a86; min-height: 1.5em; }
     </style>
-    <script src="https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.2.0/dist/bwalletx-connect.global.js" defer></script>
   </head>
   <body>
     <div class="beta-banner">bWalletX is in <strong>beta</strong>: test with small amounts.</div>
@@ -64,7 +65,7 @@
     <main class="ext">
       <img src="/logo.svg" alt="bWalletX" width="72" height="64" />
       <h1>Add Sign in with bWallet<span class="gold">X</span> to your site</h1>
-      <p class="lede">The standard button, the same one bit-sign uses. One tag draws it, finds the user's wallet and runs the sign-in. The subtitle tells store users it also works with bWallet. You don't need an API key or an account with us.</p>
+      <p class="lede">The standard button, the same one bChatX uses. One tag draws it, finds the user's wallet and runs the sign-in. The subtitle tells store users it also works with bWallet. You don't need an API key or an account with us.</p>
 
       <bwalletx-signin challenge-url="/__demo/none" discover-ms="1200"></bwalletx-signin>
       <p class="small" id="log">Click it: with no bWalletX in this browser it offers "Get bWalletX". (This page has no sign-in server, so with a wallet you'll see an error after it answers.)</p>
@@ -104,17 +105,24 @@
 
       <h2>Add it with a script tag</h2>
       <p>Point <code>challenge-url</code> and <code>verify-url</code> at the two routes from the <a href="/connect">Sign in with bWalletX guide</a> (the <code>@bwalletx/connect/server</code> helpers write them for you).</p>
-      <pre><code>&lt;script src="https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.2.0/dist/bwalletx-connect.global.js"&gt;&lt;/script&gt;
+      <pre><code>&lt;!-- First in &lt;head&gt;, before analytics or any other script.
+     No defer or async, so it runs before them. --&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/@bwalletx/connect@0.9.0/dist/bwalletx-connect.global.js"
+  integrity="sha384-ljVpAVRFkV0Eog6yjxI9c5nJKl0Ri9p77SuIPOohuhh6O1SygKqR1cprJ7kJfrK5"
+  crossorigin="anonymous"&gt;&lt;/script&gt;
+
 &lt;bwalletx-signin
   challenge-url="/auth/bwalletx/challenge"
-  verify-url="/auth/bwalletx/verify"&gt;&lt;/bwalletx-signin&gt;
+  verify-url="/auth/bwalletx/verify"
+  logout-url="/auth/bwalletx/logout"&gt;&lt;/bwalletx-signin&gt;
 &lt;script&gt;
   document.addEventListener('bwalletx-signed-in', (e) =&gt; {
     // e.detail: { identityKey, method, response }. Your verify route has started the session.
     location.assign('/');
   });
 &lt;/script&gt;</code></pre>
-      <p class="small">The same file is on unpkg: <code>https://unpkg.com/@bwalletx/connect@0.2.0/dist/bwalletx-connect.global.js</code>. Pin the version (<code>@0.2.0</code>) so the button can&rsquo;t change under you.</p>
+      <p class="small">The same file is on unpkg: <code>https://unpkg.com/@bwalletx/connect@0.9.0/dist/bwalletx-connect.global.js</code> (same bytes, same <code>integrity</code>). Pin the version (<code>@0.9.0</code>) so the button can&rsquo;t change under you.</p>
+      <p class="small">On a phone, bWalletX signs in on one card and then sends the user back to your site&rsquo;s home page (<code>/#bwx=ok&amp;&hellip;</code>) to finish. So load the same script first in <code>&lt;head&gt;</code> on your home page too, with the button on it or a call to <code>bWalletXConnect.resumeReturnedPairing()</code>. The script takes that return out of the address bar as it loads, which is why it goes before analytics. Needs bWalletX 5.2.61 or later on the phone.</p>
 
       <h2>Install from npm</h2>
       <pre><code>npm i @bwalletx/connect</code></pre>
@@ -149,7 +157,7 @@ export function SignIn() {
         <tr><td><code>challenge-url</code>, <code>verify-url</code></td><td>Run the sign-in on click</td></tr>
         <tr><td><code>get-url</code>, <code>web-url</code></td><td>Where "Get bWalletX" and the web wallet link go</td></tr>
         <tr><td><code>href</code></td><td>Just go to this link on click</td></tr>
-        <tr><td><code>authorize-url</code> <span class="note soon">Coming</span></td><td>Start an OAuth sign-in at auth.bwalletx.com (see below)</td></tr>
+        <tr><td><code>authorize-url</code> <span class="note live">Live</span></td><td>Start an OAuth sign-in at auth.bwalletx.com (see below)</td></tr>
       </table>
       <p>Events: <code>bwalletx-signin</code> on every click (call <code>preventDefault()</code> to run your own flow, such as phone pairing), <code>bwalletx-signed-in</code>, <code>bwalletx-not-found</code> and <code>bwalletx-error</code>. The button is a real <code>&lt;button&gt;</code> with a label for screen readers, a visible focus ring, and no motion when the user has asked for reduced motion.</p>
 
@@ -188,7 +196,7 @@ export function SignIn() {
       </div>
       <p class="small">The code is MIT licensed. The names bWalletX and bWallet and the "b" mark are trademarks and are not covered by the MIT licence: you can use them unchanged to offer sign-in. Full rules: BRAND.md and TRADEMARKS.md in the package.</p>
 
-      <h2 id="oauth">Sign in with bWalletX for any app (OAuth) <span class="note soon">Coming</span></h2>
+      <h2 id="oauth">Sign in with bWalletX for any app (OAuth) <span class="note live">Live</span></h2>
       <p>The button can also start a standard OAuth 2.1 / OpenID Connect sign-in at auth.bwalletx.com, the same way "Sign in with Google" works. Your app sends the user to <code>/authorize</code>. They tap <strong>Open bWalletX</strong> (phone), the web wallet or the Chrome extension, and approve your app on one sheet. Their wallet signs the request with their identity key. You get back a code, swap it for an <code>id_token</code>, and read their identity key and $name. There's no password, nothing is paid, and you run no sign-in routes of your own.</p>
       <pre><code>&lt;bwalletx-signin authorize-url="https://auth.bwalletx.com/authorize"
   client-id="your-client-id" redirect-uri="https://example.com/callback"
@@ -213,8 +221,8 @@ const me = await (await fetch('https://auth.bwalletx.com/userinfo', {
       <p class="small">Scopes: <code>openid</code> (identity key), <code>profile</code> ($name and paymail), <code>bitsign</code> (bit-sign verified level). Tokens are ES256, last 10 minutes, and verify against <code>https://auth.bwalletx.com/.well-known/jwks.json</code>. Codes work once. Apps are on an allowlist for now: ask at <a href="mailto:support@bwalletx.com">support@bwalletx.com</a>. Try it locally with <code>client-id="local-dev"</code> and <code>redirect-uri="http://localhost:3000/callback"</code>.</p>
       <ul class="small">
         <li><span class="note live">Live</span> The button builds the request (authorization code + PKCE S256)</li>
-        <li><span class="note soon">Coming</span> auth.bwalletx.com server: built and tested, waiting for deploy and DNS</li>
-        <li><span class="note soon">Coming</span> The approval sheet in bWalletX: phone, web wallet and Chrome extension, in the next release</li>
+        <li><span class="note live">Live</span> auth.bwalletx.com server: discovery, <code>/authorize</code>, <code>/token</code>, <code>/userinfo</code> and JWKS</li>
+        <li><span class="note live">Live</span> The approval sheet in bWalletX: phone, web wallet and Chrome extension (bWalletX 5.2.64)</li>
         <li><span class="note soon">Coming</span> Self-serve app registration</li>
         <li><span class="note soon">Coming</span> A QR code so your phone can approve a sign-in on a desktop</li>
       </ul>

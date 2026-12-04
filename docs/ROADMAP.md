@@ -115,7 +115,7 @@ When an item changes, update its page and this file in the same PR.
 - Per-transaction chain check during bPhone calls. blog 030
 - Room message limits per minute/hour/day. blog 026
 - Self-serve deletion of an ID check. identity.html
-- OAuth "Sign in with bWalletX for any app": server and wallet sheet built (yours-mobile PR #129); waits for deploy, DNS for auth.bwalletx.com and a wallet release. sign-in-button.html, connect.html
+- OAuth "Sign in with bWalletX for any app": live. auth.bwalletx.com answers (discovery, authorize, token, userinfo, JWKS) and the wallet approval sheet ships in 5.2.64 (yours-mobile PR #129). Still coming: self-serve app registration, desktop QR approval. sign-in-button.html, connect.html
 - CLI selling and listing. cli.html, mcp.html
 - Credits from other issuers. credits.html
 - bTrust: shared keys, passing on, important papers. btrust.html
@@ -123,4 +123,4 @@ When an item changes, update its page and this file in the same PR.
 - bWeb (settings, Ask b add-ons, own versions). bweb.html, bapps.html
 - Like = 1¢ to fund and join the room. bapps.html, bapps/bmovies.html
 - bMovies: per-second streaming, Twatch comments, friend movies, "make me a movie" (not checked in the bMovies repo; bMovies is on hold). bapps/bmovies.html
-- Server licence change to FSL (bit-sign is Open BSV License v4 today). open-source.html
+- Publish the server (bit-sign, bChatX) source-available under the Open BSV License v4. open-source.html

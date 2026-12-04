@@ -5,98 +5,270 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Themes: make bWallet yours</title>
     <link rel="canonical" href="https://bwalletx.com/themes" />
-    <meta name="description" content="Change the look of your wallet. App colours (gold, dark and the new white paper theme), your own card art, and a clean outline b mark. Wallet › ☰ › Theme." />
+    <meta name="description" content="Change the look of your wallet: Gold, Black/White, and the White, Pink, Blue and Yellow paper themes, plus $1 artist editions. Wallet › ☰ › Settings › Theme." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bwalletx.com/themes" />
     <meta property="og:site_name" content="bWalletX" />
     <meta property="og:title" content="Make bWallet yours" />
     <meta property="og:description" content="App colours, your own card art and the white paper theme. Wallet › ☰ › Theme." />
-    <meta property="og:image" content="https://bwalletx.com/og-themes-v1.png" />
+    <meta property="og:image" content="https://bwalletx.com/og-themes-v2.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="A white paper bWallet card with a faint wave and the outline b mark." />
+    <meta property="og:image:alt" content="A drafting-sheet view of a white bWallet card with 85.6 by 54 mm dimension lines, the outline b, and White, Pink, Blue and Yellow paper swatches." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@bWalletX" />
     <meta name="twitter:title" content="Make bWallet yours" />
     <meta name="twitter:description" content="App colours, your own card art and the white paper theme. Wallet › ☰ › Theme." />
-    <meta name="twitter:image" content="https://bwalletx.com/og-themes-v1.png" />
+    <meta name="twitter:image" content="https://bwalletx.com/og-themes-v2.png" />
     <link rel="icon" href="/favicon.ico" />
+    <link id="tman" rel="manifest" href="/theme-apps/manifest-white.json" />
+    <link id="tico" rel="apple-touch-icon" href="/theme-apps/icon-white-180.png" />
+    <meta id="tcol" name="theme-color" content="#f7f6f2" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
     <style>
-      body.paper { --bg: #f7f6f2; --ink: #111111; --muted: #5d5b56; --dim: #8a8780; --card-a: #ffffff; --card-b: #ffffff; --edge: #dcd9d1; --hair: #d9d6ce; background: var(--bg); color: var(--ink); }
-      body.paper .beta-banner { background: #f7f6f2; color: #5d5b56; border-bottom: 1px solid var(--hair); }
-      body.paper .topbar { background: rgba(247, 246, 242, 0.92); border-bottom: 1px solid var(--hair); }
-      body.paper .topbar a, body.paper .brand { color: #111; }
-      body.paper .topbar nav a { color: #5d5b56; }
-      body.paper .dl-btn, body.paper .web-btn { background: #111 !important; color: #f7f6f2 !important; box-shadow: none !important; border: 0 !important; }
-      body.paper .foot { background: var(--bg); border-top: 1px solid var(--hair); color: #5d5b56; }
-      body.paper .foot a { color: #111; }
+      body.paper, body.paper[data-theme="white"] { --paper: #f7f6f2; --sheet: #ffffff; --ink: #111111; --muted: #5d5b56; --dim: #8a8780; --hair: #d9d6ce; --hover: #f0eee8; }
+      body.paper[data-theme="pink"] { --paper: #f4a7c0; --sheet: #ffffff; --ink: #111111; --muted: #2e1a21; --dim: #4a2c37; --hair: #e08aa6; --hover: #ef97b3; }
+      body.paper[data-theme="blue"] { --paper: #8ec5f0; --sheet: #ffffff; --ink: #111111; --muted: #13263a; --dim: #24405c; --hair: #6eaee0; --hover: #7fbbe9; }
+      body.paper[data-theme="yellow"] { --paper: #f7da4a; --sheet: #ffffff; --ink: #111111; --muted: #2e2604; --dim: #4a3d08; --hair: #e0c22e; --hover: #f0d03a; }
+      body.paper { color-scheme: light; }
+      body.paper[data-theme="vexvoid"] { --paper: #000000; --sheet: #050505; --ink: #f2f2f2; --muted: #a6a6a6; --dim: #6e6e6e; --hair: #2b2b2b; --hover: #141414; color-scheme: dark;
+        background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px); }
+
+      body.paper[data-theme="gold"] { --paper: #0b0a08; --sheet: #12100c; --ink: #f2c84b; --muted: #c9ad62; --dim: #8a7748; --hair: #3a3122; --hover: #1a160f; color-scheme: dark; }
+      body.paper[data-theme="dark"] { --paper: #161616; --sheet: #1e1e1e; --ink: #f4f4f4; --muted: #b0b0b0; --dim: #7a7a7a; --hair: #3a3a3a; --hover: #232323; color-scheme: dark; }
+      body.paper[data-theme="npg"] { --paper: #050005; --sheet: #0d020a; --ink: #ff3b9a; --muted: #f7a8cf; --dim: #a05a80; --hair: #4a0f32; --hover: #1a0612; color-scheme: dark; }
+      body.paper[data-theme="npgx"] { --paper: #000000; --sheet: #0a0a0a; --ink: #ff0040; --muted: #d4d4d4; --dim: #ff4d6d; --hair: #5a0018; --hover: #160006; --xf: 'Orbitron', 'IBM Plex Mono', monospace; color-scheme: dark; color: #f2f2f2;
+        background-image: linear-gradient(rgba(255,0,64,.16) 1px, transparent 1px), linear-gradient(90deg, rgba(255,0,64,.16) 1px, transparent 1px), linear-gradient(rgba(255,0,64,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,0,64,.06) 1px, transparent 1px); }
+      body.paper[data-theme="npgx"] .tp h1, body.paper[data-theme="npgx"] .tp h2 { color: #fff; }
+      body.paper[data-theme="npgx"] .tp p, body.paper[data-theme="npgx"] .tp li { color: #d4d4d4; }
+      body.paper[data-theme="npgx"] .tp .num, body.paper[data-theme="npgx"] .lbl, body.paper[data-theme="npgx"] .themes h3, body.paper[data-theme="npgx"] .cards figcaption b, body.paper[data-theme="npgx"] .tblock { font-family: var(--xf) !important; color: #ff0040; }
+      body.paper[data-theme="npgx"] .tp a { color: #ff4d6d; }
+      body.paper[data-theme="npgx"] .tp a.ibtn, body.paper[data-theme="npgx"] .tp .btn:not(.sec), body.paper[data-theme="npgx"] .pill.live { color: #000 !important; }
+      body.paper[data-theme="npg"] h1, body.paper[data-theme="npg"] h2 { text-shadow: 0 0 18px rgba(255,59,154,.55); }
+      body.paper[data-theme="npgx"] h1, body.paper[data-theme="npgx"] h2 { text-shadow: 3px 0 rgba(255,0,64,.85), -2px 0 rgba(255,255,255,.35); }
+      .slop, .npgcredit, .npgxcredit, .npglede, .npgxlede, .glede, .dlede, .npgcard, .npgxlive { display: none; }
+      body.paper[data-theme="npg"] .slop, body.paper[data-theme="npgx"] .slop { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; opacity: .55; }
+      body.paper[data-theme="npgx"] .slop { opacity: .7; }
+      body.paper[data-theme="npg"] .npgcredit, body.paper[data-theme="npgx"] .npgxcredit, body.paper[data-theme="npgx"] .npgxlive { display: block; }
+      body.paper[data-theme="npg"] .npglede, body.paper[data-theme="npgx"] .npgxlede, body.paper[data-theme="gold"] .glede, body.paper[data-theme="dark"] .dlede { display: inline; }
+      body.paper[data-theme="npg"] .plede, body.paper[data-theme="npgx"] .plede, body.paper[data-theme="gold"] .plede, body.paper[data-theme="dark"] .plede { display: none; }
+      .npgcredit, .npgxcredit { margin: 18px 0 0; font: 500 .7rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+      .npgcredit a, .npgxcredit a { color: var(--ink); }
+      .npgxlive { margin: 14px 0 0; padding: 10px 12px; border: 1px dashed var(--ink); font: 500 .74rem var(--mono); letter-spacing: .08em; color: var(--ink); max-width: 420px; }
+      .npgxlive a { color: #ff4d6d; }
+      body.paper[data-theme="npg"] .npgcard, body.paper[data-theme="npgx"] .npgcard { display: block; position: absolute; inset: 0; width: 100%; height: 100%; background: center/62% no-repeat; }
+      body.paper[data-theme="npg"] .npgcard { background-image: url(/images/themes/npg-tag.png); opacity: .9; filter: drop-shadow(0 0 6px #ff3b9a); }
+      body.paper[data-theme="npgx"] .npgcard { background: url(/images/themes/npgx-logo.png) right 8% center/34% no-repeat, #000; }
+      body.paper[data-theme="npg"] .card .art, body.paper[data-theme="npgx"] .card .art { display: none; }
+      body.paper[data-theme="npg"] .card { box-shadow: 0 0 0 1px #ff3b9a, 0 0 24px rgba(255,59,154,.45); }
+      body.paper[data-theme="npgx"] .card { box-shadow: 0 0 0 1.5px #ff0040; background: #000; }
+      body.paper[data-theme="npgx"] .card .bal, body.paper[data-theme="npgx"] .card .sats, body.paper[data-theme="npgx"] .card .addr, body.paper[data-theme="npgx"] .card .row1 { color: #fff; text-shadow: 0 1px 3px #000; }
+      body.paper[data-theme="npg"] .card .bal, body.paper[data-theme="npg"] .card .sats, body.paper[data-theme="npg"] .card .addr, body.paper[data-theme="npg"] .card .row1 { text-shadow: 0 1px 3px #000; color: #fff; }
+      body.paper[data-theme="gold"] .card, body.paper[data-theme="gold"] .tile { box-shadow: 0 0 0 .5px #f2c84b; }
+      body.paper[data-theme="gold"] .tblock svg g, body.paper[data-theme="dark"] .tblock svg g, body.paper[data-theme="npg"] .tblock svg g, body.paper[data-theme="npgx"] .tblock svg g { stroke: var(--ink); }
+      @media (prefers-reduced-motion: reduce) { body.paper[data-theme="npgx"] h1 { text-shadow: none; } }
+      .tp section.hero { position: relative; }
+      .tp section.hero > .wrapx { position: relative; z-index: 1; }
+      .vxbg, .vxcard, .vxcredit { display: none; }
+      body.paper[data-theme="vexvoid"] .vxbg { display: block; position: absolute; inset: 0; width: 100%; height: 100%; opacity: .5; pointer-events: none; z-index: 0; }
+      body.paper[data-theme="vexvoid"] .vxcard { display: block; position: absolute; inset: 0; width: 100%; height: 100%; opacity: .32; }
+      body.paper[data-theme="vexvoid"] .vxcredit { display: block; }
+      body.paper[data-theme="vexvoid"] .card .art { display: none; }
+      body.paper[data-theme="vexvoid"] .card, body.paper[data-theme="vexvoid"] .tile { box-shadow: 0 0 0 .5px #fff; }
+      body.paper[data-theme="vexvoid"] .tblock svg g { stroke: #f2f2f2; }
+      .artlbl { margin: 40px 0 0; font-size: .72rem; color: var(--muted); }
+      .themes.artists { margin-top: 14px; }
+      .vxlede { display: none; }
+      body.paper[data-theme="vexvoid"] .vxlede { display: inline; }
+      body.paper[data-theme="vexvoid"] .plede { display: none; }
+      .vxcredit { margin: 18px 0 0; font: 500 .7rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+      .vxcredit a { color: var(--ink); }
+      .card .row1, .card .bal, .card .sats, .card .addr, .card .chip, .card .bm { z-index: 1; }
+      .card .bm { color: var(--ink); }
+      .tcell { font: inherit; text-align: left; color: inherit; background: rgba(247,246,242,.0); border: 0; cursor: pointer; }
+      .tlinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+      .tlinks a, .tlinks .isoon { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font: 500 .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+      .tp .tlinks a.ibtn { background: var(--ink); color: var(--paper); }
+      .install-buy { margin-top: 28px; padding: 18px; border: 1px solid var(--ink); background: var(--sheet); max-width: 640px; }
+      .install-buy .sub { margin-top: 6px; }
+      .tlinks .isoon { border-style: dashed; color: var(--muted); border-color: var(--muted); }
+      .tlinks a:hover, .tlinks a:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+      .tcell:hover, .tcell:focus-visible, .tcell[aria-pressed="true"] { outline: 2px solid var(--ink); outline-offset: -6px; }
+      .tcell[aria-pressed="true"] h3::before { content: "\25A0  "; }
+      .hint { font-size: .66rem; color: var(--muted); margin: 14px 0 0; }
+      .picker { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+      .picker button { font: 500 .72rem var(--mono); letter-spacing: .14em; text-transform: uppercase; padding: 9px 14px 9px 10px; border: 1px solid var(--ink); background: var(--sheet); color: var(--ink); border-radius: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+      .picker button i { width: 14px; height: 14px; border: 1px solid var(--ink); display: inline-block; }
+      .picker button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+      body.paper { --bg: var(--paper); --dim: var(--dim); --card-a: var(--sheet); --card-b: var(--sheet); --edge: var(--hair); --hair: var(--hair); background: var(--bg); color: var(--ink); }
+      body.paper .beta-banner { background: var(--paper); color: var(--muted); border-bottom: 1px solid var(--hair); }
+      body.paper .topbar { background: var(--paper); border-bottom: 1px solid var(--hair); }
+      body.paper .topbar a, body.paper .brand { color: var(--ink); }
+      body.paper .topbar nav a { color: var(--muted); }
+      body.paper .dl-btn, body.paper .web-btn { background: var(--ink) !important; color: var(--paper) !important; box-shadow: none !important; border: 0 !important; }
+      body.paper .topbar, body.paper * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+      body.paper .topbar { background: var(--paper) !important; }
+      body.paper .nd-menu { background: var(--sheet) !important; border: 1px solid var(--ink) !important; box-shadow: 0 1px 0 rgba(0,0,0,.06) !important; }
+      body.paper .nd-menu a { color: var(--ink) !important; }
+      body.paper .nd-menu a:hover { background: var(--hover) !important; }
+      body.paper .m-menu { background: var(--paper) !important; border-top: 1px solid var(--ink) !important; }
+      body.paper .m-menu details { border-bottom: 1px solid var(--hair) !important; }
+      body.paper .m-menu summary, body.paper .m-menu a, body.paper .m-menu a.m-top { color: var(--ink) !important; }
+      body.paper .menu-btn, body.paper .nav-cta .x-link { color: var(--ink) !important; border-color: var(--ink) !important; }
+      body.paper .foot { background: var(--bg); border-top: 1px solid var(--hair); color: var(--muted); }
+      body.paper .foot a { color: var(--ink); }
       body.paper .gold { color: inherit; }
       .tp { overflow-x: clip; padding-top: 64px; }
       .tp .wrapx { max-width: 1080px; margin: 0 auto; padding-inline: 20px; }
       .tp section { padding-block: 88px; border-top: 1px solid var(--hair); }
       .tp section.hero { border-top: 0; padding-block: 96px 80px; }
       .tp .num { font: 500 0.78rem var(--hf); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; }
-      .tp h1, .tp h2, .tp h3 { font-family: var(--hf); letter-spacing: -0.03em; text-wrap: balance; margin: 0; color: #111; }
+      .tp h1, .tp h2, .tp h3 { font-family: var(--hf); letter-spacing: -0.03em; text-wrap: balance; margin: 0; color: var(--ink); }
       .tp h1 { font-size: clamp(3rem, 9vw, 6.6rem); line-height: 0.98; font-weight: 600; }
       .tp h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); line-height: 1.04; font-weight: 600; }
       .tp h3 { font-size: 1.15rem; font-weight: 600; letter-spacing: -0.01em; }
       .tp p { line-height: 1.65; }
-      .tp .lede { font-size: clamp(1.1rem, 2vw, 1.3rem); color: #333; max-width: 32em; margin: 28px 0 0; }
+      .tp .lede { font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--ink); max-width: 32em; margin: 28px 0 0; }
       .tp .sub { color: var(--muted); max-width: 38em; margin: 16px 0 0; }
-      .tp a { color: #111; text-underline-offset: 3px; }
+      .tp a { color: var(--ink); text-underline-offset: 3px; }
       .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
       @media (max-width: 820px) { .split { grid-template-columns: 1fr; gap: 40px; } .tp section { padding-block: 64px; } }
 
       /* cards */
-      .card { position: relative; aspect-ratio: 1.586; border-radius: 22px; background: #fff; border: 1px solid #e3e0d8; box-shadow: 0 1px 0 #fff inset, 0 24px 60px -30px rgba(0,0,0,.25); overflow: hidden; color: #111; font-family: var(--hf); }
-      .card .art { position: absolute; inset: 0; width: 100%; height: 100%; }
-      .card .row1 { position: absolute; left: 6%; top: 8%; display: flex; align-items: center; gap: 10px; font-size: clamp(.72rem, 1.6vw, .95rem); font-weight: 600; }
-      .card .row1 i { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid #111; display: inline-block; }
-      .card .bal { position: absolute; left: 6%; top: 38%; font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.03em; }
-      .card .sats { position: absolute; left: 6%; top: 60%; font: 400 clamp(.68rem, 1.4vw, .82rem) var(--bf); color: #555; }
-      .card .addr { position: absolute; left: 6%; bottom: 8%; font: 400 clamp(.62rem, 1.3vw, .78rem) ui-monospace, Menlo, monospace; color: #444; letter-spacing: .02em; }
-      .card .chip { position: absolute; right: 6%; bottom: 7%; font-size: .72rem; font-weight: 600; border: 1px solid #111; border-radius: 999px; padding: 3px 10px; }
+      .card { position: relative; aspect-ratio: 1.586; border-radius: 22px; background: var(--sheet); border: 1px solid var(--ink); box-shadow: 0 1px 0 rgba(0,0,0,.06); overflow: hidden; color: var(--ink); font-family: var(--hf); }
+      .card .art { position: absolute; inset: 0; width: 100%; height: 100%; background: none !important; box-shadow: none !important; filter: none !important; border-radius: 0; margin: 0; padding: 0; }
+      .tp h1 { text-shadow: none !important; }
+      body.paper * { text-shadow: none !important; }
+      .card .chip { background: transparent !important; color: var(--ink) !important; border: 1px solid var(--ink) !important; }
+      .card { padding: 0 !important; }
+      .card .row1 { position: absolute; left: 6%; top: 9%; display: flex; align-items: center; gap: 10px; font-size: clamp(.72rem, 1.6vw, .95rem); font-weight: 600; }
+      .card .row1 i { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--ink); display: inline-block; }
+      .card .bal { position: absolute; left: 6%; top: 25%; line-height: 1; font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.03em; }
+      .card .sats { position: absolute; left: 6%; top: calc(25% + clamp(2.1rem, 5.6vw, 3.4rem)); font: 400 clamp(.68rem, 1.4vw, .82rem) var(--bf); color: var(--muted); }
+      .card .addr { position: absolute; left: 6%; bottom: 8%; font: 400 clamp(.62rem, 1.3vw, .78rem) ui-monospace, Menlo, monospace; color: var(--ink); letter-spacing: .02em; }
+      .card .chip { position: absolute; right: 6%; bottom: 7%; font-size: .72rem; font-weight: 600; border: 1px solid var(--ink); border-radius: 999px; padding: 3px 10px; }
       .card .bm { position: absolute; right: 6%; top: 8%; width: 30px; }
       .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
       .cards figure { margin: 0; }
       .cards figcaption { margin-top: 14px; font-size: .9rem; color: var(--muted); }
-      .cards figcaption b { color: #111; font-weight: 600; display: block; }
+      .cards figcaption b { color: var(--ink); font-weight: 600; display: block; }
       @media (max-width: 820px) { .cards { grid-template-columns: 1fr; } }
 
       /* swatches */
-      .themes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 48px; border-top: 1px solid var(--hair); border-left: 1px solid var(--hair); }
-      .themes > div { border-right: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 22px; }
-      .sw { aspect-ratio: 1; border-radius: 50%; width: 72px; margin-bottom: 18px; border: 1px solid #d0cdc4; }
+      .themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 48px; border-top: 1px solid var(--hair); border-left: 1px solid var(--hair); }
+      .themes > * { border-right: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 22px; }
+      .sw { aspect-ratio: 1; border-radius: 50%; width: 72px; margin-bottom: 18px; border: 1px solid var(--ink); }
       .themes p { margin: 6px 0 0; font-size: .92rem; color: var(--muted); }
       .pill { display: inline-block; font: 600 .68rem var(--hf); letter-spacing: .1em; text-transform: uppercase; border-radius: 999px; padding: 3px 9px; margin-left: 8px; vertical-align: middle; }
-      .pill.live { background: #111; color: #f7f6f2; }
-      .pill.soon { border: 1px solid #111; color: #111; }
+      .pill.live { background: var(--ink); color: var(--paper); }
+      .pill.soon { border: 1px solid var(--ink); color: var(--ink); }
       @media (max-width: 820px) { .themes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
       /* mark */
       .marks { display: flex; gap: 40px; align-items: center; flex-wrap: wrap; }
-      .tile { width: 150px; height: 150px; border-radius: 34px; background: #fff; border: 1px solid #e3e0d8; box-shadow: 0 24px 50px -28px rgba(0,0,0,.3); display: grid; place-items: center; }
+      .tile { width: 150px; height: 150px; border-radius: 34px; background: var(--sheet); border: 1px solid var(--ink); box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; padding: 0; display: grid; place-items: center; transition: none; }
       .tile svg { width: 84px; }
-      .bigb svg { width: 180px; }
+      .bigb svg { width: 110px; }
       .marks small { display: block; text-align: center; margin-top: 14px; color: var(--muted); font-size: .85rem; }
 
       /* status */
       .status { list-style: none; padding: 0; margin: 36px 0 0; border-top: 1px solid var(--hair); }
       .status li { display: flex; gap: 18px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--hair); }
       .status .pill { margin: 0; flex: none; min-width: 74px; text-align: center; }
-      .status span:last-child { color: #333; }
+      .status span:last-child { color: var(--ink); }
 
       .steps { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 32px; font: 600 clamp(1.2rem, 3vw, 1.8rem) var(--hf); letter-spacing: -.02em; }
       .steps em { font-style: normal; color: var(--dim); font-weight: 400; }
-      .steps span { border: 1px solid #111; border-radius: 14px; padding: 10px 18px; background: #fff; }
+      .steps span { border: 1px solid var(--ink); border-radius: 14px; padding: 10px 18px; background: var(--sheet); }
       .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
       .cta a { font: 600 1rem var(--hf); border-radius: 999px; padding: 13px 24px; text-decoration: none; }
-      .cta .pri { background: #111; color: #f7f6f2; }
-      .cta .sec { border: 1px solid #111; color: #111; }
+      .cta .pri { background: var(--ink); color: var(--paper); }
+      .cta .sec { border: 1px solid var(--ink); color: var(--ink); }
+
+      /* ── architect's desk ── */
+      body.paper { --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace; --ln: var(--dim);
+        background-color: var(--paper);
+        background-image: linear-gradient(rgba(17,17,17,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(17,17,17,.055) 1px, transparent 1px), linear-gradient(rgba(17,17,17,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(17,17,17,.025) 1px, transparent 1px);
+        background-size: 40px 40px, 40px 40px, 8px 8px, 8px 8px; }
+      .tp section { border-top-color: var(--ink); border-top-width: .5px; }
+      .ruler { height: 16px; border-bottom: 1px solid var(--ink); margin-top: -64px; margin-bottom: 48px;
+        background-image: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 40px), repeating-linear-gradient(90deg, var(--dim) 0 1px, transparent 1px 8px);
+        background-size: 100% 16px, 100% 6px; background-position: 0 0, 0 100%; background-repeat: no-repeat; position: relative; }
+      .ruler span { position: absolute; top: 1px; font: 400 8px var(--mono); color: var(--muted); letter-spacing: .05em; }
+      .tp .num { font: 500 .72rem var(--mono); letter-spacing: .16em; display: flex; align-items: center; gap: 14px; color: var(--ink); }
+      .tp .num::after { content: ""; flex: 1; border-top: .5px solid var(--ink); }
+      .tp .num b { font-weight: 500; color: var(--muted); }
+      .lbl, .cards figcaption b, .marks small, .themes h3 { font-family: var(--mono) !important; text-transform: uppercase; letter-spacing: .12em; }
+      .themes h3, .cards figcaption b { font-size: .78rem; font-weight: 500 !important; }
+      .marks small { font-size: .66rem; }
+      .pill { font-family: var(--mono); font-weight: 500; border-radius: 0; }
+      .pill.soon { background: var(--paper); }
+      .themes, .themes > * { border-color: var(--ink) !important; border-width: .5px !important; }
+      .themes > * { background: var(--paper); }
+      .status, .status li { border-color: var(--ink) !important; border-width: .5px !important; }
+      .steps span { border-radius: 0; font-family: var(--mono); font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: .8em; }
+      .cta a { border-radius: 0; font: 500 .82rem var(--mono); text-transform: uppercase; letter-spacing: .12em; }
+
+      /* drawing frame: crop marks + dimension lines around a card or tile */
+      .dwg { position: relative; padding: 34px 0 0 34px; }
+      .dwg .obj { position: relative; }
+      .dwg .obj::before { content: ""; position: absolute; inset: -16px; pointer-events: none; --c: var(--ink);
+        background:
+          linear-gradient(var(--c),var(--c)) 0 16px/10px 1px no-repeat, linear-gradient(var(--c),var(--c)) 16px 0/1px 10px no-repeat,
+          linear-gradient(var(--c),var(--c)) 100% 16px/10px 1px no-repeat, linear-gradient(var(--c),var(--c)) calc(100% - 16px) 0/1px 10px no-repeat,
+          linear-gradient(var(--c),var(--c)) 0 calc(100% - 16px)/10px 1px no-repeat, linear-gradient(var(--c),var(--c)) 16px 100%/1px 10px no-repeat,
+          linear-gradient(var(--c),var(--c)) 100% calc(100% - 16px)/10px 1px no-repeat, linear-gradient(var(--c),var(--c)) calc(100% - 16px) 100%/1px 10px no-repeat; }
+      .dim { position: absolute; font: 400 .62rem var(--mono); letter-spacing: .1em; color: var(--muted); text-transform: uppercase; }
+      .dim.w { left: 34px; right: 0; top: 10px; border-top: .5px solid var(--ln); }
+      .dim.w::before, .dim.w::after { content: ""; position: absolute; top: -5px; height: 9px; border-left: 1px solid var(--ink); }
+      .dim.w::before { left: 0; } .dim.w::after { right: 0; }
+      .dim.w span { position: absolute; left: 50%; top: -.55rem; transform: translateX(-50%); background: var(--paper); padding: 0 8px; }
+      .dim.h { top: 34px; bottom: 0; left: 10px; border-left: .5px solid var(--ln); }
+      .dim.h::before, .dim.h::after { content: ""; position: absolute; left: -5px; width: 9px; border-top: 1px solid var(--ink); }
+      .dim.h::before { top: 0; } .dim.h::after { bottom: 0; }
+      .dim.h span { position: absolute; top: 50%; left: 0; transform: translate(-50%, -50%) rotate(-90deg); background: var(--paper); padding: 0 8px; white-space: nowrap; }
+      .card { border-width: 1px; box-shadow: none; }
+
+      /* title block */
+      .tblock { display: grid; grid-template-columns: auto auto; margin: 56px 0 0 auto; width: max-content; border: 1px solid var(--ink); font: 400 .62rem var(--mono); text-transform: uppercase; letter-spacing: .12em; background: var(--paper); }
+      .tblock > div { padding: 7px 12px; border-right: .5px solid var(--ink); border-bottom: .5px solid var(--ink); }
+      .tblock > div:nth-child(2n) { border-right: 0; }
+      .tblock > div:nth-last-child(-n+2) { border-bottom: 0; }
+      .tblock em { display: block; font-style: normal; color: var(--dim); font-size: .54rem; margin-bottom: 2px; }
+      .tblock .t { grid-column: 1 / -1; border-right: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-weight: 500; color: var(--ink); }
+      .construct { width: 240px; }
+      .marks small.tl { padding-left: 34px; }
+      .construct text { font: 400 4.2px 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .08em; fill: var(--muted); text-transform: uppercase; }
+      @media (max-width: 820px) {
+        .tblock { margin-left: 0; width: 100%; }
+        .dwg { padding: 0; } .dim { display: none; }
+        .construct { width: 200px; } .marks small.tl { padding-left: 0; }
+      }
+      @media (max-width: 560px) {
+        .construct .ann, .ruler span, .tblock .opt { display: none; }
+        .tblock { grid-template-columns: 1fr 1fr; }
+      }
+      /* Sheets 02-04 (from /b-creative, 16 Oct 2026): token owners, branded editions, business agents. */
+      .bcx-stage { position: relative; height: clamp(300px, 50vw, 500px); margin: 40px auto 0; max-width: 900px; }
+      .bcx { --c: #6fdc8c; --t: #0c2a12; position: absolute; left: 50%; top: 50%; width: clamp(200px, 32vw, 320px); aspect-ratio: 1.586; border-radius: 18px; box-sizing: border-box; background: linear-gradient(140deg, color-mix(in srgb, var(--c) 82%, #fff), var(--c)); color: var(--t); border: 1px solid #111; box-shadow: 0 18px 40px rgba(17,17,17,.16); padding: 6% 7%; display: flex; flex-direction: column; justify-content: space-between; transform: translate(-50%, -50%) rotate(var(--r, 0deg)) translateX(var(--x, 0)) translateY(var(--y, 0)) scale(var(--s, 1)); z-index: var(--z, 1); transition: transform 1.1s cubic-bezier(.2,.8,.2,1); font-family: var(--hf); }
+      .bcx .t { display: flex; justify-content: space-between; font: 500 clamp(.55rem, 1.2vw, .7rem) var(--mono); letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
+      .bcx .r { display: flex; justify-content: space-between; align-items: flex-end; }
+      .bcx .v { font: 700 clamp(1.2rem, 2.8vw, 1.8rem) / 1 var(--hf); letter-spacing: -0.02em; }
+      .bcx .b { font: 400 clamp(.6rem, 1.3vw, .78rem) var(--mono); opacity: .75; margin-top: 6px; }
+      .bcx .e { font-size: clamp(2.4rem, 5.6vw, 3.8rem); line-height: 1; }
+      .bcx-note { margin: 70px 0 0; text-align: center; font: 400 .7rem var(--mono); letter-spacing: .12em; color: var(--muted); }
+      .bcx-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 36px; border-top: .5px solid var(--ink); border-left: .5px solid var(--ink); }
+      .bcx-grid > div { border-right: .5px solid var(--ink); border-bottom: .5px solid var(--ink); background: var(--sheet); padding: 22px; }
+      .bcx-grid .sno { font: 400 .66rem var(--mono); letter-spacing: .14em; color: var(--dim); margin: 0 0 10px; }
+      .bcx-grid p:last-child { margin: 6px 0 0; color: var(--muted); }
+      @media (max-width: 760px) { .bcx-grid { grid-template-columns: 1fr; } }
+      .bcx-price { display: inline-flex; align-items: baseline; gap: 10px; margin-top: 28px; padding: 14px 18px; border: 1px solid var(--ink); background: var(--sheet); }
+      .bcx-price b { font: 700 2.2rem var(--hf); letter-spacing: -0.03em; color: var(--ink); }
+      .bcx-price span { font: 400 .72rem var(--mono); letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+      @media (prefers-reduced-motion: reduce) { .bcx { transition: none; } }
     </style>
   </head>
   <body class="paper">
@@ -112,13 +284,13 @@
     </header>
     <script src="/nav.js"></script>
 
-    <!-- Hidden defs: the outline b (one unified path: stem ∪ bowl, counter as its own path) and a faint wave -->
+    <!-- Hidden defs: the app's outline b (bwalletX src/assets/b-outline.svg: union of stem + bowl R31, tangent stem, 45° chamfer, counter 0.45R) and a faint wave -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <defs>
-        <symbol id="b-outline" viewBox="0 0 104 124">
-          <g fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round">
-            <path d="M12 82 L12 32 L28 8 L28 50 A40 40 0 1 1 12 82 Z" />
-            <circle cx="52" cy="82" r="20" />
+        <symbol id="b-outline" viewBox="20 6 80 104">
+          <g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M29 28 L45 12 L45 44.87 A31 31 0 1 1 29 72 Z" />
+            <path d="M74 72 A14 14 0 1 1 46 72 A14 14 0 1 1 74 72 Z" />
           </g>
         </symbol>
         <symbol id="wave" viewBox="0 0 400 252" preserveAspectRatio="xMidYMid slice">
@@ -137,23 +309,36 @@
     </svg>
 
     <main class="tp">
+      <div class="ruler" aria-hidden="true"><span style="left:3px">0</span><span style="left:43px">10</span><span style="left:83px">20</span><span style="left:123px">30</span><span style="left:163px">40</span><span style="left:203px">50</span><span style="left:243px">60</span><span style="left:283px">70</span><span style="left:323px">80</span><span style="left:363px">90</span><span style="left:403px">100</span><span style="left:443px">110</span><span style="left:483px">120</span><span style="left:523px">130</span><span style="left:563px">140</span><span style="left:603px">150</span><span style="left:643px">160</span><span style="left:683px">170</span><span style="left:723px">180</span><span style="left:763px">190</span><span style="left:803px">200</span><span style="left:843px">210</span><span style="left:883px">220</span><span style="left:923px">230</span><span style="left:963px">240</span><span style="left:1003px">250</span><span style="left:1043px">260</span><span style="left:1083px">270</span><span style="left:1123px">280</span><span style="left:1163px">290</span><span style="left:1203px">300</span><span style="left:1243px">310</span><span style="left:1283px">320</span><span style="left:1323px">330</span><span style="left:1363px">340</span><span style="left:1403px">350</span><span style="left:1443px">360</span><span style="left:1483px">370</span><span style="left:1523px">380</span><span style="left:1563px">390</span></div>
       <section class="hero">
+        <canvas class="vxbg" id="vxbg" aria-hidden="true"></canvas><canvas class="slop" id="slop" aria-hidden="true"></canvas>
         <div class="wrapx split">
           <div>
-            <p class="num">Themes</p>
+            <p class="num">Themes <b>Sheet 00 / 08</b></p>
             <h1>Make bWallet yours.</h1>
-            <p class="lede">Pick the colours of the app and the art on your card. Here is the new white &ldquo;paper&rdquo; theme: black type, thin lines and lots of room.</p>
+            <p class="lede"><span class="plede">Pick the colours of the app and the art on your card. Here are the paper themes: solid coloured paper, black ink, thin lines and lots of room.</span><span class="vxlede">An artist edition by VexVoid: black, white and moving, taken from their live AV set.</span><span class="npglede">The Ninja Punk Girls edition: hot-pink neon on black, cut up like the NPG live mix. Girls vs bots, on your wallet.</span><span class="npgxlede">NPGX: black and red, the red X and tech type, harder cuts and more motion. The wild one.</span><span class="glede">Gold: the bWalletX default. Gold ink on near-black, gold hairlines. Already in the app.</span><span class="dlede">Dark: black and white for night use. In the app as Black/White.</span></p>
+            <p class="vxcredit">Artist theme by <a href="https://chat.bwalletx.com/u/vexvoid" target="_blank" rel="noopener">VexVoid &middot; AIVJ</a></p>
+            <p class="npgcredit">Ninja Punk Girls edition &middot; <a href="https://www.ninjapunkgirls.com" target="_blank" rel="noopener">ninjapunkgirls.com</a></p>
+            <p class="npgxcredit">NPGX edition &middot; <a href="https://npg-x.com" target="_blank" rel="noopener">npg-x.com</a></p>
+            <p class="npgxlive">NPGX live mix: <b>coming</b>. The slopcore video mix is not built yet; watch <a href="https://npg-x.com/live" target="_blank" rel="noopener">npg-x.com</a>.</p>
             <div class="cta"><a class="pri" href="#how">How to change it</a><a class="sec" href="/get">Get bWalletX</a></div>
           </div>
           <div>
+            <div class="dwg"><span class="dim w" aria-hidden="true"><span>85.6 mm</span></span><span class="dim h" aria-hidden="true"><span>54 mm</span></span><div class="obj">
             <div class="card" role="img" aria-label="A white bWallet card with black type and a faint wave">
-              <svg class="art" style="opacity:.12"><use href="#wave" /></svg>
+              <svg class="art" style="opacity:.12"><use href="#wave" /></svg><canvas class="vxcard" id="vxcard" aria-hidden="true"></canvas><div class="npgcard" aria-hidden="true"></div>
               <div class="row1"><i></i>you@bwalletx.com</div>
-              <svg class="bm" viewBox="0 0 104 124" style="color:#111"><use href="#b-outline" /></svg>
+              <svg class="bm" viewBox="0 0 104 124"><use href="#b-outline" /></svg>
               <div class="bal">$656.32</div>
               <div class="sats">3,509,735,414 sats</div>
               <div class="addr">19McRWSz9i8…2dUa39S</div>
               <div class="chip">BSV</div>
+            </div>
+            </div></div>
+            <div class="tblock" aria-label="Title block">
+              <div class="t"><span id="ttitle">bWallet &middot; White theme</span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><g fill="none" stroke="#d6202a" stroke-width="1"><circle cx="7" cy="7" r="4"/><path d="M7 0V14M0 7H14"/></g></svg></div>
+              <div><em>Sheet</em>01</div><div><em>Scale</em>1:1</div>
+              <div class="opt"><em>Date</em>16.10.2026</div><div class="opt"><em>Drawn</em>bWalletX</div>
             </div>
           </div>
         </div>
@@ -161,48 +346,114 @@
 
       <section id="colours">
         <div class="wrapx">
-          <p class="num">01 &mdash; App colours</p>
+          <p class="num">01 / 08 &nbsp;App colours</p>
           <h2>One tap changes the whole app.</h2>
-          <p class="sub">A theme sets the colour of every screen: buttons, cards, the menu bar. Gold is the default. White is new. More pure colours are on the way.</p>
+          <p class="sub">A theme sets the colour of every screen: buttons, cards, the menu bar. Gold is the default. White, Pink, Blue and Yellow are paper themes: solid colour, black ink.</p>
           <div class="themes">
-            <div><div class="sw" style="background:#f7f6f2"></div><h3>White <span class="pill soon">Coming</span></h3><p>Paper: off-white, black type, hairlines.</p></div>
-            <div><div class="sw" style="background:linear-gradient(135deg,#ffd24d,#eab300);border-color:#d9a400"></div><h3>Gold <span class="pill live">Live</span></h3><p>The default. Gold on black.</p></div>
-            <div><div class="sw" style="background:#111;border-color:#111"></div><h3>Dark <span class="pill live">Live</span></h3><p>Quiet black for night use.</p></div>
-            <div><div class="sw" style="background:conic-gradient(#e63946 0 25%,#2a6fdb 0 50%,#2bb673 0 75%,#7b4fd6 0)"></div><h3>Pure colours <span class="pill soon">Coming</span></h3><p>Red, blue, green, violet and more.</p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="white"><div class="sw" style="background:#f7f6f2"></div><h3>White <span class="pill live">Live</span></h3><p>Paper: off-white, black ink, hairlines.</p><p class="tlinks"><a href="/themes/white">Open page</a><a class="ibtn" href="https://web.bwalletx.com/white">Install (web)</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="pink"><div class="sw" style="background:#f4a7c0"></div><h3>Pink <span class="pill live">Live</span></h3><p>Bubblegum paper, black ink.</p><p class="tlinks"><a href="/themes/pink">Open page</a><a class="ibtn" href="https://web.bwalletx.com/pink">Install (web)</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="blue"><div class="sw" style="background:#8ec5f0"></div><h3>Blue <span class="pill live">Live</span></h3><p>Sky paper, black ink.</p><p class="tlinks"><a href="/themes/blue">Open page</a><a class="ibtn" href="https://web.bwalletx.com/blue">Install (web)</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="yellow"><div class="sw" style="background:#f7da4a"></div><h3>Yellow <span class="pill live">Live</span></h3><p>Sunflower paper, black ink.</p><p class="tlinks"><a href="/themes/yellow">Open page</a><a class="ibtn" href="https://web.bwalletx.com/yellow">Install (web)</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="gold"><div class="sw" style="background:linear-gradient(135deg,#ffd24d,#eab300);border-color:#d9a400"></div><h3>Gold <span class="pill live">Live</span></h3><p>The default. Gold on black.</p><p class="tlinks"><a href="/themes/gold">Open page</a><a class="ibtn" href="https://web.bwalletx.com/?theme=gold">Use it (web)</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="dark"><div class="sw" style="background:#1c1c1c;border-color:#111"></div><h3>Dark <span class="pill live">Live</span></h3><p>Black and white for night use. In the app it is called Black/White.</p><p class="tlinks"><a href="/themes/dark">Open page</a><a class="ibtn" href="https://web.bwalletx.com/?theme=blackwhite">Use it (web)</a></p></div>
           </div>
+          <p class="lbl artlbl">Artist editions</p>
+          <div class="themes artists">
+            <div class="tcell" role="button" tabindex="0" data-t="vexvoid"><div class="sw" style="background:#000 radial-gradient(circle at 35% 40%,#fff 0 1px,transparent 1.5px) 0 0/9px 9px;border-color:#000"></div><h3>VexVoid <span class="pill live">$1 in the Store</span></h3><p>Artist edition: black, stark white, point field.</p><p class="tlinks"><a href="/themes/vexvoid">Open page</a><a href="#buy">How to buy</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="npg"><div class="sw" style="background:url(/images/themes/npg-tag.png) center/80% no-repeat,#000;border-color:#ff3b9a;box-shadow:0 0 10px #ff3b9a"></div><h3>NPG <span class="pill live">$1 in the Store</span></h3><p>Ninja Punk Girls: hot-pink neon, glitch cuts.</p><p class="tlinks"><a href="/themes/npg">Open page</a><a href="#buy">How to buy</a></p></div>
+            <div class="tcell" role="button" tabindex="0" data-t="npgx"><div class="sw" style="background:url(/images/themes/npgx-logo.png) center/86% no-repeat,#000;border-color:#ff0040"></div><h3>NPGX <span class="pill live">$1 in the Store</span></h3><p>The wild one: black and red, hard glitch.</p><p class="tlinks"><a href="/themes/npgx">Open page</a><a href="#buy">How to buy</a></p></div>
+          </div>
+          <p class="lbl artlbl" id="emoji">Emoji collection</p>
+          <div class="themes artists emoji">
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f438.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#78B15955,#050A04 70%);border-color:#78B159"></div><h3>Frog <span class="pill live">$1 in the Store</span></h3><p>Pond green on black.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f525.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#FF8A1F55,#120603 70%);border-color:#FF8A1F"></div><h3>Fire <span class="pill live">$1 in the Store</span></h3><p>Flame orange on charcoal.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f30a.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#4FA3F755,#020A14 70%);border-color:#4FA3F7"></div><h3>Wave <span class="pill live">$1 in the Store</span></h3><p>Ocean blue, deep water.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f338.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#F4ABBA55,#12070B 70%);border-color:#F4ABBA"></div><h3>Blossom <span class="pill live">$1 in the Store</span></h3><p>Cherry blossom pink at night.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/26a1.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#FFE14D55,#0A0824 70%);border-color:#FFE14D"></div><h3>Spark <span class="pill live">$1 in the Store</span></h3><p>Lightning yellow on indigo.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f319.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#E8DDB555,#060A1A 70%);border-color:#E8DDB5"></div><h3>Moon <span class="pill live">$1 in the Store</span></h3><p>Moonlight on a navy sky.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f355.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#F05A4755,#120605 70%);border-color:#F05A47"></div><h3>Pizza <span class="pill live">$1 in the Store</span></h3><p>Tomato red, a slice of fun.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f3a7.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#FF4D8D55,#0A0509 70%);border-color:#FF4D8D"></div><h3>Headphones <span class="pill live">$1 in the Store</span></h3><p>Neon pink for music lovers.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f436.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#E3A47F55,#0F0A07 70%);border-color:#E3A47F"></div><h3>Pup <span class="pill live">$1 in the Store</span></h3><p>Warm puppy tan.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f308.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#B18CFF55,#08060F 70%);border-color:#B18CFF"></div><h3>Rainbow <span class="pill live">$1 in the Store</span></h3><p>Every colour, violet first.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f340.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#3CC47C55,#03100A 70%);border-color:#3CC47C"></div><h3>Clover <span class="pill live">$1 in the Store</span></h3><p>Lucky emerald.</p></div>
+            <div class="tcell" style="cursor:default"><div class="sw" style="background:url(/images/themes/emoji/1f60e.svg) center/62% no-repeat,radial-gradient(circle at 50% 50%,#4DE1FF55,#000000 70%);border-color:#4DE1FF"></div><h3>Cool <span class="pill live">$1 in the Store</span></h3><p>Ice blue on true black.</p></div>
+          </div>
+          <p class="sub">Twelve emoji themes, $1 each in the Store, paid in BSV: the emoji&rsquo;s colour through the whole app and the emoji on your card. Nobody owns an emoji; you buy the look. In bWalletX from 5.2.37 (not in the App Store or Google Play edition).</p>
+          <p class="sub" style="font-size:.8rem">Emoji art: <a href="https://github.com/jdecked/twemoji" target="_blank" rel="noopener">Twemoji</a> by X Corp and contributors, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY 4.0</a>, self-hosted.</p>
+          <p class="cta"><a class="sec" href="/themes/custom">Get your own edition &rarr;</a></p>
+          <p class="hint lbl">Hover (or tap) a card to preview this page in that theme &middot; use its links to open the page or install</p>
+          <p class="sub"><b>On your phone:</b> open bWalletX or bWallet, then &#9776; &rsaquo; Settings &rsaquo; Theme and tap the colour. <b>On the web:</b> the Install link opens the web wallet in that theme, and Add to Home Screen keeps it. One-tap install links for the phone apps come with the next app release.</p>
+          <div id="buy" class="install-buy">
+            <p class="lbl">Buying an artist edition</p>
+            <p class="sub">VexVoid, NPG and NPGX are $1 each, paid in BSV, and the money goes to the artist. In bWalletX (web, Chrome extension or the Android download): &#9776; &rsaquo; Settings &rsaquo; Theme &rsaquo; <i>get them in the Store</i>, pick the edition, tap Buy and approve once. It then sits under Theme &rsaquo; Your themes. Paid themes are not in the App Store or Google Play edition (bWallet).</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="your-token">
+        <div class="wrapx">
+          <p class="num">02 / 08 &nbsp;Your token, your wallet</p>
+          <h2>Bring your people home.</h2>
+          <p class="sub">Promoting a token, or building a product or a business on chain? Give your community a wallet that looks like you, says your name, and opens on your token.</p>
+          <div class="bcx-stage" id="bcx-stage" role="img" aria-label="A changing fan of example wallet editions for invented coins: FROG, DUCK, KOALA, ICECREAM, CAT, ROCKET, TACO and PIZZA"></div>
+          <p class="bcx-note">EXAMPLE EDITIONS &middot; INVENTED COINS, FOR FUN</p>
+          <div class="bcx-grid">
+            <div><p class="sno">A</p><h3>Your look</h3><p>Your colours, art and card, from the first screen.</p></div>
+            <div><p class="sno">B</p><h3>Your token first</h3><p>The balance your people care about, front and centre.</p></div>
+            <div><p class="sno">C</p><h3>Still bWalletX</h3><p>The same calm, self-custody wallet underneath.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="editions">
+        <div class="wrapx">
+          <p class="num">03 / 08 &nbsp;Branded editions</p>
+          <h2>An edition of your own.</h2>
+          <p class="sub">Three ways to theme a wallet. <b>Free:</b> colours, ready-made themes and emoji cards for your own wallet. <b>Premium themes ($1 each in the <a href="/store">Store</a>; NPG, NPGX and VexVoid today):</b> animated, limited-edition and creator themes you own; the money goes to the creator, whether an artist or a token issuer. <b>Editions ($99 a year, made by us):</b> for businesses and token communities, a shareable branded wallet for every holder with its own address (wallet.yourcoin.com), name, card art, icon and your token shown first, featured in Editions and your token&rsquo;s room. Hold a token and its community theme unlocks free. Every user still gets bWallet free. Theme editions can be ordered inside bWalletX (Theme &rsaquo; Get your own edition); for a branded edition, use the order form.</p>
+          <div class="bcx-price"><b>$99</b><span>Branded editions from</span></div>
+          <div class="cta"><a class="pri" href="/themes/custom/orderform">Order your edition</a><a class="sec" href="https://chat.bwalletx.com/u/bwalletx" target="_blank" rel="noopener">Message us on bChatX</a><a class="sec" href="https://x.com/bWalletX" target="_blank" rel="noopener">Message @bWalletX on X</a></div>
+        </div>
+      </section>
+
+      <section id="agents">
+        <div class="wrapx">
+          <p class="num">04 / 08 &nbsp;Business agents</p>
+          <h2>An agent that runs the room.</h2>
+          <p class="sub">For businesses on chain: an agent that welcomes your people, answers questions and keeps your token&rsquo;s room going.</p>
+          <div class="cta"><a class="sec" href="/business-agents">Business agents</a></div>
         </div>
       </section>
 
       <section id="cards">
         <div class="wrapx">
-          <p class="num">02 &mdash; Design your card</p>
+          <p class="num">05 / 08 &nbsp;Design your card</p>
           <h2>Your card, your art.</h2>
           <p class="sub">The card at the top of your wallet can carry any art you like. The white set keeps it minimal: a white card, black type, and art washed back so your balance stays easy to read. The wave is Hokusai&rsquo;s <em>Great Wave off Kanagawa</em> (1831), which is in the public domain.</p>
           <div class="cards">
             <figure>
-              <div class="card" role="img" aria-label="Plain white card">
+              <div class="dwg"><span class="dim w" aria-hidden="true"><span>85.6</span></span><span class="dim h" aria-hidden="true"><span>54</span></span><div class="obj"><div class="card" role="img" aria-label="Plain white card">
                 <div class="row1"><i></i>you@bwalletx.com</div>
                 <svg class="bm" viewBox="0 0 104 124"><use href="#b-outline" /></svg>
                 <div class="bal">$42.00</div><div class="sats">225,000,000 sats</div><div class="addr">1BwX…paper</div><div class="chip">BSV</div>
-              </div>
+              </div></div></div>
               <figcaption><b>Plain paper</b>Nothing but your name and balance.</figcaption>
             </figure>
             <figure>
-              <div class="card" role="img" aria-label="White card with a faint wave">
+              <div class="dwg"><span class="dim w" aria-hidden="true"><span>85.6</span></span><span class="dim h" aria-hidden="true"><span>54</span></span><div class="obj"><div class="card" role="img" aria-label="White card with a faint wave">
                 <svg class="art" style="opacity:.14"><use href="#wave" /></svg>
                 <div class="row1"><i></i>you@bwalletx.com</div>
                 <svg class="bm" viewBox="0 0 104 124"><use href="#b-outline" /></svg>
                 <div class="bal">$42.00</div><div class="sats">225,000,000 sats</div><div class="addr">1BwX…wave</div><div class="chip">BSV</div>
-              </div>
+              </div></div></div>
               <figcaption><b>The Great Wave, washed out</b>Public-domain Hokusai, faded to a whisper.</figcaption>
             </figure>
             <figure>
-              <div class="card" role="img" aria-label="White card with fine ruled lines">
+              <div class="dwg"><span class="dim w" aria-hidden="true"><span>85.6</span></span><span class="dim h" aria-hidden="true"><span>54</span></span><div class="obj"><div class="card" role="img" aria-label="White card with fine ruled lines">
                 <svg class="art" viewBox="0 0 400 252" preserveAspectRatio="none" style="opacity:.18"><g stroke="#111" stroke-width=".6"><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="190" x2="400" y2="190"/><line x1="300" y1="0" x2="300" y2="252"/></g><circle cx="300" cy="125" r="70" fill="none" stroke="#111" stroke-width=".8"/></svg>
                 <div class="row1"><i></i>you@bwalletx.com</div>
                 <svg class="bm" viewBox="0 0 104 124"><use href="#b-outline" /></svg>
                 <div class="bal">$42.00</div><div class="sats">225,000,000 sats</div><div class="addr">1BwX…grid</div><div class="chip">BSV</div>
-              </div>
+              </div></div></div>
               <figcaption><b>Modernist</b>A circle and three hairlines.</figcaption>
             </figure>
           </div>
@@ -212,36 +463,65 @@
       <section id="mark">
         <div class="wrapx split">
           <div>
-            <p class="num">03 &mdash; The mark</p>
+            <p class="num">06 / 08 &nbsp;The mark</p>
             <h2>One clean outline b.</h2>
             <p class="sub">In the white theme the b is drawn as a single outline: the stem and the bowl are joined into one shape, and the hole in the middle is its own ring. No lines cross inside it. It sits on a white app tile to match.</p>
           </div>
           <div class="marks">
+            <div><svg class="construct" viewBox="4 -6 112 132" role="img" aria-label="Construction drawing of the outline b: bowl R31 and counter R14 guides, the stem tangent to the bowl, and the 45 degree chamfer">
+              <g fill="none" stroke="#8a8780" stroke-width=".35" stroke-dasharray="1.5 1.5">
+                <circle cx="60" cy="72" r="31"/><circle cx="60" cy="72" r="14"/>
+                <line x1="60" y1="30" x2="60" y2="114"/><line x1="18" y1="72" x2="102" y2="72"/>
+                <line x1="29" y1="-2" x2="29" y2="114"/><line x1="17" y1="40" x2="53" y2="4"/>
+              </g>
+              <g fill="none" stroke="currentColor" stroke-width=".35">
+                <path d="M29 16 A12 12 0 0 1 37.49 19.51"/>
+                <line x1="60" y1="72" x2="81.92" y2="50.08"/><line x1="60" y1="72" x2="69.9" y2="81.9"/><circle cx="60" cy="72" r=".9" fill="currentColor"/>
+              </g>
+              <use href="#b-outline" x="20" y="6" width="80" height="104"/>
+              <g class="ann">
+                <text x="31" y="12">45&deg;</text>
+                <text x="74" y="56">R31</text><text x="88" y="104">R14 = 0.45R</text>
+                <text x="0" y="0" transform="translate(25 108) rotate(-90)">TANGENT x=29</text>
+                <text x="48" y="122">&#8853; 60,72</text>
+              </g>
+            </svg><small>Construction</small></div>
             <div class="bigb"><svg viewBox="0 0 104 124" role="img" aria-label="Outline b mark"><use href="#b-outline" /></svg><small>Outline b</small></div>
-            <div><div class="tile"><svg viewBox="0 0 104 124" role="img" aria-label="White app tile"><use href="#b-outline" /></svg></div><small>White app tile</small></div>
+            <div><div class="dwg"><span class="dim w" aria-hidden="true"><span>1024 px</span></span><span class="dim h" aria-hidden="true"><span>1024</span></span><div class="obj"><div class="tile"><svg viewBox="0 0 104 124" role="img" aria-label="White app tile"><use href="#b-outline" /></svg></div></div></div><small class="tl">White app tile</small></div>
           </div>
         </div>
       </section>
 
       <section id="status">
         <div class="wrapx">
-          <p class="num">04 &mdash; What&rsquo;s live</p>
+          <p class="num">07 / 08 &nbsp;What&rsquo;s live</p>
           <h2>Status.</h2>
           <ul class="status">
-            <li><span class="pill live">Live</span><span><b>Theme picker</b> with gold, dark, mono, duo and tri colour schemes.</span></li>
-            <li><span class="pill soon">Coming</span><span><b>White paper theme</b> in the next app release (the change is in progress).</span></li>
+            <li><span class="pill live">Live</span><span><b>White, Pink, Blue and Yellow paper themes</b> in the app (5.2.37): &#9776; &rsaquo; Settings &rsaquo; Theme.</span></li>
+            <li><span class="pill live">Live</span><span><b>Gold</b> (the default) <b>and Black/White</b> (our dark theme), plus the Mono, Duo and Tri packs and Mix your own.</span></li>
+            <li><span class="pill live">Live</span><span><b>Web installs</b>: web.bwalletx.com/white, /pink, /blue and /yellow open the web wallet in that theme; Add to Home Screen keeps it.</span></li>
+            <li><span class="pill live">Live</span><span><b>Artist editions in the <a href="/store">Store</a></b>: VexVoid, NPG and NPGX, $1 each, paid in BSV, yours to keep (bWalletX only).</span></li>
+            <li><span class="pill live">Live</span><span><b>Emoji collection</b>: twelve emoji themes (Frog, Fire, Wave, Blossom, Spark, Moon, Pizza, Headphones, Pup, Rainbow, Clover, Cool), $1 each in the <a href="/store">Store</a>, in bWalletX 5.2.37 (bWalletX only).</span></li>
+            <li><span class="pill live">Live</span><span><b>Theme previews</b> on this page and at /themes/&lt;name&gt; for every theme above.</span></li>
+            <li><span class="pill live">Live</span><span><b>Order your own edition inside bWalletX</b>: Theme &rsaquo; Get your own edition, $99 a year, paid in BSV.</span></li>
+            <li><span class="pill live">Live</span><span><b>Branded editions</b>: <a href="/themes/custom/orderform">order form</a>, we reply with a quote.</span></li>
+            
+            <li><span class="pill soon">Coming</span><span><b>One-tap install links for the phone apps</b> (bwalletx://theme/&lt;name&gt;): built, in the next app release.</span></li>
+            <li><span class="pill soon">Coming</span><span><b>Creators sell their own themes</b> in the Store, 80% to the seller.</span></li>
+            <li><span class="pill soon">Coming</span><span><b>Holder themes</b>: hold a token and its community theme unlocks free.</span></li>
             <li><span class="pill soon">Coming</span><span><b>White card art set</b>: plain paper, the washed-out wave and more.</span></li>
-            <li><span class="pill soon">Coming</span><span><b>More pure-colour themes.</b></span></li>
+            <li><span class="pill soon">Coming</span><span><b>NPGX live mix</b>: the slopcore video mix at npg-x.com/live is not built yet.</span></li>
+            <li><span class="pill soon">Coming</span><span><b>Business agents</b> (<a href="/business-agents">/business-agents</a>).</span></li>
           </ul>
         </div>
       </section>
 
       <section id="how">
         <div class="wrapx">
-          <p class="num">05 &mdash; How to change it</p>
+          <p class="num">08 / 08 &nbsp;How to change it</p>
           <h2>Three taps.</h2>
-          <div class="steps"><span>Wallet</span><em>&rsaquo;</em><span>&#9776;</span><em>&rsaquo;</em><span>Theme</span></div>
-          <p class="sub">Open your wallet, tap the menu at the top left, then Theme. Pick app colours, then design your card. See also <a href="/bavatars">bAvatars</a> for your profile art.</p>
+          <div class="steps"><span>&#9776;</span><em>&rsaquo;</em><span>Settings</span><em>&rsaquo;</em><span>Theme</span></div>
+          <p class="sub">Open your wallet, tap the menu at the top left, then Settings &rsaquo; Theme. Pick app colours, then design your card. See also <a href="/bavatars">bAvatars</a> for your profile art.</p>
           <div class="cta"><a class="pri" href="/get">Get bWalletX</a><a class="sec" href="https://web.bwalletx.com" target="_blank" rel="noopener">Open the web wallet</a></div>
         </div>
       </section>
@@ -250,9 +530,169 @@
     <footer class="foot">
       <div class="wrap foot-in">
         <a class="brand" href="/"><img src="/logo.svg" alt="" width="27" height="24" /><span>bWallet<span class="gold">X</span></span></a>
-        <p>By The Bitcoin Corporation Ltd.</p>
-        <p><a href="https://x.com/bWalletX" target="_blank" rel="noopener">@bWalletX on X</a> · <a href="https://bwalletx.com/twetch" target="_blank" rel="noopener">Twetch</a> · <a href="/privacy.html">Privacy policy</a></p>
+        <p>By The Bitcoin Corporation Ltd (company no. 16735102, registered in England &amp; Wales).</p>
+        <p><a href="https://x.com/bWalletX" target="_blank" rel="noopener">@bWalletX on X</a> · <a href="https://bwalletx.com/twetch" target="_blank" rel="noopener">Twetch</a> · <a href="https://chat.bwalletx.com/u/bwalletx" target="_blank" rel="noopener">bChatX</a> · <a href="/privacy.html">Privacy policy</a></p>
       </div>
     </footer>
+    <script>
+      /* VexVoid point field, a small port of bwalletX src/mobile/media/vexvoid/pointField.ts (after the hero of
+         b0ase.github.io/vexvoid-AV-client). Starts only when the VexVoid theme is shown; pauses off-screen. */
+      (function () {
+        var S = Math.sin, C = Math.cos, A = Math.atan2, M = function (x, y) { return Math.sqrt(x * x + y * y); };
+        function field(cv, bud) {
+          var g = cv.getContext('2d', { alpha: false }); if (!g) return null;
+          var W = 2, H = 2, cx = 1, cy = 1, sc = 1, t = 0, cur = 0, nx = 1, tr = 0, m1 = 1, m2 = 1, m3 = 1, m4 = 1;
+          var F = [
+            { n: 15000, dv: 120, f: function (x, y) { var k = (4 + S(y * 2 * m4 - t) * 3) * C(x / (29 * m1)), e = y / 8 - 13, d = M(k, e), q = 3 * S(k * 2 * m2) + .3 / k + S(y / 25) * k * (9 + 4 * S(e * 9 * m3 - d * 3 + t * 2)), c = d - t; return [q + 30 * C(c), q * S(c) + d * 39 * m4 - 220]; } },
+            { n: 12000, dv: 35, f: function (x, y) { var k = 9 * C(x / (8 * m1)), e = y / 8 - 12.5, d = M(k, e) * M(k, e) / 99 + S(t) / 6 + .5, q = 99 - e * S(A(k, e) * ((7 * m2) | 0 || 7)) / d + k * (3 + C(d * d * m3 - t) * 2), c = d / 2 + e / 69 - t / 16; return [q * S(c), (q + 19 * d) * C(c)]; } },
+            { n: 22000, dv: 200, mi: 1, f: function (x, y) { var k = x / 12 - 12.5, d = 2 * Math.abs(C(k / (2 * m1)) + S(y / 4 * m3) + C(k / 8)), q = x / 4 + 90 + d * k * C(d - t * 2 + y / 24), c = y / 79 - t / 8 + d / 8 * m2; return [q * .7 * C(c) + q / 8 * S(c * 4 * m4), q * .7 * S(c)]; } }
+          ];
+          var base = F.map(function (a) { return a.n; });
+          function lfo() { m1 = 1 + .35 * S(t * .071); m2 = 1 + .25 * S(t * .113 + 1); m3 = 1 + .5 * S(t * .047 + 2) * S(t * .19); m4 = 1 + .2 * C(t * .089 + 3); }
+          function resize() {
+            var r = cv.getBoundingClientRect(), d = Math.min(window.devicePixelRatio || 1, 1.5);
+            W = cv.width = Math.max(2, r.width * d | 0); H = cv.height = Math.max(2, r.height * d | 0);
+            cx = W / 2; cy = H / 2; sc = Math.min(W, H) / 520;
+            var b = Math.min(1, Math.max(bud, r.width * r.height / 1296000));
+            F.forEach(function (a, i) { a.n = Math.round(base[i] * b); });
+            g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+          }
+          function one(a, al) {
+            if (al <= .01) return; g.fillStyle = 'rgba(255,255,255,' + (.5 * al).toFixed(3) + ')';
+            var st = base[F.indexOf(a)] / a.n;
+            for (var j = a.n; j--;) { var i = j * st | 0, p = a.f(i % 300, i / a.dv | 0); if (p[0] !== p[0] || p[1] !== p[1]) continue;
+              var x = cx + p[0] * sc, y = cy + p[1] * sc; g.fillRect(x, y, 1, 1); if (a.mi) g.fillRect(2 * cx - x, y, 1, 1); }
+          }
+          function frame(dt) {
+            g.fillStyle = 'rgba(0,0,0,.32)'; g.fillRect(0, 0, W, H);
+            t += Math.PI / 240 * dt; tr += .004 * dt; lfo();
+            if (tr >= 1) { tr = 0; cur = nx; nx = Math.random() * F.length | 0; if (nx === cur) nx = (cur + 1) % F.length; }
+            one(F[cur], 1 - tr); one(F[nx], tr);
+            if (Math.random() < .05) { var bh = 2 + Math.random() * 14 | 0, by = Math.random() * (H - bh) | 0; g.drawImage(cv, 0, by, W, bh, (Math.random() - .5) * 40 | 0, by, W, bh); }
+            for (var i = W * H / 9000; i-- > 0;) { var a = Math.random(); g.fillStyle = 'rgba(255,255,255,' + (.08 + a * a * .35).toFixed(2) + ')'; g.fillRect(Math.random() * W | 0, Math.random() * H | 0, 1, 1 + (Math.random() * 3 | 0)); }
+          }
+          function still(k) { g.fillStyle = '#000'; g.fillRect(0, 0, W, H); t = 2; lfo(); one(F[k || 0], 1); }
+          return { resize: resize, frame: frame, still: still };
+        }
+        var started = false;
+        window.vxStart = function () {
+          if (started) return; started = true;
+          var bg = document.getElementById('vxbg'), cd = document.getElementById('vxcard');
+          var c = cd && field(cd, .3); if (c) { c.resize(); c.still(2); }
+          var f = bg && field(bg, .22); if (!f) return;
+          f.resize();
+          var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (reduce) { f.still(); return; }
+          var vis = true, raf = 0, last = 0;
+          function loop(now) { raf = 0; if (!vis || document.body.dataset.theme !== 'vexvoid' || document.hidden) return;
+            var dt = last ? Math.min(3, (now - last) / 16.67) : 1; last = now; f.frame(dt); raf = requestAnimationFrame(loop); }
+          function kick() { if (!raf) { last = 0; raf = requestAnimationFrame(loop); } }
+          if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { vis = e[0].isIntersecting; if (vis) kick(); }).observe(bg);
+          new MutationObserver(kick).observe(document.body, { attributes: true, attributeFilter: ['data-theme'] });
+          document.addEventListener('visibilitychange', kick);
+          window.addEventListener('resize', function () { f.resize(); if (c) { c.resize(); c.still(2); } });
+          kick();
+        };
+      })();
+    </script>
+    <script>
+      /* NPG / NPGX slop mix: glitch slices over still official art (after the NPG live mix). No video.
+         Runs only while an NPG theme is shown and the hero is on screen; one still frame under reduced motion. */
+      (function () {
+        var cv = document.getElementById('slop'); if (!cv) return;
+        var g = cv.getContext('2d'), imgs = {}, raf = 0, vis = true, last = 0, W = 0, H = 0;
+        var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function img(k, src) { if (!imgs[k]) { imgs[k] = new Image(); imgs[k].onload = function () { frame(performance.now(), 1); }; imgs[k].src = src; } return imgs[k]; }
+        function size() { var r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 1.5); W = cv.width = Math.max(2, r.width * d | 0); H = cv.height = Math.max(2, r.height * d | 0); }
+        function mode() { var t = document.body.dataset.theme; return t === 'npg' || t === 'npgx' ? t : ''; }
+        function cover(im, x) { var s = Math.max(W / im.width, H / im.height), w = im.width * s, h = im.height * s; return [x + (W - w) / 2, (H - h) / 2, w, h]; }
+        function frame(now, force) {
+          var m = mode(); if (!m) return;
+          var wild = m === 'npgx', R = Math.random;
+          g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+          var im = wild ? img('x', '/images/themes/npgx-logo.png') : img('a', '/images/themes/npg-art.jpg');
+          if (!im.complete || !im.width) return;
+          var b = wild ? [W * .55, H * .05, H * .9, H * .9] : cover(im, W * .18);
+          var n = wild ? 22 : 12, sh = H / n;
+          for (var i = 0; i < n; i++) {
+            var off = (R() < (wild ? .5 : .3) ? (R() - .5) * (wild ? 160 : 70) : 0), y = i * sh;
+            var sy = (y - b[1]) / b[3] * im.height, shh = sh / b[3] * im.height;
+            if (sy + shh < 0 || sy > im.height) continue;
+            g.drawImage(im, 0, Math.max(0, sy), im.width, shh, b[0] + off, y, b[2], sh);
+          }
+          g.globalCompositeOperation = wild ? 'screen' : 'multiply';
+          var cols = wild ? ['#ff0040', '#ffffff', '#ff0040'] : ['#ff3b9a'];
+          g.fillStyle = cols[0]; g.globalAlpha = wild ? .12 : .55; g.fillRect(0, 0, W, H);
+          g.globalCompositeOperation = 'source-over';
+          for (var k = 0; k < (wild ? 9 : 3); k++) { g.globalAlpha = wild ? .5 : .35; g.fillStyle = cols[k % cols.length]; g.fillRect(R() * W, R() * H, R() * W * (wild ? .5 : .3), 2 + R() * (wild ? 18 : 6)); }
+          if (wild && R() < .25) { g.globalAlpha = .25; g.fillStyle = cols[(R() * 3) | 0]; g.fillRect(0, 0, W, H); }
+          g.globalAlpha = .22; g.fillStyle = '#000'; for (var y2 = 0; y2 < H; y2 += 4) g.fillRect(0, y2, W, 1);
+          if (wild) { g.globalAlpha = .1; g.fillStyle = '#ff0040'; for (var y3 = 2; y3 < H; y3 += 6) g.fillRect(0, y3, W, 1); }
+          g.globalAlpha = 1;
+        }
+        function loop(now) { raf = 0; if (!vis || !mode() || document.hidden || reduce) return; if (now - last > (mode() === 'npgx' ? 70 : 110)) { last = now; frame(now); } raf = requestAnimationFrame(loop); }
+        function kick() { if (!mode()) return; size(); frame(performance.now(), 1); if (!raf && !reduce) raf = requestAnimationFrame(loop); }
+        if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { vis = e[0].isIntersecting; if (vis) kick(); }).observe(cv);
+        new MutationObserver(kick).observe(document.body, { attributes: true, attributeFilter: ['data-theme'] });
+        document.addEventListener('visibilitychange', kick);
+        window.addEventListener('resize', kick);
+        window.slopStart = kick;
+      })();
+    </script>
+    <script>
+      (function () {
+        var T = { white: '#f7f6f2', pink: '#f4a7c0', blue: '#8ec5f0', yellow: '#f7da4a', vexvoid: '#000000', gold: '#0b0a08', dark: '#161616', npg: '#050005', npgx: '#000000' };
+        var N = { white: 'White', pink: 'Pink', blue: 'Blue', yellow: 'Yellow', vexvoid: 'VexVoid', gold: 'Gold', dark: 'Dark', npg: 'Ninja Punk Girls', npgx: 'NPGX' };
+        var ART = { vexvoid: 1, npg: 1, npgx: 1 }, BUILT = { gold: 1, dark: 1 };
+        var cells = document.querySelectorAll('.tcell[data-t]');
+        function fromPath() { var m = location.pathname.match(/^\/themes\/(white|pink|blue|yellow|vexvoid|gold|dark|npg|npgx)\/?$/); return m ? m[1] : 'white'; }
+        var sel = fromPath();
+        function paint(t) {
+          document.body.setAttribute('data-theme', t);
+          var n = document.getElementById('ttitle'); if (n) n.textContent = 'bWallet \u00b7 ' + N[t] + (ART[t] ? ' edition' : ' theme');
+          if (t === 'vexvoid' && window.vxStart) window.vxStart();
+          if ((t === 'npg' || t === 'npgx') && window.slopStart) window.slopStart();
+        }
+        function select(t) {
+          sel = t; paint(t);
+          document.getElementById('tman').href = '/theme-apps/manifest-' + t + '.json';
+          document.getElementById('tico').href = '/theme-apps/icon-' + t + '-180.png';
+          document.getElementById('tcol').content = T[t];
+          cells.forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.t === t ? 'true' : 'false'); });
+        }
+        cells.forEach(function (c) {
+          var t = c.dataset.t;
+          c.addEventListener('mouseenter', function () { paint(t); });
+          c.addEventListener('mouseleave', function () { paint(sel); });
+          c.addEventListener('focus', function () { paint(t); });
+          c.addEventListener('blur', function () { paint(sel); });
+          c.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            if (location.pathname !== '/themes/' + t) history.pushState({ t: t }, '', '/themes/' + t);
+            select(t);
+          });
+          c.addEventListener('keydown', function (e) { if (e.target === c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); c.click(); } });
+        });
+        window.addEventListener('popstate', function () { select(fromPath()); });
+        select(sel);
+      })();
+    </script>
+    <script>
+      // Sheet 02: invented coins fan out; every few seconds the next flips to the front. Static under reduced motion.
+      (function () {
+        var coins = [['FROG','🐸','#6fdc8c','#0c2a12','1,284.50','4,200,000'],['DUCK','🦆','#ffd84d','#3a2c00','642.10','1,850,000'],['KOALA','🐨','#a77b5a','#fff6ec','2,019.75','7,300,000'],['ICECREAM','🍦','#ff8fbf','#2b2140','318.40','960,000'],['CAT','🐱','#b39cff','#1d1340','877.25','2,640,000'],['ROCKET','🚀','#7cc7ff','#0a2235','4,150.00','12,500,000'],['TACO','🌮','#ffb347','#3a1e00','96.80','410,000'],['PIZZA','🍕','#ff6b5a','#fff4ee','1,520.00','5,080,000']];
+        var stage = document.getElementById('bcx-stage'); if (!stage) return;
+        var cards = coins.map(function (c) { var el = document.createElement('div'); el.className = 'bcx'; el.style.setProperty('--c', c[2]); el.style.setProperty('--t', c[3]);
+          el.innerHTML = '<div class="t"><span>$' + c[0] + '</span><span>Edition</span></div><div class="r"><div><div class="v">$' + c[4] + '</div><div class="b">' + c[5] + ' ' + c[0] + '</div></div><div class="e">' + c[1] + '</div></div>'; stage.appendChild(el); return el; });
+        var n = cards.length, front = 0;
+        function lay() { var nw = innerWidth < 620, spread = nw ? 9 : 8, step = nw ? 8 : 6;
+          cards.forEach(function (el, i) { var k = (i - front + n) % n, side = k === 0 ? 0 : (k % 2 ? 1 : -1) * Math.ceil(k / 2);
+            el.style.setProperty('--r', side * spread + 'deg'); el.style.setProperty('--x', side * step + 'vw'); el.style.setProperty('--y', Math.abs(side) * 4 + 'px'); el.style.setProperty('--s', k === 0 ? 1.04 : 1 - Math.abs(side) * 0.05); el.style.setProperty('--z', 20 - k); }); }
+        lay(); addEventListener('resize', lay);
+        if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var paused = false; stage.addEventListener('mouseenter', function () { paused = true; }); stage.addEventListener('mouseleave', function () { paused = false; });
+        setInterval(function () { if (!paused && !document.hidden) { front = (front + 1) % n; lay(); } }, 2600);
+      })();
+    </script>
   </body>
 </html>

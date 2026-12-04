@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Just b: less noise</title>
+    <link rel="canonical" href="https://bwalletx.com/just-b-2" />
+    <meta name="description" content="A busy phone full of apps. Then the b arrives, takes its place in the dock, and the noise goes, one app at a time. Less noise. More life. Just b." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bwalletx.com/just-b-2" />
+    <meta property="og:site_name" content="bWalletX" />
+    <meta property="og:title" content="Just b" />
+    <meta property="og:description" content="A phone full of apps, then just one. Less noise. More life. Just b." />
+    <meta property="og:image" content="https://bwalletx.com/og-just-b-2-v4.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="An iPhone with an empty black home screen and only the gold b app in the dock, beside the words Just b." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@bWalletX" />
+    <meta name="twitter:title" content="Just b" />
+    <meta name="twitter:description" content="A phone full of apps, then just one. Less noise. More life. Just b." />
+    <meta name="twitter:image" content="https://bwalletx.com/og-just-b-2-v4.jpg" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      /* Just b 2 (29 Oct 2026, owner's storyline, v3): a busy iPhone home screen where new apps keep installing and
+         the rest reflow along, iOS-style; the gold b installs too, gets pushed along, then takes a place in the dock
+         (pushing one app out); every other app is then removed one by one until only the b is left.
+         The phone is the star: true iPhone Pro proportions, sharp and centred, never dimmed. Icons are drawn,
+         made-up apps (no real brands). 28 seconds over Four Ton Shadows by VexVoid (89 BPM). */
+      body { margin: 0; background: #000; color: #f1ead9; overflow-x: clip; }
+      .film { position: relative; width: 100%; max-width: none; height: 100svh; min-height: 540px; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #000; overflow: hidden; color: #f1ead9; aspect-ratio: auto; }
+      .film::before, .film::after { display: none; }
+      .scene { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s ease; pointer-events: none; }
+      .scene.on { opacity: 1; }
+      .s-sky { background: linear-gradient(180deg, #0d2340 0%, #1f4a78 38%, #5a7fa8 62%, #e7a35a 86%, #f3c27a 100%); }
+      .s-case { background: radial-gradient(circle at 50% 30%, #2b8a8f 0%, #134a5a 45%, #0a2436 100%); }
+      .s-tie { background: radial-gradient(circle at 50% 30%, #3d63c4 0%, #1f3b86 45%, #0c1a45 100%); }
+      .s-sign { background: radial-gradient(circle at 50% 30%, #d99a3a 0%, #8f5418 45%, #3a1f08 100%); }
+      .scene .ph { position: absolute; inset: -4%; width: 108%; height: 108%; object-fit: cover; transform: scale(1.02); filter: brightness(1.35) saturate(1.3) contrast(1.05); }
+      .scene .ph { transition: transform 9s cubic-bezier(.2,.6,.3,1); will-change: transform; }
+      .scene.on .ph { transform: scale(1.1) translate(-1.2%, -0.8%); }
+            .scene .shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,.38), rgba(0,0,0,.08) 70%), linear-gradient(180deg, rgba(0,0,0,.1), transparent 30%, transparent 80%, rgba(0,0,0,.5)); }
+      .cap { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); padding: 0 16px; text-align: center; z-index: 2; }
+      .cap h1, .cap h2 { margin: 0; display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 0 0.22em; font: 700 clamp(3rem, 12vw, 10rem) / 1 var(--hf); letter-spacing: -0.045em; text-shadow: 0 6px 60px rgba(0,0,0,.6); }
+      .lb { display: block; height: 0.86em; width: calc(0.86em * 0.74); margin-top: 0.08em; filter: drop-shadow(0 0 30px rgba(245,184,0,.35)); }
+      .cap p { margin: 22px auto 0; max-width: 620px; font: 500 clamp(1.05rem, 2.6vw, 1.35rem) / 1.55 var(--hf); letter-spacing: 0.01em; color: rgba(255,255,255,.9); text-shadow: 0 2px 18px rgba(0,0,0,.8); }
+      
+      .cap > p { opacity: 0; filter: blur(4px); transform: translateY(0.4em); }
+      /* Letters: each one rises out of a blur in turn; the logo b pops in first and keeps a slow glow. */
+      .ch { display: inline-block; white-space: pre; opacity: 0; filter: blur(8px); transform: translateY(0.35em) rotateX(40deg); }
+      .scene.on .ch, .poster .ch { animation: chin 1s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(0.35s + var(--i) * 55ms); }
+      .cap h1 > span, .cap h2 > span, .poster h1 > span { perspective: 600px; }
+      @keyframes chin { to { opacity: 1; filter: none; transform: none; } }
+      .cap .lb, .poster .lb { opacity: 0; transform: scale(.6); }
+      .scene.on .lb, .poster .lb { animation: lbin 1s cubic-bezier(.2,1.4,.4,1) forwards, lbglow 5s 1.2s ease-in-out infinite; }
+      @keyframes lbin { to { opacity: 1; transform: none; } }
+      @keyframes lbglow { 0%, 100% { filter: drop-shadow(0 0 24px rgba(245,184,0,.35)); } 50% { filter: drop-shadow(0 0 56px rgba(245,184,0,.85)); } }
+      .scene.on .getp a { pointer-events: auto; }
+      .cap .getp { margin-top: 26px; }
+      .scene.on .cap > p { animation: rise 2.2s cubic-bezier(.25,.1,.25,1) forwards; animation-delay: 1.2s; }
+            @keyframes rise { to { opacity: 1; filter: none; transform: none; } }
+      /* End card */
+      .endb { position: absolute; left: 50%; top: 32%; transform: translate(-50%, -50%); width: min(24vw, 130px); opacity: 0; }
+      .scene.on .endb { animation: bpop 1.2s .2s cubic-bezier(.2,1.4,.4,1) forwards; }
+      /* The gate: as on /just-b, a round outlined play over the opening frame. */
+      .poster { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: opacity 1.2s ease; }
+      .poster.gone { opacity: 0; pointer-events: none; }
+      .poster .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 70%; filter: brightness(1.35) saturate(1.3) contrast(1.05); }
+      .poster::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,.35), rgba(0,0,0,.05) 70%), linear-gradient(180deg, rgba(0,0,0,.2), transparent 40%, transparent 80%, #000 100%); }
+      .poster .in { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 26px; padding: 0 16px; text-align: center; }
+      .poster h1 { margin: 0; display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 0 0.22em; font: 700 clamp(3rem, 12vw, 10rem) / 1 var(--hf); letter-spacing: -0.045em; text-shadow: 0 6px 60px rgba(0,0,0,.6); }
+      .jb-play { width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding-left: 4px; box-sizing: border-box; color: #fff; background: transparent; border: 1px solid rgba(255,255,255,.55); cursor: pointer; transition: transform .6s ease, border-color .6s ease, background .6s ease; }
+      .jb-play:hover, .jb-play:focus-visible { transform: scale(1.05); border-color: #fff; background: rgba(255,255,255,.06); }
+      .gate-l { margin: -4px 0 0; font: 400 .78rem var(--hf); letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.55); }
+      .quiet { background: none; border: 0; padding: 4px; font: 400 .8rem var(--hf); letter-spacing: .06em; color: rgba(255,255,255,.45); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+      .quiet:hover { color: #fff; }
+      .bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--gold-hi); z-index: 5; }
+      .jb-sound { position: fixed; right: 14px; bottom: 14px; z-index: 6; display: none; gap: 4px; }
+      .jb-started .jb-sound { display: flex; }
+      .jb-sound button { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: transparent; color: rgba(255,255,255,.45); cursor: pointer; }
+      .jb-sound button:hover { color: rgba(255,255,255,.85); }
+      .jb-sound button[aria-pressed="true"] { color: rgba(245,210,120,.7); }
+
+      /* The calm part and the end card, as on /just-b. */
+      .jb-calm { max-width: 680px; margin: 0 auto; padding: 20vh 24px 18vh; text-align: center; color: #cfc6b0; font: 400 clamp(1.05rem, 2.4vw, 1.3rem) / 1.75 var(--hf); }
+      .jb-calm p { margin: 0 0 2.2em; }
+      .jb-calm .jb-lead { font: 700 clamp(1.9rem, 6vw, 3.2rem) / 1.15 var(--hf); letter-spacing: -0.03em; color: #fff; margin-bottom: 1.4em; }
+      .jb-calm p:last-child { margin: 2.2em 0 0; }
+      .jb-calm strong { display: block; margin-bottom: 0.35em; color: #fff; font-weight: 600; font-size: 1.15em; letter-spacing: -0.01em; }
+      .jb-calm em { font-style: normal; color: var(--gold-hi); }
+      .jb-calm a { color: #e8dfc6; }
+      .jb-end { position: relative; min-height: 100svh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+      .jb-end > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; filter: brightness(1.3) saturate(1.25); }
+      .jb-end::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #000 0%, rgba(0,0,0,.25) 30%, rgba(0,0,0,.25) 75%, #000 100%); }
+      .jb-end-in { position: relative; z-index: 1; text-align: center; padding: 0 16px; }
+      .jb-end-in h2 { margin: 0 0 30px; display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 0 0.22em; font: 700 clamp(2.6rem, 10vw, 5rem) / 1 var(--hf); letter-spacing: -0.04em; text-shadow: 0 4px 40px rgba(0,0,0,.6); }
+      .jb-go { display: inline-block; padding: 18px 40px; border-radius: 999px; background: linear-gradient(180deg, #ffd24d, #f5b800); color: #0b0a08; font: 700 1.1rem var(--hf); text-decoration: none; box-shadow: 0 14px 50px rgba(245,184,0,.35); }
+      .jb-credit { margin: 22px 0 0; font: 400 .78rem var(--hf); letter-spacing: .08em; color: rgba(255,255,255,.55); }
+      .jb-credit a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.25); }
+      .jb-foot { margin: 0; padding: 0 16px 22px; text-align: center; font-size: .75rem; color: #6a6458; }
+      .jb-foot a { color: #8a8273; }
+      @media (prefers-reduced-motion: reduce) {
+        .scene, .scene * { animation: none !important; transition: none !important; }
+        .scene .cap > *, .ch, .lb, .sky .bld, .sky .win, .case .rcpt, .signin, .endb { opacity: 1 !important; filter: none !important; transform: none !important; }
+      }
+      /* The play button (owner, 23 Oct 2026): bigger, solid gold, a slow pulse that invites a tap. */
+      .jb-play { position: relative; width: 120px; height: 120px; padding-left: 8px; border: 0 !important; border-radius: 50%; color: #0b0a08 !important; background: radial-gradient(circle at 35% 30%, #ffe48a, #f5b800 55%, #c98f00) !important; box-shadow: 0 18px 60px rgba(245, 184, 0, 0.45), inset 0 2px 0 rgba(255, 255, 255, 0.5); animation: jbpulse 2.6s ease-in-out infinite; }
+      .jb-play::before { content: ''; position: absolute; inset: -10px; border-radius: 50%; border: 2px solid rgba(255, 210, 77, 0.7); animation: jbring 2.6s ease-out infinite; }
+      .jb-play svg { width: 46px; height: 46px; }
+      .jb-gate:hover .jb-play, .jb-gate:focus-visible .jb-play, .jb-play:hover, .jb-play:focus-visible { transform: scale(1.08); }
+      .jb-gate-l, .gate-l { font: 700 1rem var(--hf) !important; letter-spacing: 0.16em !important; text-transform: uppercase; color: #fff !important; text-shadow: 0 2px 16px rgba(0, 0, 0, 0.7); }
+      @keyframes jbpulse { 0%, 100% { box-shadow: 0 18px 60px rgba(245, 184, 0, 0.4), inset 0 2px 0 rgba(255, 255, 255, 0.5); } 50% { box-shadow: 0 18px 90px rgba(245, 184, 0, 0.75), inset 0 2px 0 rgba(255, 255, 255, 0.5); } }
+      @keyframes jbring { from { transform: scale(0.92); opacity: 0.9; } to { transform: scale(1.35); opacity: 0; } }
+      .s0 { background: radial-gradient(circle at 50% 45%, #3a2470 0%, #1a1036 50%, #07040f 100%); }
+      .s1 { background: radial-gradient(circle at 50% 45%, #5a2a14 0%, #2a140a 50%, #0a0503 100%); }
+      .s2 { background: radial-gradient(circle at 50% 45%, #163e48 0%, #0b2228 50%, #030a0c 100%); }
+      .s3 { background: radial-gradient(ellipse at 50% 45%, #2a2208 0%, #120f05 40%, #000 75%); }
+      .film { --ph: min(80svh, 780px); --pw: calc(var(--ph) * 0.478); }
+      .cap { left: auto; right: calc(50% + var(--pw) / 2 + 56px); width: min(30vw, 440px); padding: 0; text-align: right; }
+      .cap h1, .cap h2 { justify-content: flex-end; font-size: clamp(2.2rem, 4vw, 4rem); }
+      .cap p { margin: 16px 0 0 auto; max-width: 380px; font-size: clamp(1rem, 1.3vw, 1.15rem); }
+      .s3 .cap h2 { font-size: clamp(3rem, 6vw, 6rem); }
+      .s3 .cap .getp { margin-top: 22px; }
+      /* End card (owner 30 Oct): "Just b" sits in front of the phone screen, centred, not beside it. */
+      @media (min-width: 901px) {
+        .s3 .cap { left: 0; right: 0; width: auto; top: 40%; text-align: center; z-index: 8; }
+        .s3 .cap h2 { justify-content: center; text-shadow: 0 6px 40px #000; }
+        .s3 .cap p { margin-left: auto; margin-right: auto; }
+      }
+      .scene.on .ch { animation-delay: calc(0.3s + var(--i) * 45ms); }
+      .scene.on .lb { animation-delay: 0.2s, 1.4s; }
+      .scene.on .cap > p { animation-delay: 1s; }
+
+      /* The phone: iPhone Pro proportions (71.5 x 149.6 mm body), thin even bezels, Dynamic Island. */
+      .phone { position: absolute; left: 50%; top: 50%; z-index: 3; height: var(--ph); width: var(--pw); max-width: none; max-height: none; aspect-ratio: auto; transform: translate(-50%, -50%); container-type: size; }
+      .shell { position: absolute; inset: 0; border-radius: 17cqw; background: linear-gradient(135deg, #3a3a3e, #1a1a1c 40%, #2a2a2d); box-shadow: 0 40px 120px rgba(0,0,0,.7), inset 0 0 0 1px #4a4a4e; }
+      .screen { position: absolute; inset: 3.2cqw; border-radius: 14cqw; background: #000; overflow: hidden; }
+      .island { position: absolute; left: 50%; top: 2.6cqw; width: 30cqw; height: 8.6cqw; transform: translateX(-50%); border-radius: 99px; background: #000; z-index: 5; box-shadow: 0 0 0 1px #111; }
+      .sbar { position: absolute; left: 8%; right: 7%; top: 4.6cqw; display: flex; justify-content: space-between; align-items: center; color: #fff; font: 600 4.4cqw/1 -apple-system, "SF Pro Text", system-ui, sans-serif; z-index: 4; }
+      .sbar svg { height: 3.3cqw; vertical-align: middle; }
+      .sbar .r { display: flex; gap: 1.4cqw; align-items: center; }
+      .bat { display: inline-block; padding: .3cqw 1.1cqw; border-radius: 1.4cqw; background: #fff; color: #000; font-size: 3.1cqw; font-weight: 700; }
+      .ico { position: absolute; width: var(--iw, 17.5%); aspect-ratio: 1; border-radius: 23%; z-index: 2; transition: left .4s cubic-bezier(.34,1.35,.5,1), top .4s cubic-bezier(.34,1.35,.5,1), transform .5s cubic-bezier(.2,1.5,.4,1), opacity .4s ease; box-shadow: 0 1.2cqw 2.4cqw rgba(0,0,0,.35); }
+      .ico > svg { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 23%; }
+      .ico::after { content: ''; position: absolute; inset: 0; border-radius: 23%; background: linear-gradient(180deg, rgba(255,255,255,.22), transparent 45%); pointer-events: none; }
+      .ico .lbl { position: absolute; top: 106%; left: -30%; right: -30%; text-align: center; color: #fff; font: 500 2.75cqw/1.1 -apple-system, "SF Pro Text", system-ui, sans-serif; white-space: nowrap; text-shadow: 0 1px 3px rgba(0,0,0,.6); transition: opacity .3s ease; }
+      .ico.dk .lbl { display: none; }
+      .ico .bd { position: absolute; right: -8%; top: -8%; min-width: 32%; height: 32%; padding: 0 3%; box-sizing: border-box; border-radius: 99px; background: #ff3b30; color: #fff; font: 600 2.7cqw/1 system-ui, sans-serif; display: flex; align-items: center; justify-content: center; z-index: 1; }
+      .ico.lift { transition: transform .25s ease, opacity .3s ease, box-shadow .25s ease; z-index: 6; box-shadow: 0 3cqw 6cqw rgba(0,0,0,.55); }
+      .ico.b.lift { transition: transform .25s ease, opacity .3s ease; }
+      .ico.b { background: #000; border: 1px solid #2c2c2c; z-index: 4; transition: left .8s cubic-bezier(.34,1.3,.5,1), top .8s cubic-bezier(.34,1.3,.5,1), transform .5s cubic-bezier(.2,1.5,.4,1), opacity .4s ease, box-shadow 1.5s ease; }
+      .ico.b::after { display: block; background: #000; z-index: 0; } /* solid tile above the glow (a z-index:-1 child paints over its parent's own background) */
+      .ico.b img { position: absolute; z-index: 1; left: 50%; top: 50%; height: 62%; transform: translate(-50%, -50%); }
+      .ico.b::before { content: ''; position: absolute; left: 50%; top: 50%; width: 320%; height: 320%; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(245,184,0,0) 0%, rgba(245,184,0,0) 15%, rgba(245,184,0,.34) 16.5%, rgba(245,184,0,.12) 38%, rgba(245,184,0,0) 68%); opacity: 0; transition: opacity 1.5s ease; pointer-events: none; z-index: -1; }
+      .film.last .ico.b::before { opacity: 1; }
+      /* The CTA glow: no filter on its paragraph (a filter clips the shadow into a hard band in Safari). */
+      .scene.on .cap > p.getp { animation-name: riseNoBlur; filter: none; }
+      @keyframes riseNoBlur { from { opacity: 0; transform: translateY(0.4em); } to { opacity: 1; transform: none; } }
+      .dock { position: absolute; left: 3%; right: 3%; bottom: 1.6%; height: 10.6%; border-radius: 10cqw; background: rgba(40,40,40,.75); border: 1px solid #2e2e2e; }
+      .search { position: absolute; left: 50%; bottom: 14.4%; transform: translateX(-50%); padding: 1.2cqw 3.4cqw; border-radius: 99px; background: #1b1b1b; border: 1px solid #333; color: #bbb; font: 500 3.4cqw/1 system-ui, sans-serif; white-space: nowrap; }
+      .film.jump .ico, .film.jump .scene, .film.jump .poster { transition: none !important; }
+      .film.jump .scene.on .ch, .film.jump .scene.on .lb, .film.jump .scene.on .cap > p { animation: none !important; opacity: 1; filter: none; transform: none; }
+
+      .jb-end { flex-direction: column; gap: 28px; padding: 10svh 16px; background: radial-gradient(ellipse at 50% 40%, #1d1806 0%, #000 70%); }
+      .jb-end::after { display: none; }
+      .jb-end > img.endimg { position: static; width: auto; height: auto; max-width: min(92vw, 520px); max-height: 74svh; object-fit: contain; filter: none; border-radius: 12px; }
+      @media (max-width: 900px) {
+        .film { --ph: min(62svh, 600px, calc((100vw - 48px) / 0.478)); }
+        .phone { top: 3svh; transform: translateX(-50%); }
+        .cap { right: 0; left: 0; width: auto; top: auto; bottom: 64px; transform: none; padding: 0 16px; text-align: center; }
+        .cap h1, .cap h2 { justify-content: center; font-size: clamp(1.9rem, 8vw, 2.8rem); }
+        .s3 .cap h2 { font-size: clamp(2.4rem, 11vw, 3.4rem); }
+        .cap p { margin: 8px auto 0; font-size: .95rem; }
+        .s3 .cap .getp { margin-top: 12px; }
+        .s3 .jb-go { padding: 14px 32px; }
+      }
+      /* Phones: no drawn frame. The home screen fills the visible viewport edge to edge; the real status bar stays
+         on top, so ours is hidden. Every size below is set in px by layout() from the visible viewport and safe areas. */
+      .film.full { height: var(--vh, 100svh); min-height: 0; }
+      .film.full .phone { top: 0; left: 0; width: 100vw; height: var(--vh, 100svh); transform: none; }
+      .film.full .shell, .film.full .island, .film.full .sbar { display: none; }
+      .film.full .screen { inset: 0; border-radius: 0; }
+      .film.full .dock { left: 3%; right: 3%; bottom: var(--dockb); height: var(--dockh); border-radius: calc(var(--dockh) * .32); }
+      .film.full .search { bottom: var(--srchb); font-size: 13px; padding: 5px 12px; }
+      .film.full .ico .lbl { font-size: 11px; top: calc(100% + 5px); }
+      .film.full .ico.lift { transform: scale(1.08) !important; }
+      .film.full .ico .bd { font-size: 10px; }
+      .film.full .cap { left: 0; right: 0; width: auto; top: auto; bottom: var(--capb); transform: none; padding: 0 16px; text-align: center; z-index: 5; }
+      .film.full .cap h1, .film.full .cap h2 { justify-content: center; font-size: clamp(1.25rem, 5.6vw, 1.6rem); text-shadow: 0 2px 12px #000; }
+      .film.full .cap > p:not(.getp) { display: none; }
+      .film.full .s3 .cap { bottom: auto; top: 30%; }
+      .film.full .s3 .cap > p:not(.getp) { display: block; margin: 8px auto 0; font-size: .95rem; }
+      .film.full .s3 .cap h2 { font-size: clamp(2.4rem, 12vw, 3.4rem); }
+      .jb-full .jb-sound { bottom: var(--sndb); right: 6px; }
+      .safe-probe { position: fixed; top: 0; left: 0; width: 0; height: 0; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom) 0; visibility: hidden; pointer-events: none; }
+      @media (prefers-reduced-motion: reduce) { .ico { transition: none !important; } }
+    </style>
+  </head>
+  <body class="jb">
+    <section class="film" id="film" aria-label="Just b: a 28-second film">
+      <div class="scene s0" data-at="0">
+        <div class="cap"><h1><span>Less noise.</span></h1></div>
+      </div>
+      <div class="scene s1" data-at="3.77">
+        <div class="cap"><h2><img class="lb" src="/logo.svg" alt="b" /><span>your wallet</span></h2><p>Keys on your phone. Pay a $name in seconds.</p></div>
+      </div>
+      <div class="scene s2" data-at="8.08">
+        <div class="cap"><h2><img class="lb" src="/logo.svg" alt="b" /><span>in one place</span></h2><p>Token chat rooms, a store and sign-in, in the same app.</p></div>
+      </div>
+      <div class="scene s3" data-at="18.86" data-end>
+        <div class="cap"><h2><span>Just</span><img class="lb" src="/logo.svg" alt="b" /></h2><p>Less noise. More life.</p><p class="getp"><a class="jb-go" href="/get?from=just-b-2-film">Get bWalletX</a></p></div>
+      </div>
+
+      <div class="phone" id="phone" aria-hidden="true">
+        <div class="shell"></div>
+        <div class="screen" id="screen">
+          <div class="island"></div>
+          <div class="sbar"><span>19:12 <svg viewBox="0 0 24 16"><path fill="#fff" d="M2 4h2v5h7V6h8a3 3 0 0 1 3 3v6h-2v-2H4v2H2zm4 1.5a2 2 0 1 1 0 .1z"/></svg></span><span class="r"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="#fff"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#555"/></svg><svg viewBox="0 0 16 12"><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" d="M1.5 4.5a9.5 9.5 0 0 1 13 0M4 7.2a6 6 0 0 1 8 0"/><circle cx="8" cy="10" r="1.6" fill="#fff"/></svg><span class="bat">94</span></span></div>
+          <div class="dock"></div>
+          <div class="search">&#9906; Search</div>
+        </div>
+      </div>
+
+      <div class="poster" id="poster">
+        <div class="in">
+          <button type="button" class="jb-play" id="play" aria-label="Play Just b with sound"><svg viewBox="5 3 18 18" width="46" height="46" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg></button>
+          <p class="gate-l">Play the film &middot; 0:28</p>
+          <button type="button" class="quiet" id="quiet">Watch without sound</button>
+        </div>
+      </div>
+      <div class="bar" id="bar"></div>
+      <audio id="music" src="/audio/just-b-2-four-ton-shadows.mp3" preload="auto"></audio>
+    </section>
+    <div class="jb-sound">
+      <button type="button" id="mute" aria-pressed="false" aria-label="Mute music"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg></button>
+      <button type="button" id="again" aria-label="Play again"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"></path><path d="M3 4v5h5"></path></svg></button>
+    </div>
+
+    <section class="jb-calm">
+      <p class="jb-lead">One app.<br />The rest is <em>quiet</em>.</p>
+      <p><strong>Your wallet.</strong> Your keys stay on your device, not on our server. Send and receive Bitcoin in seconds.</p>
+      <p><strong>Your rooms.</strong> Token chat rooms live inside the wallet. The Lounge is open to everyone from day one.</p>
+      <p><strong>Pay a name.</strong> Send to a $name instead of a long address. The network fee is usually well under a penny.</p>
+      <p><strong>One store.</strong> bApps, themes and names, paid straight from your own wallet.</p>
+      <p><strong>Sign in with b.</strong> Sites that support bWalletX let you in with your wallet. No password to remember. <a href="/direct">How it works</a></p>
+      <p class="jb-lead">Less noise. More life. <em style="display:block;white-space:nowrap">Just b.</em></p>
+    </section>
+
+    <section class="jb-end">
+      <img class="endimg" src="/images/just-b-2-end.jpg" alt="An iPhone with an empty black home screen and only the gold b app in the dock. Just b." decoding="async" />
+      <div class="jb-end-in">
+        <a class="jb-go" href="/get?from=just-b-2">Get bWalletX</a>
+        <p class="jb-credit">Music: <a href="https://chat.bwalletx.com/u/vexvoid">Four Ton Shadows by VexVoid</a></p>
+      </div>
+    </section>
+    <p class="jb-foot"><a href="/just-b">just b</a> · <a href="/just-b-2" aria-current="page">just b 2</a> · <a href="/b-cool">b cool</a> · <a href="/b-creative">b Creative</a> · <a href="/b-is-for-business">b is for business</a></p>
+    <p class="jb-foot">bWalletX is in beta: test with small amounts. <a href="mailto:support@bwalletx.com">support@bwalletx.com</a></p>
+
+    <script>
+      (function () {
+        var END = 28.3, LEN = END, B = 60 / 89.1;
+        var film = document.getElementById('film'), poster = document.getElementById('poster'), bar = document.getElementById('bar');
+        var scenes = [].slice.call(film.querySelectorAll('.scene'));
+        var ats = scenes.map(function (s) { return parseFloat(s.dataset.at); });
+        [].forEach.call(document.querySelectorAll('.cap h1 > span, .cap h2 > span'), function (w) {
+          var t = w.textContent; w.setAttribute('aria-label', t); w.textContent = '';
+          for (var i = 0; i < t.length; i++) { var c = document.createElement('span'); c.className = 'ch'; c.setAttribute('aria-hidden', 'true'); c.style.setProperty('--i', i); c.textContent = t[i]; w.appendChild(c); }
+        });
+
+        // Made-up apps, drawn iOS-style (no real brands): [background, artwork in a 60x60 box, names].
+        var W = 'fill="#fff"';
+        var APPS = [
+          ['linear-gradient(160deg,#e4e7eb,#9aa1aa)', '<rect x="9" y="18" width="42" height="28" rx="6" fill="#2a2d33"/><rect x="16" y="14" width="10" height="6" rx="2" fill="#2a2d33"/><circle cx="30" cy="32" r="10.5" fill="#111" stroke="#5a5f68" stroke-width="2.5"/><circle cx="30" cy="32" r="5.5" fill="#2f63d8"/><circle cx="27.5" cy="29.5" r="1.8" fill="#fff" opacity=".85"/><circle cx="44" cy="23" r="1.6" fill="#ffd34d"/>', ['Lenso']],
+          ['linear-gradient(160deg,#6ee68a,#18b046)', '<path ' + W + ' d="M30 13c-10.5 0-19 6.8-19 15.2 0 4.7 2.7 8.9 7 11.7L17 47.5l8.8-4.6c1.3.3 2.7.4 4.2.4 10.5 0 19-6.8 19-15.1S40.5 13 30 13z"/>', ['Natter']],
+          ['linear-gradient(160deg,#f6f1e4,#ddd4bf)', '<path d="M0 40 L60 22" stroke="#fff" stroke-width="7"/><path d="M18 0 L30 60" stroke="#fff" stroke-width="5"/><path d="M0 50 C20 44 30 56 60 46" stroke="#7cc4ff" stroke-width="5" fill="none"/><rect x="38" y="4" width="18" height="14" rx="3" fill="#a8dd8e"/><path d="M30 12c-6 0-10.5 4.6-10.5 10.3 0 7.4 10.5 18.7 10.5 18.7s10.5-11.3 10.5-18.7C40.5 16.6 36 12 30 12z" fill="#ff3b30"/><circle cx="30" cy="22.5" r="4" fill="#fff"/>', ['Wayfind']],
+          ['linear-gradient(160deg,#ff7a8f,#e0244b)', '<path ' + W + ' d="M24 15l18-4v26.5a6 6 0 1 1-3-5.2V19l-12 2.7v19.8a6 6 0 1 1-3-5.2z"/>', ['Melodi']],
+          ['linear-gradient(160deg,#5ac8fa,#1a6ff5)', '<rect x="10" y="17" width="40" height="27" rx="4" ' + W + '/><path d="M11 19l19 14 19-14" fill="none" stroke="#1a6ff5" stroke-width="2.6" stroke-linejoin="round"/>', ['Postie']],
+          ['#ffffff', '<g transform="translate(30 30)"><ellipse rx="5.5" ry="12" cy="-10" fill="#ff9500" opacity=".85"/><ellipse rx="5.5" ry="12" cy="-10" fill="#ffcc00" opacity=".85" transform="rotate(45)"/><ellipse rx="5.5" ry="12" cy="-10" fill="#34c759" opacity=".85" transform="rotate(90)"/><ellipse rx="5.5" ry="12" cy="-10" fill="#30b0c7" opacity=".85" transform="rotate(135)"/><ellipse rx="5.5" ry="12" cy="-10" fill="#007aff" opacity=".85" transform="rotate(180)"/><ellipse rx="5.5" ry="12" cy="-10" fill="#af52de" opacity=".85" transform="rotate(225)"/><ellipse rx="5.5" ry="12" cy="-10" fill="#ff2d55" opacity=".85" transform="rotate(270)"/><ellipse rx="5.5" ry="12" cy="-10" fill="#ff3b30" opacity=".85" transform="rotate(315)"/></g>', ['Petal']],
+          ['linear-gradient(160deg,#3a3a3c,#111)', '<g fill="#a5a5a5"><circle cx="17" cy="20" r="5"/><circle cx="30" cy="20" r="5"/><circle cx="17" cy="32" r="5"/><circle cx="30" cy="32" r="5"/><circle cx="17" cy="44" r="5"/><circle cx="30" cy="44" r="5"/></g><g fill="#ff9f0a"><circle cx="43" cy="20" r="5"/><circle cx="43" cy="32" r="5"/><circle cx="43" cy="44" r="5"/></g>', ['Sums']],
+          ['linear-gradient(180deg,#4aa8ff,#1e62d8)', '<circle cx="24" cy="23" r="9" fill="#ffd60a"/><path ' + W + ' d="M21 45a8 8 0 0 1 .8-16 10 10 0 0 1 19 2.6A6.8 6.8 0 0 1 41 45z"/>', ['Drizzle']],
+          ['#ffffff', '<rect width="60" height="15" fill="#ffd60a"/><g stroke="#d8d8d8" stroke-width="1.6"><path d="M8 26h44M8 34h44M8 42h44M8 50h30"/></g><path d="M8 26h28" stroke="#8a8a8e" stroke-width="2.4"/>', ['Jotter']],
+          ['linear-gradient(160deg,#ffb84d,#ff7400)', '<path ' + W + ' d="M14 22h32l-2.5 26a3 3 0 0 1-3 2.7H19.5a3 3 0 0 1-3-2.7z"/><path d="M23 25v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>', ['Baggo']],
+          ['linear-gradient(160deg,#9b6bff,#4b2fd0)', '<circle cx="30" cy="30" r="15" fill="none" stroke="#fff" stroke-width="3"/><path ' + W + ' d="M26 22.5v15l12-7.5z"/>', ['Reelr']],
+          ['linear-gradient(160deg,#ff5fd2,#a12bd6)', '<path ' + W + ' d="M18 21h24a9 9 0 0 1 8.7 11.3l-2 7.5a5 5 0 0 1-8.4 2.2L37 38H23l-3.3 4a5 5 0 0 1-8.4-2.2l-2-7.5A9 9 0 0 1 18 21z"/><path d="M19 27v8M15 31h8" stroke="#a12bd6" stroke-width="2.6" stroke-linecap="round"/><circle cx="39" cy="29" r="2" fill="#a12bd6"/><circle cx="43" cy="33" r="2" fill="#a12bd6"/>', ['Playzo']],
+          ['linear-gradient(160deg,#2c2c2e,#000)', '<circle cx="30" cy="30" r="20" fill="#fff"/><path d="M30 30V16M30 30l9 5" stroke="#111" stroke-width="3" stroke-linecap="round"/><path d="M30 30l-6 10" stroke="#ff9500" stroke-width="1.5"/><circle cx="30" cy="30" r="2" fill="#ff9500"/>', ['Tick']],
+          ['#ffffff', '<text x="30" y="19" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="600" fill="#ff3b30">THU</text><text x="30" y="46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="27" font-weight="300" fill="#111">29</text>', ['Dayplan']],
+          ['linear-gradient(160deg,#ff6b8a,#c9184a)', '<path ' + W + ' d="M30 47S12 36.5 12 24.5A9 9 0 0 1 30 19a9 9 0 0 1 18 5.5C48 36.5 30 47 30 47z"/><path d="M15 31h8l3-6 4 11 3-5h12" fill="none" stroke="#c9184a" stroke-width="2.4" stroke-linejoin="round"/>', ['Pulse+']],
+          ['#ffffff', '<rect x="11" y="13" width="38" height="34" rx="3" fill="#f2f2f2" stroke="#d0d0d0"/><rect x="15" y="17" width="30" height="7" rx="1.5" fill="#ff3b30"/><g stroke="#9a9a9e" stroke-width="2"><path d="M15 30h14M15 35h14M15 40h14"/></g><rect x="32" y="28" width="13" height="14" rx="1.5" fill="#c7c7cc"/>', ['Dailies']],
+          ['linear-gradient(160deg,#64d2ff,#0a84ff)', '<path ' + W + ' d="M10 19a3 3 0 0 1 3-3h11l4 4h19a3 3 0 0 1 3 3v20a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3z"/><rect x="10" y="24" width="40" height="22" rx="3" fill="#e8f4ff"/>', ['Stash']],
+          ['linear-gradient(160deg,#30d158,#0b8a3a)', '<rect x="9" y="17" width="42" height="27" rx="4.5" ' + W + '/><rect x="9" y="23" width="42" height="5" fill="#0b8a3a"/><rect x="14" y="34" width="12" height="4" rx="1" fill="#c7c7cc"/>', ['Purse']],
+          ['linear-gradient(160deg,#c86bff,#7a2bd6)', '<rect x="25" y="12" width="10" height="20" rx="5" fill="#fff"/><path d="M19 28a11 11 0 0 0 22 0M30 39v8M24 47h12" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>', ['Castaway']],
+          ['linear-gradient(160deg,#ff9f43,#e8590c)', '<path d="M30 18c-5-3-11-4-17-3v27c6-1 12 0 17 3 5-3 11-4 17-3V15c-6-1-12 0-17 3z" fill="#fff"/><path d="M30 18v27" stroke="#e8590c" stroke-width="2"/>', ['Pageturn']],
+          ['linear-gradient(160deg,#2c2c2e,#000)', '<circle cx="30" cy="30" r="18" fill="none" stroke="#fff" stroke-width="2"/><path d="M30 15l5 15-5 15-5-15z" fill="#ff453a"/><path d="M30 30l5 0-5 15-5-15z" fill="#fff"/>', ['Northly']],
+          ['linear-gradient(160deg,#ffd60a,#ff9f0a)', '<path d="M30 13L13 28h5v17h9V35h6v10h9V28h5z" fill="#fff"/>', ['Homely']],
+          ['linear-gradient(160deg,#1c1c1e,#000)', '<path d="M8 40l10-9 8 6 10-14 16 10" fill="none" stroke="#30d158" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 47h44" stroke="#3a3a3c" stroke-width="1.5"/>', ['Tickers']],
+          ['linear-gradient(160deg,#5dfc7e,#22b14c)', '<path d="M21 13c2 0 4 6 4 8s-3 3-3 5 6 10 9 11c2 0 3-3 5-3s8 2 8 4-2 7-7 7C25 45 15 34 15 22c0-5 4-9 6-9z" fill="#fff"/>', ['Ringo']],
+          ['linear-gradient(160deg,#c7c7cc,#8e8e93)', '<circle cx="30" cy="24" r="8" fill="#fff"/><path d="M15 46c1-9 7-13 15-13s14 4 15 13z" fill="#fff"/>', ['Peeps']],
+          ['#ffffff', '<g fill="none" stroke-width="2.6" stroke-linecap="round"><circle cx="16" cy="20" r="3.5" stroke="#ff9f0a"/><circle cx="16" cy="31" r="3.5" stroke="#0a84ff"/><circle cx="16" cy="42" r="3.5" stroke="#ff375f"/><path d="M24 20h22M24 31h22M24 42h16" stroke="#c7c7cc"/></g>', ['Todoo']],
+          ['linear-gradient(160deg,#ff453a,#b3170e)', '<g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M14 27v6M20 22v16M26 17v26M32 24v12M38 19v22M44 26v8"/></g>', ['Waveform']],
+          ['linear-gradient(160deg,#40c8e0,#0a7ea4)', '<rect x="10" y="15" width="40" height="26" rx="3" fill="#fff"/><path d="M22 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M26 22v12l10-6z" fill="#0a7ea4"/>', ['Telly']],
+          ['linear-gradient(160deg,#ffcc00,#f0a500)', '<path d="M12 21h36v6a4 4 0 0 0 0 8v6H12v-6a4 4 0 0 0 0-8z" fill="#fff"/><path d="M36 21v20" stroke="#f0a500" stroke-width="2" stroke-dasharray="3 3"/>', ['Admit']],
+          ['linear-gradient(160deg,#a3e635,#4d9a06)', '<path d="M30 46V28M30 30c-9 0-13-6-13-13 8 0 13 5 13 13zM30 34c8 0 12-5 12-11-7 0-12 4-12 11z" fill="#fff" stroke="#fff" stroke-width="2"/>', ['Sprout']]
+        ];
+        function h(a, b) { var x = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return x - Math.floor(x); }
+        // A pool of unique made-up apps: every name appears at most once, and a deleted app never comes back.
+        var POOL = APPS.map(function (a, k) { return { k: k, name: a[2][0] }; });
+        POOL.sort(function (x, y) { return h(x.k, 11) - h(y.k, 11); });
+        function appOf(id) { var p = POOL[id], a = APPS[p.k]; return { bg: a[0], art: a[1], name: p.name, bd: h(id, 6) > 0.78 ? 1 + ((h(id, 7) * 12) | 0) : 0 }; }
+
+        // The home screen is an ordered list (reading order, 4 per row) plus a dock of exactly 4.
+        // Events run strictly one at a time, as on iOS: ADD (appears in the first free slot, then is dragged to its place),
+        // MOVE (drag), DEL (one app goes; every app after it shifts back one slot), DOCK (b dragged into the dock pushes one
+        // dock app out to the first free slot), DDEL (a dock app goes), CENTRE (b slides to the middle of the dock).
+        // Layout in % of the screen. Desktop: the framed phone. Phones: computed from the visible viewport like iOS.
+        var G = { l0: 5.75, lp: 23.3, t0: 8.6, tp: 11.4, dt: 89.1 }, DOCKL = [5.75, 29.05, 52.35, 75.65], DOCKT = 89.1, CENTREL = 41.25;
+        function gridPos(i) { return { l: G.l0 + (i % 4) * G.lp, t: G.t0 + Math.floor(i / 4) * G.tp }; }
+        var MQ = window.matchMedia('(max-width: 600px), (orientation: portrait) and (max-width: 900px)');
+        var probe = document.createElement('div'); probe.className = 'safe-probe'; document.body.appendChild(probe);
+        var SAFE = (new URLSearchParams(location.search).get('safe') || '').split(',').map(Number);
+        function layout() {
+          var f = document.getElementById('film');
+          if (!MQ.matches) {
+            f.classList.remove('full'); document.body.classList.remove('jb-full'); f.style.removeProperty('--iw'); f.style.removeProperty('--vh');
+            G = { l0: 5.75, lp: 23.3, t0: 8.6, tp: 11.4 }; DOCKL = [5.75, 29.05, 52.35, 75.65]; DOCKT = 89.1; CENTREL = 41.25;
+          } else {
+            var W = window.innerWidth, H = Math.round(window.visualViewport ? window.visualViewport.height : window.innerHeight);
+            var cs = getComputedStyle(probe), st = SAFE[0] >= 0 && SAFE.length > 1 ? SAFE[0] : parseFloat(cs.paddingTop) || 0, sb = SAFE.length > 1 ? SAFE[1] : parseFloat(cs.paddingBottom) || 0;
+            var top = Math.max(st, 20) + 14, dockB = Math.max(sb, 12) + 14;
+            // Icon size from width (60/393 like iOS) but capped so 6 rows of icon + 12px label + gap fit the visible height.
+            var s0 = 60 / 393 * W, fixed = dockB + 0.07 * W + 12 + 30 + 10 + 34 + top, s = Math.min(s0, (H - fixed - 6 * 30) / 7);
+            var m = 0.07 * W, lp = (W - 2 * m - s) / 3, dockH = s + 0.07 * W, srchB = dockB + dockH + 12, capB = srchB + 30 + 8;
+            var avail = H - capB - 34 - top, tp = Math.min(s + 34, avail / 6);
+            f.style.setProperty('--vh', H + 'px'); f.style.setProperty('--iw', (s / W * 100) + '%');
+            f.style.setProperty('--dockb', dockB + 'px'); f.style.setProperty('--dockh', dockH + 'px');
+            f.style.setProperty('--srchb', srchB + 'px'); f.style.setProperty('--capb', capB + 'px'); f.style.setProperty('--sndb', (srchB - 6) + 'px');
+            G = { l0: m / W * 100, lp: lp / W * 100, t0: top / H * 100, tp: tp / H * 100 };
+            DOCKL = [0, 1, 2, 3].map(function (d) { return (m + d * lp) / W * 100; }); DOCKT = (H - dockB - dockH / 2 - s / 2) / H * 100; CENTREL = (W - s) / 2 / W * 100;
+            f.classList.add('full'); document.body.classList.add('jb-full');
+          }
+          for (var k in cache) { cache[k].l = cache[k].t = undefined; }
+        }
+        var INIT = { list: [], dock: [22, 23, 24, 25] }, i;
+        for (i = 0; i < 22; i++) INIT.list.push(i);
+        var EV = [], nextId = 26, at = 0.3;
+        function ev(o, dur, gap) { o.at = at * B; o.dur = dur * B; EV.push(o); at += dur + (gap === undefined ? 0.2 : gap); }
+        ev({ ty: 'ADD', id: nextId++, to: 5 }, 1.9);
+        ev({ ty: 'DEL', idx: 9 }, 0.9);
+        ev({ ty: 'MOVE', from: 14, to: 2 }, 1.5, 0);
+        at = 5.6; ev({ ty: 'ADD', id: 'b', to: 6 }, 1.9);
+        ev({ ty: 'ADD', id: nextId++, to: 1 }, 1.6, 0.1);
+        ev({ ty: 'DOCK', slot: 1 }, 1.4);
+        // The clean-up: from beat 18, one app at a time, then the dock neighbours, then the b moves to the centre.
+        function apply(S, e) {
+          var L = S.list;
+          if (e.ty === 'ADD') { L.push(e.id); L.splice(e.to, 0, L.pop()); }
+          else if (e.ty === 'MOVE') { L.splice(e.to, 0, L.splice(e.from, 1)[0]); }
+          else if (e.ty === 'DEL') L.splice(e.idx, 1);
+          else if (e.ty === 'DOCK') { L.splice(L.indexOf('b'), 1); L.push(S.dock[e.slot]); S.dock[e.slot] = 'b'; }
+          else if (e.ty === 'DDEL') S.dock[e.slot] = null;
+          else if (e.ty === 'CENTRE') S.centre = 1;
+        }
+        function clone(S) { return { list: S.list.slice(), dock: S.dock.slice(), centre: S.centre }; }
+        var sim = clone(INIT); EV.forEach(function (e) { apply(sim, e); });
+        // Deletions accelerate: about 0.45 s apart at first, down to a quick 0.12 s cascade, still one at a time.
+        var n = sim.list.length, tt = 8.2;
+        function evs(o, gap) { o.at = tt; o.dur = gap * 0.85; EV.push(o); tt += gap; }
+        for (i = 0; i < n; i++) evs({ ty: 'DEL', idx: (h(i, 13) * (n - i)) | 0 }, 0.45 - 0.33 * Math.pow(i / (n - 1), 0.8));
+        tt = 15.4; [0, 3, 2].forEach(function (s) { evs({ ty: 'DDEL', slot: s }, 0.55); });
+        tt = 17.2; evs({ ty: 'CENTRE' }, 0.9);
+
+        var screen = document.getElementById('screen'), els = {}, cache = {};
+        function el(id) {
+          if (els[id]) return els[id];
+          var e = document.createElement('div');
+          if (id === 'b') { e.className = 'ico b'; e.innerHTML = '<img src="/logo.svg" alt="" /><span class="lbl">bWalletX</span>'; }
+          else { var a = appOf(id); e.className = 'ico'; e.style.background = a.bg; e.innerHTML = '<svg viewBox="0 0 60 60">' + a.art + '</svg>' + (a.bd ? '<span class="bd">' + a.bd + '</span>' : '') + '<span class="lbl">' + a.name + '</span>'; }
+          e.style.opacity = 0; e.style.transform = 'scale(.2)';
+          screen.appendChild(e); els[id] = e; cache[id] = { o: 0 }; return e;
+        }
+        function set(id, p) {
+          var e = el(id), c = cache[id], lift = !!p.lift;
+          if (c.lift !== lift) { e.classList.toggle('lift', lift); c.lift = lift; }
+          if (p.o && c.l === undefined) { e.style.left = p.l + '%'; e.style.top = p.t + '%'; c.l = p.l; c.t = p.t; e.offsetWidth; }
+          if (p.o && c.l !== p.l) { e.style.left = p.l + '%'; c.l = p.l; }
+          if (p.o && c.t !== p.t) { e.style.top = p.t + '%'; c.t = p.t; }
+          var tf = !p.o ? 'scale(.2)' : lift ? 'scale(1.16)' : '';
+          if (c.tf !== tf) { e.style.transform = tf; c.tf = tf; }
+          if (c.o !== p.o) { e.style.opacity = p.o; c.o = p.o; }
+          if (c.dk !== !!p.dk) { e.classList.toggle('dk', !!p.dk); c.dk = !!p.dk; }
+        }
+        function ease(x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; }
+        function dragPos(a, b, q) { var k = ease(q); return { l: a.l + (b.l - a.l) * k, t: a.t + (b.t - a.t) * k - Math.sin(Math.PI * q) * 3 }; }
+        function render(t) {
+          lastT = t;
+          var S = clone(INIT), cur = null, p = 0;
+          for (var j = 0; j < EV.length; j++) { var e = EV[j]; if (t >= e.at + e.dur) apply(S, e); else { if (t >= e.at) { cur = e; p = (t - e.at) / e.dur; } break; } }
+          var L = S.list.slice(), drag = null, gone = null, dock = S.dock.slice(), centre = S.centre, seen = {};
+          if (cur) {
+            if (cur.ty === 'ADD' || cur.ty === 'MOVE') {
+              var from = cur.ty === 'ADD' ? L.length : cur.from, id = cur.ty === 'ADD' ? cur.id : L[cur.from];
+              if (cur.ty === 'ADD') L.push(id);
+              var q = cur.ty === 'ADD' ? (p - 0.3) / 0.7 : p;
+              if (q > 0) {
+                drag = { id: id, pos: dragPos(gridPos(from), gridPos(cur.to), Math.min(1, q / 0.85)) };
+                if (q > 0.4) L.splice(cur.to, 0, L.splice(from, 1)[0]);
+              }
+            } else if (cur.ty === 'DEL') { gone = L[cur.idx]; if (p > 0.35) L.splice(cur.idx, 1); }
+            else if (cur.ty === 'DOCK') {
+              var bi = L.indexOf('b'); drag = { id: 'b', pos: dragPos(gridPos(bi), { l: DOCKL[cur.slot], t: DOCKT }, Math.min(1, p / 0.7)) };
+              if (p > 0.7) { L.splice(bi, 1); L.push(dock[cur.slot]); dock[cur.slot] = 'b'; drag.dk = 1; }
+            } else if (cur.ty === 'DDEL') { if (p > 0.1) dock[cur.slot] = null; }
+            else if (cur.ty === 'CENTRE') centre = 1;
+          }
+          L.forEach(function (id, i) { if (id === gone && L.indexOf(id) === i && cur.ty === 'DEL' && p <= 0.35) { set(id, { o: 0 }); seen[id] = 1; return; } var g = gridPos(i); set(id, { l: g.l, t: g.t, o: 1 }); seen[id] = 1; });
+          dock.forEach(function (id, d) { if (id === null || seen[id]) return; set(id, { l: id === 'b' && centre ? CENTREL : DOCKL[d], t: DOCKT, o: 1, dk: 1 }); seen[id] = 1; });
+          if (drag) { set(drag.id, { l: drag.pos.l, t: drag.pos.t, o: 1, lift: 1, dk: drag.dk }); seen[drag.id] = 1; }
+          for (var k in els) if (!seen[k]) set(k, { o: 0 });
+        }
+        layout(); render(0);
+        var lastT = 0, relayout = function () { layout(); render(lastT); };
+        window.addEventListener('resize', relayout); if (window.visualViewport) window.visualViewport.addEventListener('resize', relayout);
+
+        // The music: 28 s of "Four Ton Shadows" by VexVoid. With sound, the film follows the track's clock.
+        var music = document.getElementById('music'), muted = false;
+        var start = 0, raf = 0, withSound = false, cur = -1;
+        var HOLD = /[?&]hold/.test(location.search) ? parseFloat(new URLSearchParams(location.search).get('t')) : null;
+        function now() { if (HOLD !== null) return HOLD; return withSound ? music.currentTime : performance.now() / 1000 - start; }
+        function frame() {
+          var t = now(), k = 0;
+          ats.forEach(function (a, j) { if (t >= a) k = j; });
+          if (k !== cur) { cur = k; scenes.forEach(function (s, j) { s.classList.toggle('on', j === k); }); }
+          film.classList.toggle('last', k === scenes.length - 1);
+          render(t);
+          bar.style.width = Math.min(100, (t / LEN) * 100) + '%';
+          if (t < END) raf = requestAnimationFrame(frame); else bar.style.width = '0';
+        }
+        function play(sound, from) {
+          cancelAnimationFrame(raf); withSound = sound; cur = -1; scenes.forEach(function (s) { s.classList.remove('on'); });
+          music.pause(); music.currentTime = from || 0; music.muted = muted;
+          start = performance.now() / 1000 - (from || 0);
+          if (sound) music.play().catch(function () { withSound = false; start = performance.now() / 1000 - (from || 0); });
+          poster.classList.add('gone'); film.classList.add('playing'); document.body.classList.add('jb-started'); raf = requestAnimationFrame(frame);
+        }
+        document.getElementById('play').onclick = function () { play(true); };
+        document.getElementById('quiet').onclick = function () { play(false); };
+        document.getElementById('again').onclick = function () { play(withSound); };
+        document.getElementById('mute').onclick = function () { muted = !muted; music.muted = muted; this.setAttribute('aria-pressed', String(muted)); };
+        var q = new URLSearchParams(location.search);
+        if (q.has('t')) { film.classList.add('jump'); play(false, parseFloat(q.get('t')) || 0); } else if (q.get('autoplay') === 'silent') play(false);
+        window.__film = { scenes: ats, end: END, play: play };
+      })();
+    </script>
+  </body>
+</html>
