@@ -475,6 +475,18 @@
      "text": "Scam City private messages, with keys that work only on scammerscartel.com"
     },
     {
+     "id": "w-games.scam-city-signin",
+     "status": "live",
+     "text": "Scam City: sign in with bWalletX and see your name and receive QR in the game’s phone",
+     "href": "/scammerscartel/scam-city"
+    },
+    {
+     "id": "w-games.scam-city-wallet-read",
+     "status": "building",
+     "text": "Scam City: your balances and collectibles in the game’s phone, read-only, only after you tick it",
+     "href": "/scammerscartel/scam-city"
+    },
+    {
      "id": "w-games.numbered-copies",
      "status": "planned",
      "text": "Numbered copies of albums, videos and games, bought straight from the creator"

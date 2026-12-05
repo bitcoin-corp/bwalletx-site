@@ -9790,9 +9790,11 @@ Live now
 - [TokenBlaster: launch and trade coins, with a TokenBlaster shop in the Store](https://bwalletx.com/tokenblaster)
 - Game rooms dressed in each game’s colours
 - Scam City: your fight keys work only on scammerscartel.com
+- [Scam City: sign in with bWalletX and see your name and receive QR in the game’s phone](https://bwalletx.com/scammerscartel/scam-city)
 Building now
 
 - Scam City private messages, with keys that work only on scammerscartel.com
+- [Scam City: your balances and collectibles in the game’s phone, read-only, only after you tick it](https://bwalletx.com/scammerscartel/scam-city)
 Planned
 
 - Numbered copies of albums, videos and games, bought straight from the creator
@@ -14141,6 +14143,80 @@ Open Settings › Subscriptions and tap a pot. Each payment card has Pause, Resu
 Why we are building this: [016 Pots](https://bwalletx.com/blog/016-pots).
 
 bWalletX is in beta: test with small amounts. Questions: [support@bwalletx.com](mailto:support@bwalletx.com)
+
+---
+
+Source: https://bwalletx.com/scammerscartel/scam-city
+
+Scam City · the first example
+
+# One wallet. Every app.
+
+The bWalletX you already have is your wallet in every app that works with it. Scam City, the Scammers Cartel’s game at scammerscartel.com, is the first. Sign in with your bWalletX and the WALLET app on your in-game phone is your own wallet. Nothing to copy, nothing to paste, and no second wallet to set up.
+
+[Play Scam City →](https://scammerscartel.com)
+[Get bWalletX](https://bwalletx.com/get)
+
+Scam City is 18+.
+
+## How it works
+
+- Open scammerscartel.com and tap Sign in with bWalletX. On a phone, open it in bWalletX; on a computer, use the bWalletX Chrome extension.
+
+- Approve in your wallet. bWalletX asks you to sign a one-time check that proves it’s you. That’s the whole sign-in: no password, no email, no new account.
+
+- Open your phone in the game and tap WALLET. Your name, your bAvatar and a receive QR for your paymail are already there, read from your sign-in.
+
+Sign in with the wallet you already have.
+Your own receive QR on the game’s phone.
+
+## Your keys stay in your wallet
+
+- The game never holds your keys and never signs for you. Your keys stay in bWalletX.
+
+- Every payment happens in your own bWalletX, behind its approval sheet. You see what it is and you approve it, or you don’t.
+
+- Reading your wallet is read-only and opt-in. The game sees your balances or collectibles only after you tick the box that lets it. Until then it sees nothing.
+
+## What works today
+
+This list is the plan in public. Items move from coming to live when they ship, and nothing here is hidden.
+
+- ✓ liveSign in to Scam City with bWalletX. Your wallet signs a one-time check and the game remembers you. Other BRC-100 wallets can sign in too.
+
+- ✓ liveYour name, bAvatar and receive QR in the WALLET app on your in-game phone, with nothing asked of your wallet.
+
+- ✓ liveGet BSV at the city’s BSV ATMs. They open the Get BSV sheet in your own bWalletX (since 5.2.65).
+
+- ◻ comingYour real balances in the game’s WALLET app, read-only, only after you tick “Show my balances in the game”. The wallet side works in the Chrome extension today and comes to the phone apps and the web wallet in the next wallet release. The game side is in review.
+
+- ◻ comingYour collectibles in the game, read-only, behind their own tick: “Show my collectibles in the game”. In review, on both the wallet side and the game side.
+
+- ◻ comingGet BSV from the WALLET app on your in-game phone, not just at the ATMs.
+
+- ◻ comingMake your own coin from the game. The game opens your bWalletX with your coin’s details filled in. You check them, approve, and come back to Scam City. Not in bWallet, the App Store and Google Play edition.
+
+- ◻ comingDrops in the city, paid from the dropper’s own wallet. Still in test.
+
+- ◻ comingVoice calls in private messages.
+
+## Why one wallet
+
+Most apps ask you to make a new account. Many games with money in them ask you to make a new wallet as well, and then to move money between the two. bWalletX works the other way round: you keep one wallet, every app that works with it signs you in with it, and with your say-so the app shows you what’s already yours.
+
+Scam City is the first app built this way from the start. The same sign-in already works on [bChatX](https://bwalletx.com/bchatx) and in the [bApps](https://bwalletx.com/bapps).
+
+## The Scammers Cartel
+
+Scam City is the Scammers Cartel’s game, built on the real Miami. Fight the Cartel, drive the streets and play with your crew, right in your browser.
+
+Scam City is 18+: for players 18 and over.
+
+[Play at scammerscartel.com →](https://scammerscartel.com)
+
+[More games with bWalletXSee the games you can play with your wallet →](https://bwalletx.com/games)
+
+Checked 5 Dec 2026 against the Scam City and bWalletX code. bWalletX is in beta: test with small amounts. Questions: [support@bwalletx.com](mailto:support@bwalletx.com)
 
 ---
 

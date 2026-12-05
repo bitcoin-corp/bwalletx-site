@@ -47,7 +47,7 @@ def to_md(s):
 # .vercelignored, and git ls-files keeps untracked scratch out too).
 import subprocess, fnmatch
 subprocess.run(['python3', os.path.join(ROOT, 'scripts', 'blog-index-thumbs.py')], check=True)  # every /blog card from its post's og:image
-SUBPAGES = {'b/acc.html', 'b/acc/store.html', 'apps/add.html', 'exchange/strategies.html', 'strategies/spec.html', 'lock/verify.html', 'bapps/bmovies.html', 'artists/vexvoid.html', 'testers/bwallet/iphone.html', 'testers/bwallet/android.html', 'testers/bwalletx/chrome-extension.html', 'testers/bwalletx/web.html', 'testers/bwalletx/desktop.html', 'hodl-my-b/0.html', 'hodl-my-b/1.html'}
+SUBPAGES = {'b/acc.html', 'b/acc/store.html', 'apps/add.html', 'exchange/strategies.html', 'strategies/spec.html', 'lock/verify.html', 'bapps/bmovies.html', 'artists/vexvoid.html', 'testers/bwallet/iphone.html', 'testers/bwallet/android.html', 'testers/bwalletx/chrome-extension.html', 'testers/bwalletx/web.html', 'testers/bwalletx/desktop.html', 'hodl-my-b/0.html', 'hodl-my-b/1.html', 'scammerscartel/scam-city.html'}
 DUPES = {'download.html', 'pnee.html'}  # canonical points to /get and /pnees
 BAD_DIRS = {'media-src', 'tmp', 'node_modules', 'cut', 'og', 'scripts', 'download'}
 tracked = subprocess.check_output(['git', 'ls-files'], cwd=ROOT).decode().split('\n')
@@ -68,7 +68,7 @@ DOCS = [r for r in tracked if r.endswith('.md') and '/' not in r and r not in ('
 
 SECTIONS = {
     'Product': ['index', 'get', 'android', 'iphone', 'extension', 'features', 'video', 'testers', 'buy', 'restore', 'restore/simplycash', 'restore/relayx', 'restore/twetch', 'restore/yours', 'restore/panda', 'restore/moneybutton', 'history', 'push-notifications', 'web'],
-    'Wallet features': ['exchange', 'exchange/strategies', 'mint', 'pnees', 'pots', 'subscriptions', 'lock', 'lock/verify', 'token-locking', 'launchpad', 'identity', 'identity-map', 'handles', 'bavatars', 'themes', 'swap', 'sign', 'games'],
+    'Wallet features': ['exchange', 'exchange/strategies', 'mint', 'pnees', 'pots', 'subscriptions', 'lock', 'lock/verify', 'token-locking', 'launchpad', 'identity', 'identity-map', 'handles', 'bavatars', 'themes', 'swap', 'sign', 'games', 'scammerscartel/scam-city'],
     'Social': ['social', 'b-socials', 'chat', 'bmail', 'friends', 'lounge', 'live', 'airdrops', 'gmail', 'x'],
     'Agents & developers': ['agent', 'b-bots', 'hold-to-talk', 'agents', 'strategies', 'strategies/spec', 'developers', 'api', 'connect', 'sign-in-button', 'cli', 'mcp', 'apps/add', 'open-source', 'partners'],
     'Support': ['privacy'],
