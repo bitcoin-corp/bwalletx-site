@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
+  {
+   "date": "2026-12-05",
+   "title": "bWalletX 5.2.66: Tidying up keeps your tokens · Time-locked tokens, fixed",
+   "summary": "When the wallet tidies up small coins, it no longer burns a token that arrived on one of them. Locking a token for a set time now writes it on chain correctly, once.",
+   "url": "/releases#v5.2.66",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-04",
    "title": "Subscriptions in bWalletX are set in dollars and paid from a pot",
