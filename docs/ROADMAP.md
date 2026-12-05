@@ -62,6 +62,7 @@ When an item changes, update its page and this file in the same PR.
 - bShares: share registers for any company (register of members, director approvals, locked shares). In testing; the first register is our own company. bshares.html, blog 056
 - CLI/MCP: pair, balance, send, buy, strategies (npm 0.2.0). cli.html, mcp.html
 - bApps: sign in and pay with the wallet. bapps.html
+- Scam City (scammerscartel.com), "one wallet, every app": sign in with bWalletX; your name, bAvatar and receive QR in the game phone's WALLET app; the city's BSV ATMs open Get BSV in your wallet (5.2.65). Checked 5 Dec 2026 against scammerscartel main (`WalletButton.tsx`, `WalletApp.tsx`, `AtmPanel.tsx`). scammerscartel/scam-city.html
 
 ## SHIPPED IN 5.2.25 (16 Oct; pages flipped to Live)
 
@@ -99,6 +100,7 @@ When an item changes, update its page and this file in the same PR.
 10. **bPics market.** yours-mobile#38, bit-sign #233 (moderation pipeline).
 11. **Play your music video into a Space.** Possible today by sharing a tab with Broadcast. Missing: a built-in synced player and repeat. gigs.html
 12. **Investor journey.** bShares placement (restricted) exists. Missing: one-tap pay from the wallet and a single flow. identity.html
+13. **Scam City: your own wallet in the game** (5 Dec 2026). Read-only balances and collectibles behind opt-in ticks: scammerscartel#1820 (game) + yours-mobile#604 (wallet; balances already in the Chrome extension). GET BSV in the phone WALLET app: scammerscartel#1820. Mint your own coin from the game: yours-mobile#603. Drops paid by the dropper's own wallet: in test. Voice calls in private messages: not started. scammerscartel/scam-city.html
 
 ## NOT-STARTED (pages say Coming or planned; no code found)
 
