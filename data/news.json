@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "date": "2026-12-06",
+   "title": "bWalletX 5.2.67: Paymail payments, instant · Copy to this device, fixed",
+   "summary": "Payments sent to your bWalletX paymail now show up instantly while the wallet is open. Copying your wallet to this device no longer fails with “An integer is required”, on the web or on the phone.",
+   "url": "/releases#v5.2.67",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-05",
    "title": "bWalletX 5.2.66: Tidying up keeps your tokens · Time-locked tokens, fixed",
