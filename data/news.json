@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "date": "2026-12-07",
+   "title": "bWalletX 5.2.68: No more endless Sending · Documents as tidy cards",
+   "summary": "A payment no longer sits on “Sending” for ever. Documents to sign in a room now show as one tidy card each: the title, its reference, who signs, and whether it is sealed.",
+   "url": "/releases#v5.2.68",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-06",
    "title": "bWalletX 5.2.67: Paymail payments, instant · Copy to this device, fixed",

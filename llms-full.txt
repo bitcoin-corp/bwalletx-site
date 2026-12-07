@@ -1,6 +1,6 @@
 # bWalletX: full site text
 
-Generated 2026-12-06 from https://bwalletx.com. Source pages are linked above each section.
+Generated 2026-12-07 from https://bwalletx.com. Source pages are linked above each section.
 
 ---
 
@@ -7231,15 +7231,20 @@ Source: https://bwalletx.com/news
 
 Short updates from bWalletX, newest first. Each one links to the full post, and to the post on [@bWalletX](https://x.com/bWalletX) where there is one.
 
-Latest: 6 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
+Latest: 7 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
 
 [December 2026](#december-2026)[November 2026](#november-2026)[October 2026](#october-2026)[September 2026](#september-2026)
 
 ## December 2026
 
 -
+7 Dec 2026
+[bWalletX 5.2.68: No more endless Sending · Documents as tidy cards](https://bwalletx.com/releases#v5.2.68)
+A payment no longer sits on “Sending” for ever. Documents to sign in a room now show as one tidy card each: the title, its reference, who signs, and whether it is sealed.
+
+-
 6 Dec 2026
-[bWalletX 5.2.68: Paymail payments, instant · Copy to this device, fixed](https://bwalletx.com/releases#v5.2.68)
+[bWalletX 5.2.67: Paymail payments, instant · Copy to this device, fixed](https://bwalletx.com/releases#v5.2.67)
 Payments sent to your bWalletX paymail now show up instantly while the wallet is open. Copying your wallet to this device no longer fails with “An integer is required”, on the web or on the phone.
 
 -
@@ -8412,7 +8417,15 @@ Each release ships to the Android APK, the Chrome extension and the web wallet. 
 
 [Download bWalletX](https://bwalletx.com/download)
 
-## 5.2.68 2026-12-06
+## 5.2.68 2026-12-07
+
+- A payment no longer sits on “Sending” for ever. After 20 seconds the wallet checks the chain and tells you plainly: Sent, Nothing was sent, or Still sending, and it won’t let you pay twice meanwhile.
+- Every chat room has its own link, such as web.bwalletx.com/chat/bwxtest. Back returns to your rooms, and reloading reopens the room.
+- Documents to sign in a room now show as one tidy card each: the title, its reference, who signs, and whether it is sealed. Opening one never shows a blank page.
+- A signed document that never got sealed on chain now has a Seal it now button for the person who signed it. If it is already sealed, the card shows the seal instead, and nobody pays. Not in the App Store or Google Play editions.
+- Android, the web and the Chrome extension download have this version now; the Chrome Web Store and iPhone App Store builds follow after review.
+
+## 5.2.67 2026-12-06
 
 - Payments sent to your bWalletX paymail now show up instantly while the wallet is open.
 - Copying your wallet to this device no longer fails with “An integer is required”, on the web or on the phone. While it copies, the wallet now simply says it is still loading.
