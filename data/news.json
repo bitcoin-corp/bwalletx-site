@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
+  {
+   "date": "2026-12-08",
+   "title": "bWalletX 5.2.69: Your previous chats with b · Send everything left, in words",
+   "summary": "Ask b has a Chats button that opens your previous chats, with New chat at the top. Approval sheets show a “send everything left” output in words instead of a huge raw number.",
+   "url": "/releases#v5.2.69",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-07",
    "title": "bWalletX 5.2.68: No more endless Sending · Documents as tidy cards",

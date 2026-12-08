@@ -1,6 +1,6 @@
 # bWalletX: full site text
 
-Generated 2026-12-07 from https://bwalletx.com. Source pages are linked above each section.
+Generated 2026-12-08 from https://bwalletx.com. Source pages are linked above each section.
 
 ---
 
@@ -7231,15 +7231,20 @@ Source: https://bwalletx.com/news
 
 Short updates from bWalletX, newest first. Each one links to the full post, and to the post on [@bWalletX](https://x.com/bWalletX) where there is one.
 
-Latest: 7 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
+Latest: 8 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
 
 [December 2026](#december-2026)[November 2026](#november-2026)[October 2026](#october-2026)[September 2026](#september-2026)
 
 ## December 2026
 
 -
+8 Dec 2026
+[bWalletX 5.2.69: Your previous chats with b · Send everything left, in words](https://bwalletx.com/releases#v5.2.69)
+Ask b has a Chats button that opens your previous chats, with New chat at the top. Approval sheets show a “send everything left” output in words instead of a huge raw number.
+
+-
 7 Dec 2026
-[bWalletX 5.2.69: No more endless Sending · Documents as tidy cards](https://bwalletx.com/releases#v5.2.69)
+[bWalletX 5.2.68: No more endless Sending · Documents as tidy cards](https://bwalletx.com/releases#v5.2.68)
 A payment no longer sits on “Sending” for ever. Documents to sign in a room now show as one tidy card each: the title, its reference, who signs, and whether it is sealed.
 
 -
@@ -8417,7 +8422,16 @@ Each release ships to the Android APK, the Chrome extension and the web wallet. 
 
 [Download bWalletX](https://bwalletx.com/download)
 
-## 5.2.69 2026-12-07
+## 5.2.69 2026-12-08
+
+- Swap now opens ChangeNOW, so you can swap other coins into BSV on their site. The marketplace fee, the ticket resale fee and the launch fee are gone. Swap is not in the App Store or Google Play editions.
+- Buying and selling BlastPad coins inside the wallet works again (it had stopped at the price quote since late October), and BlastPad trades no longer include a house fee. Buying, selling and launching BlastPad coins isn’t available in the UK, or where we can’t tell your region.
+- Ask b has a Chats button that opens your previous chats, with New chat at the top. Ask b can also set up a token mint and a private offer as cards right in the chat, and make a gold icon for your token. Minting from chat is not in the App Store or Google Play editions.
+- Approval sheets show a “send everything left” output in words instead of a huge raw number.
+- Security fixes from our b-Aware bug reports.
+- Android, the web and the Chrome extension download have this version now.
+
+## 5.2.68 2026-12-07
 
 - A payment no longer sits on “Sending” for ever. After 20 seconds the wallet checks the chain and tells you plainly: Sent, Nothing was sent, or Still sending, and it won’t let you pay twice meanwhile.
 - Every chat room has its own link, such as web.bwalletx.com/chat/bwxtest. Back returns to your rooms, and reloading reopens the room.
