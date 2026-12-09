@@ -130,7 +130,9 @@
         var qSum = 0, all = 0;
         pays.forEach(function (p) { all += Number(p.bsv) || 0; if (p.quarter === q) qSum += Number(p.bsv) || 0; });
         $('s-q').textContent = fmt(qSum); $('s-all').textContent = fmt(all);
-        $('s-n').textContent = pays.length; $('s-c').textContent = d.credit_only || 0;
+        // A payout can cover several reports, or one report can take several transactions.
+        var reps = pays.reduce(function (n, p) { return n + (p.reports != null ? Number(p.reports) || 0 : 1); }, 0);
+        $('s-n').textContent = reps; $('s-c').textContent = d.credit_only || 0;
         $('rows').innerHTML = pays.length ? pays.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; }).map(function (p) {
           var dt = new Date(p.date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
           return '<tr><td>' + esc(dt) + '</td><td>' + esc(p.credit) + (p.note ? '<br><span class="tag">' + esc(p.note) + '</span>' : '') +

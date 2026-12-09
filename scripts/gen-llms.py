@@ -27,7 +27,7 @@ def to_md(s):
     body = re.sub(r'<h2[^>]*>(.*?)</h2>', lambda m: '\n## ' + m.group(1) + '\n', body, flags=re.S)
     body = re.sub(r'<h3[^>]*>(.*?)</h3>', lambda m: '\n### ' + m.group(1) + '\n', body, flags=re.S)
     body = re.sub(r'<li[^>]*>', '\n- ', body)
-    body = re.sub(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', lambda m: '[%s](%s)' % (re.sub('<[^>]+>', '', m.group(2)).strip(), m.group(1) if m.group(1).startswith('http') else BASE + m.group(1) if m.group(1).startswith('/') else m.group(1)), body, flags=re.S)
+    body = re.sub(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a\s*>', lambda m: '[%s](%s)' % (re.sub('<[^>]+>', '', m.group(2)).strip(), m.group(1) if m.group(1).startswith('http') else BASE + m.group(1) if m.group(1).startswith('/') else m.group(1)), body, flags=re.S)
     body = re.sub(r'<(pre|code)[^>]*>', '`', body); body = re.sub(r'</(pre|code)>', '`', body)
     body = re.sub(r'</?(p|div|section|ul|ol|br|tr|table)[^>]*>', '\n', body)
     body = re.sub(r'<[^>]+>', '', body)

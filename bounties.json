@@ -15,7 +15,418 @@
       "bsv": 0.5,
       "txid": "3bfe4b7dc4463d8ed374be2e9c129b13d40cccaf86def42fb520495d0001e24e",
       "address": "15Fy4DA38FoJZbGXn9eympewLjNW8Bvxvk",
-      "note": "Paid before the pool"
+      "note": "Paid before the pool",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "harley",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "9e780536653bd25d27916ed38a21c6350d99fc149dea29a3c18b78403012a91a",
+      "address": "1PPngj3CyCvEN74K2iM5gKFkSRjW9Czb21",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "syahrulazhar",
+      "severity": "Medium ×2",
+      "bsv": 1.0,
+      "txid": "fb502b3076d8760b730625ce2db5dd3fb35a01603eb6f3afbcc9156b00a89cfd",
+      "address": "18Y3J2giXXk6x7MXHFftKTys9QEZg7mezH",
+      "reports": 2
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Dony Dwi Prastiyo",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "289a3df1c30abcab990f75e3a9aecc600b4cc1210ebb5411582c6c5cef06260f",
+      "address": "163zx6pWvmmt1hFPY9UB43CRwSvt3ahhu5",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "xbyteid",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "8c05aed210636b50dc3109b535cbc3a3dd081e62ece0e6fbef81d4d3bb8e3e8f",
+      "address": "1CoFZDvhPFsCmfFytQiNth2ZjM4Mag3BnV",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "xbyteid",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "3b76412d1a8155edbde482a05ad2ebf4c29a454eb47ddea1ba24068e66c760a2",
+      "address": "1G1qfFzVr3UKx5C73ByJP14ajk4Ypi6UWV",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "xbyteid",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "defb8ab82c1520d8c08ea5b6f7c3133dd30bc0f0d214c7768791ab0f9ad6b274",
+      "address": "1DNqhm4Ky4CzHPct6RatkYWgT14F3hYed1",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Danu Fandiyana",
+      "severity": "Medium ×2",
+      "bsv": 1.0,
+      "txid": "d4453c7edea83d670895f4cd252f67f386c72f03bb70e17715cd45d99dccc4c3",
+      "address": "1PrnysBiM38jr5KcKCfv3vjZcS5GSZVhaH",
+      "reports": 2
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "jangkungmamet",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "cabddc2d3a091ab6d0014e48f6fe2b25bfdef5042d15df011ab556606d3d78c7",
+      "address": "1uNYX9uty3rpZzziwTt7BM89FBiPwoNAf",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "anonim",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "673cae1523bda880211f7074ee1d62416d1177c22abc6e9028a41f2e4b66b9ee",
+      "address": "1BBRuMXanHqRx1QwcR4tHcQqBUtveANSYy",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Bima Maulana",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "127c9ad6ef541c4a7ca60d330a8fab8980191967fd605e0e1339858233a7587d",
+      "address": "1E5HEqMiiMX1FFcTkJiGg8Y8AvC2Y7JTcS",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Akta",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "673646e0db92898d3d47f8d30f042808eb59fce94c34bc47cc7fe1f727f32102",
+      "address": "17d5VwkNhdPyra27UWPtnr7un4AC13r9L1",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Ibnu",
+      "severity": "Medium (part 1 of 2)",
+      "bsv": 0.02940225,
+      "txid": "8fde041fbc921b4a1c58a8cb1e8e97cae6ba7969842153418aec0e2f2bfe9871",
+      "address": "19se58HF3drEv3Y1d1kgReqCk2i4rwGBkT",
+      "reports": 1
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Ibnu",
+      "severity": "Medium (part 2 of 2)",
+      "bsv": 0.471,
+      "txid": "e3cce5f260aa76ab0b6856a6d5c06d9f781563ca34cb359a23379b5818ae5a94",
+      "address": "19se58HF3drEv3Y1d1kgReqCk2i4rwGBkT",
+      "reports": 0
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "0xRen",
+      "severity": "Medium ×2 (part 1 of 3)",
+      "bsv": 0.5,
+      "txid": "0d6032d32f8d727a12eb876ed9dfa6b14d0fc0576595626cccfe05b045a541fb",
+      "address": "144P7uy3B6yPJTMRKyBFNNr6wRM864o6Zh",
+      "reports": 2
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "0xRen",
+      "severity": "Medium ×2 (part 2 of 3)",
+      "bsv": 0.02950461,
+      "txid": "6bfe02988eae06d6d0695e5df39719fae93afb1c363781f3f8a53c999c1926f2",
+      "address": "144P7uy3B6yPJTMRKyBFNNr6wRM864o6Zh",
+      "reports": 0
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "0xRen",
+      "severity": "Medium ×2 (part 3 of 3)",
+      "bsv": 0.471,
+      "txid": "ce8facc3f3c8cad62f277abc58ecfa4307ebe3bbb089c0981cf63329b8ac4fda",
+      "address": "144P7uy3B6yPJTMRKyBFNNr6wRM864o6Zh",
+      "reports": 0
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Arif Sugiyantono",
+      "severity": "Medium ×2 (part 1 of 2)",
+      "bsv": 0.5,
+      "txid": "5839a9862755a53f7fa284395100217ea441d017b8373bf298faa6465b494378",
+      "address": "1MvNgX4xyke8fPr3wnJSQDVUpkiQU78ZxB",
+      "reports": 2
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "Arif Sugiyantono",
+      "severity": "Medium ×2 (part 2 of 2)",
+      "bsv": 0.5,
+      "txid": "a639532c496e743b3a4b49d7b5e745e209b16c14f76ce4e65261ad8d644406ef",
+      "address": "1MvNgX4xyke8fPr3wnJSQDVUpkiQU78ZxB",
+      "reports": 0
+    },
+    {
+      "date": "2026-11-04",
+      "quarter": "2026 Q4",
+      "credit": "bold",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "ef43752321262fa019daf9fe48c3f5835e34a7480e2cf2582a0bdce7f703bb7d",
+      "address": "17MZZx2VcPgVvKYZtt568SEnshajpc1raF",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-01",
+      "quarter": "2026 Q4",
+      "credit": "AsrHardi",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "2f1354b3bba6d20ceaafc2ed907866e2734ede8c10f0802bb3b5201eca210be9",
+      "address": "15Fy4DA38FoJZbGXn9eympewLjNW8Bvxvk",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-01",
+      "quarter": "2026 Q4",
+      "credit": "bold",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "acfd0ec4bf0d54d92e5100ad80b0640faacfbe722ca719de7ee2d358b476eb74",
+      "address": "17MZZx2VcPgVvKYZtt568SEnshajpc1raF",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-01",
+      "quarter": "2026 Q4",
+      "credit": "Dony Dwi Prastiyo",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "c5a5df8d149fbaf028a7bab0aca988f5d008a57f1e2b187a4f0d4cda737ea321",
+      "address": "163zx6pWvmmt1hFPY9UB43CRwSvt3ahhu5",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-01",
+      "quarter": "2026 Q4",
+      "credit": "heraldisims",
+      "severity": "Medium ×3",
+      "bsv": 1.5,
+      "txid": "9f9cf1ded0512b7933ef7b4a95c35a537d7f9dbec131ed668067a8644f54bad3",
+      "address": "1PBTnryQYibvHz2j6KYqeytvWjzDaP5NSZ",
+      "reports": 3
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "heraldisims",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "104f75f779683190db0069d3bc5fdc0014b3a8048d63d9e79e3279219672903a",
+      "address": "1PBTnryQYibvHz2j6KYqeytvWjzDaP5NSZ",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "netnot",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "b26b8de34f4d169d58da68c598b5f1808b3f7770d28755376ef89ab9dc7b1bee",
+      "address": "1PwgdLtLV8EdAoM1w9bsHzdeWVc8oBqTS2",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "0xRen",
+      "severity": "Medium ×3",
+      "bsv": 1.5,
+      "txid": "67c9aa3e09851db21b45b29ade40fa00aeda447311b845342fbef3bf4f143b26",
+      "address": "144P7uy3B6yPJTMRKyBFNNr6wRM864o6Zh",
+      "reports": 3
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "Yudha Eka Saputra",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "f7f39116a8650eea909bc59504ec35d885c52c70c77681cc73080091e3f7b70e",
+      "address": "14kKi3jyeqQvQJTseSmJ4qFtWkVSe8ETxU",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "Dony Dwi Prastiyo",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "5b283949589f4ac76ddce4df5dc20d83d290a590de4fd8a794d9460819c18d2d",
+      "address": "163zx6pWvmmt1hFPY9UB43CRwSvt3ahhu5",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "redisinaga333",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "8eefb07bd65e3cff848e6cc91d2cfd23903b599e0f88b527b93a8494cc793caf",
+      "address": "1EsALMJZmhpCcvZKa9HSzmtj7oeAsNpx1X",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "gueman257",
+      "severity": "Medium ×2",
+      "bsv": 1.0,
+      "txid": "e4ef7825be4ec17c93eed61eac802031fd7d1a4130956494eccb14403de48316",
+      "address": "13zkEsJp7hdtV6LUbLZQ29jKSkhCU3SuWM",
+      "reports": 2
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "reaper",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "8535b826d91cd7833abb398c3eaba7a9e918bcded624e83218d594a6b023a7cc",
+      "address": "1KaDujw1SB5DWACaA737VWugiWEAT6dZXG",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "0xrard",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "a1acaefc1fc658c85bfbb276fdf7fdcd199ac39d2dafd6dcb0e43a6f328a2c80",
+      "address": "1LHFvhXTXbiJRrAB6tvz9RM7wkF47ayTkP",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "Ahmad Said",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "2266c664a4358e102e2495f6cfa268737aee90f806b523a3b0908e132bc14519",
+      "address": "1Mye4Fnfdze36AxiYYGvEh5kqwVSd3VkDi",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "abdamardhotillah123",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "27335a53edbd0adddfc3cf5a4d291e02004a435cffbc693122cc6a63446f4488",
+      "address": "18odzUYFFRqbymKUm8F3b4fZwCuRPYJNwW",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "hrydarie",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "aaa6219302d5e79cd404f6b9227ab9d51b12507d326b08aafe0faddf3a9c7f10",
+      "address": "1614Z6JtDnBtfd9yBuHbgQVSW7wfJgbw9L",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "mamatbalong327",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "53e5bedacf529403d144cb92ae8513661051d1bc4988ea8bd9120221be04abe8",
+      "address": "1GAaAP3xJ3noZdVzhvfzfZ9oTyPqqWVWaE",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "marwanaryaw",
+      "severity": "Medium ×2",
+      "bsv": 1.0,
+      "txid": "a9d1a4ea217f1fd6687401dcf9e3a29c5a85c44eddf75742e0b153fbdea67bb1",
+      "address": "1Gt4yxBSNFcx6USiR3wyrTA5cfZMmSgdwD",
+      "reports": 2
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "muhamadabdulghoni055",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "4662d0b240d8b3d7f3eca1d50010da7c76cb9576106d4650bc7b706556ac1d58",
+      "address": "12w53hUyRzLTqAaxPyomLh1tKno5uTKKwY",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "taarstarz",
+      "severity": "Medium",
+      "bsv": 0.5,
+      "txid": "22f856a576ff7e067001025d007f20f4f8a2dcac0760c8c90198b68e396b0d6f",
+      "address": "1K1XTh9VbSNik4wf5TZguUfP4hExZj8ULp",
+      "reports": 1
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "xark6734",
+      "severity": "Medium ×2",
+      "bsv": 1.0,
+      "txid": "779f8b0166cce796cd456a27da5932cc11cf2e9abb90dde6ab9e2f4ba4481815",
+      "address": "1NzugNTfVYRBd3Vc1YjAwccvU4ACE3HqTV",
+      "reports": 2
+    },
+    {
+      "date": "2026-12-09",
+      "quarter": "2026 Q4",
+      "credit": "sawarnajaka",
+      "severity": "Medium ×2",
+      "bsv": 1.0,
+      "txid": "be4a27b9ad09aae6cfb1770f08b347f4714dffdf9745af85454c2def0dabaad8",
+      "address": "1HJWYR47Tse3sU3YxSLAWWqz5CZcQshdqg",
+      "reports": 2
     }
   ],
   "credit_only": 0

@@ -1,6 +1,6 @@
 # bWalletX: full site text
 
-Generated 2026-12-08 from https://bwalletx.com. Source pages are linked above each section.
+Generated 2026-12-09 from https://bwalletx.com. Source pages are linked above each section.
 
 ---
 
@@ -526,11 +526,11 @@ Action for users: none.
 ### 23 September 2026 · Coordinated ts-stack trust-boundary advisory (GHSA-qp3j-h5xf-p2p7)
 
 Source:
-[ts-stack advisory, High. Patched: @bsv/sdk 2.8.0, wallet-toolbox and wallet-toolbox-client 2.13.2, @bsv/message-box-client
+[ts-stack advisory](https://github.com/bsv-blockchain/ts-stack/security/advisories/GHSA-qp3j-h5xf-p2p7), High. Patched: @bsv/sdk 2.8.0, wallet-toolbox and wallet-toolbox-client 2.13.2, @bsv/message-box-client
 2.5.2, @bsv/templates 1.10.2 and others. Patched
 
 A broad set of findings across the stack: storage-supplied output scripts not verified against the requested
-outputs in createAction, action references not bound to the originator that was authorised, abort
+outputs in `createAction`, action references not bound to the originator that was authorised, abort
 refusals reported as success, negative signature verdicts treated as success, originator spoofing over the
 wallet wire transport, and tenant isolation gaps in remote storage.
 
@@ -539,13 +539,13 @@ bWallet's position. bWallet ships @bsv/sdk 2.8.11, wallet-toolbox-client 2.14.5 
 checks every message's originator against the browser-reported sender origin before any wallet call, verifies
 the OpNS covenant locally before broadcast, and refuses to abort an action the network may already have.
 
-Action for users: be on bWalletX 5.2.38 or later. The Chrome Web Store build is older (5.2.18) and does not have this fix yet; until it is updated, install the extension from bwalletx.com/download](https://github.com/bsv-blockchain/ts-stack/security/advisories/GHSA-qp3j-h5xf-p2p7).
+Action for users: be on bWalletX 5.2.38 or later. The Chrome Web Store build is older (5.2.18) and does not have this fix yet; until it is updated, install the extension from [bwalletx.com/download](https://bwalletx.com/download).
 
 ###
 6 July 2026 · createAction output redirection with remote storage (GHSA-36f9-7rg5-cpf8 / CVE-2026-56744)
 
 Source:
-[ts-stack advisory, High. Affected wallet-toolbox, -client and -mobile; fixed in 2.13.2. Patched
+[ts-stack advisory](https://github.com/bsv-blockchain/ts-stack/security/advisories/GHSA-36f9-7rg5-cpf8), High. Affected wallet-toolbox, -client and -mobile; fixed in 2.13.2. Patched
 
 A malicious or compromised remote storage server could return output scripts different from the ones the
 caller asked for, redirecting a payment. bWallet ships wallet-toolbox-client 2.14.5, which verifies returned
@@ -554,7 +554,11 @@ Wallet Backup.
 
 ## Credits
 
-No reports yet. Yours could be the first name here.
+Thank you to everyone who has been paid for a report, under the name they chose: 0xrard, 0xRen,
+abdamardhotillah123, Ahmad Said, Akta, anonim, Arif Sugiyantono, AsrHardi, Bima Maulana, bold, Danu Fandiyana,
+Dony Dwi Prastiyo, gueman257, harley, heraldisims, hrydarie, Ibnu, jangkungmamet, mamatbalong327, marwanaryaw,
+muhamadabdulghoni055, netnot, reaper, redisinaga333, sawarnajaka, syahrulazhar, taarstarz, xark6734, xbyteid
+and Yudha Eka Saputra. Every payout, with its transaction, is on [/bounties](https://bwalletx.com/bounties).
 
 ## Changes to this policy
 
@@ -565,7 +569,7 @@ every unpaid reward of 1 BSV or more, including earlier reports. Rewards are pai
 arrives; the quarterly pool and order rules are unchanged.
 
 -
-25 October 2026: version 3. Check bwalletx.com/bugs](https://github.com/bsv-blockchain/ts-stack/security/advisories/GHSA-36f9-7rg5-cpf8) before reporting (listed issues earn
+25 October 2026: version 3. Check [bwalletx.com/bugs](https://bwalletx.com/bugs) before reporting (listed issues earn
 credit, not money). Rewards are paid within 30 days of the fix being live on every channel or 60 days after we
 confirm the report, in one monthly batch; earlier reports keep the version 2 timing.
 
@@ -5239,9 +5243,9 @@ Already using the direct APK? You can keep it; the Play version installs separat
 
 The store edition, bWallet, is in beta. On iPhone you can join it now through TestFlight: [testflight.apple.com/join/1TTnQNKm](https://testflight.apple.com/join/1TTnQNKm) (install TestFlight first, then open the link on your iPhone). On Android it is in a closed test on Google Play (see above). It hasn’t been submitted to the App Store itself yet; that waits on converting our Apple developer account to an organisation account. [Join the waitlist](https://bwalletx.com/#waitlist) to hear when either opens.
 
-[Download on theApp StorebWallet · not submitted yetGET IT ONGoogle PlaybWallet · Play internal testing
+[Download on theApp StorebWallet · not submitted yet](https://bwalletx.com/#waitlist)[GET IT ONGoogle PlaybWallet · Play internal testing](https://bwalletx.com/#waitlist)
 
-Looking for plain bWallet from the App Store or Google Play? See bwallet.space](https://bwalletx.com/#waitlist).
+Looking for plain bWallet from the App Store or Google Play? See [bwallet.space](https://www.bwallet.space).
 
 ---
 
@@ -6004,16 +6008,16 @@ bWalletX
 Your token, your payments and your rooms in one place. bWalletX is a non-custodial Bitcoin SV wallet that
 holds your coins, pays and locks, and opens the chat room for every token you hold.
 
-[Get bWalletXAndroid · Chrome · iPhone web appOpen the web walletweb.bwalletx.com · no install
+[Get bWalletXAndroid · Chrome · iPhone web app](https://bwalletx.com/get)[Open the web walletweb.bwalletx.com · no install](https://web.bwalletx.com)
 
 bWalletX is the full edition (web, Chrome, Android sideload, private iPhone build);
 bWallet is the App Store / Play edition with fewer features.
 
-Android · Download APK (beta)v5.2.69 beta · sideloadiPhone · Web appInstall from Safari · no App StoreChrome · Download extensionv5.2.69 beta · zip + install steps
+Android · Download APK (beta)v5.2.69 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.69 beta · zip + install steps](https://bwalletx.com/extension)
 
-▶Watch the explainer · 1 min
+[▶Watch the explainer · 1 min](https://bwalletx.com/video)
 
-Download on theApp StorebWallet · not submitted yetGET IT ONGoogle PlaybWallet · Play internal testing
+[Download on theApp StorebWallet · not submitted yet](https://bwalletx.com/#waitlist)[GET IT ONGoogle PlaybWallet · Play internal testing](https://bwalletx.com/#waitlist)
 
 How to sideload on Android
 
@@ -6021,15 +6025,16 @@ How to sideload on Android
 Tap Download APK (beta). If Android asks, allow your browser to install unknown apps
 (Settings › Apps › your browser › Install unknown apps).
 
-- Open the downloaded bwalletx-android-5.2.69.apk and tap Install.
+- Open the downloaded `bwalletx-android-5.2.69.apk` and tap Install.
 
 -
-Optional but recommended: check the SHA-256 checksum matchese1f680b9021830f837a1925655e109e1cdb3e964eb553371418a854fb189ba70
+Optional but recommended: check the SHA-256 checksum matches
+`e1f680b9021830f837a1925655e109e1cdb3e964eb553371418a854fb189ba70
 
 Beta software. Use small amounts and back up your recovery phrase. Only install the APK from this site or
 the official GitHub release.
 
-Join the testing waitlist →](https://bwalletx.com/get)
+[Join the testing waitlist →](#waitlist)
 
 [](#showcase)
 
@@ -6174,26 +6179,26 @@ bApps
 
 Bitcoin apps from The Bitcoin Corporation. Open any of them in your browser today. [See every bApp →](https://bwalletx.com/bapps)
 
-[bChatXChat with keys, not accounts
-bMoviesFilms and series on-chain
-bWriterWrite and publish on Bitcoin
-bMintMint tokens and NFTs
-bSheetsSpreadsheets saved on-chain
-bMailEmail that pays and gets paid
-bDriveStore and share files on-chain
-bCalA calendar on Bitcoin
-bCodeBuild apps on Bitcoin
-bMusicMake, release and own music
-bVideoWatch and publish video
-bPhotosPhotos as tradable NFTs
-bArtCollect on-chain art
-bPaintPaint and inscribe your work
-b3DModel and own 3D designs
-bBooksRead and publish books
-SobSocialPost and follow on Bitcoin
-GabGamesGames with real stakes
-bExchangeTrade tokens across exchanges
-MabMapsPlaces that take Bitcoin
+[bChatXChat with keys, not accounts](https://chat.bwalletx.com)
+[bMoviesFilms and series on-chain](https://www.bmovies.app)
+[bWriterWrite and publish on Bitcoin](https://bitcoin-writer.com/)
+[bMintMint tokens and NFTs](https://www.bitcoin-mint.com/mint)
+[bSheetsSpreadsheets saved on-chain](https://bitcoin-spreadsheet.vercel.app)
+[bMailEmail that pays and gets paid](https://bitcoin-email.vercel.app)
+[bDriveStore and share files on-chain](https://bitcoin-drive.vercel.app)
+[bCalA calendar on Bitcoin](https://bitcoin-calendar.vercel.app)
+[bCodeBuild apps on Bitcoin](https://bitcoin-code.vercel.app)
+[bMusicMake, release and own music](https://www.bmovies.app/bmusic)
+[bVideoWatch and publish video](https://bitcoin-video-nine.vercel.app)
+[bPhotosPhotos as tradable NFTs](https://bitcoin-photos.vercel.app)
+[bArtCollect on-chain art](https://bitcoin-art.vercel.app)
+[bPaintPaint and inscribe your work](https://bitcoin-paint.vercel.app)
+[b3DModel and own 3D designs](https://bitcoin-3d.vercel.app)
+[bBooksRead and publish books](https://bitcoin-books-bay.vercel.app)
+[SobSocialPost and follow on Bitcoin](https://bitcoin-social.vercel.app)
+[GabGamesGames with real stakes](https://bitcoin-gaming.vercel.app)
+[bExchangeTrade tokens across exchanges](https://bitcoin-exchange-iota.vercel.app)
+[MabMapsPlaces that take Bitcoin](https://bitcoin-maps.vercel.app)
 
 Security
 
@@ -6226,17 +6231,16 @@ Apps only see the details you approve. Nothing is shared by default.
 ## Join the testing waitlist
 
 Sign up on bwallet.space to test bWalletX on iPhone and get new Android builds as they land.
-Join the waitlist →](https://chat.bwalletx.com)
+
+[Join the waitlist →](https://bwallet.space/#waitlist)
 
 ## bWalletX on Android, iPhone and Chrome.
 
 Currently in beta.
 
-Android · Download APK (beta)v5.2.69 beta · sideloadiPhone · Web appInstall from Safari · no App StoreChrome · Download extensionv5.2.69 beta · zip + install steps
+Android · Download APK (beta)v5.2.69 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.69 beta · zip + install steps](https://bwalletx.com/extension)
 
-Download on theApp StorebWallet · not submitted yet
-
-GET IT ONGoogle PlaybWallet · Play internal testing
+[Download on theApp StorebWallet · not submitted yet](https://bwalletx.com/#waitlist)[GET IT ONGoogle PlaybWallet · Play internal testing](https://bwalletx.com/#waitlist)
 
 ---
 
@@ -12895,7 +12899,7 @@ Female voiceMale voice
 
 [Watch on YouTube](https://youtu.be/h5bc2DSiKYI) · [Short](https://youtube.com/shorts/-CmTGzc5iv8) · [@bWalletX](https://www.youtube.com/@bWalletX)
 
-[Get bWalletXAndroid · iPhone · Chrome · WebOpen the web walletNo install
+[Get bWalletXAndroid · iPhone · Chrome · Web](https://bwalletx.com/get)[Open the web walletNo install](https://web.bwalletx.com)
 
 ## Transcript
 
@@ -12903,7 +12907,7 @@ The narration below is the voiceover script the video was recorded from (both vo
 The “on screen” lines are a short text summary of what each scene shows. The video was recorded on
 the web app with a fresh test wallet, so balances show $0.00. About 73 seconds.
 
-Note: the video shows an older sign-up, where a wallet was made with a password. New wallets are made with a passkey: how passkey sign-up works](https://bwalletx.com/get).
+Note: the video shows an older sign-up, where a wallet was made with a password. New wallets are made with a passkey: [how passkey sign-up works](https://bwalletx.com/seedless-signin).
 
 -
 On screen: The gold b logo fades up on black, with the title bWalletX.
