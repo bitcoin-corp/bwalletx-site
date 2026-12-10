@@ -16,8 +16,8 @@ ORG = {
 APP = {
     '@type': 'SoftwareApplication', '@id': BASE + '/#app', 'name': 'bWalletX',
     'description': 'Non-custodial Bitcoin SV wallet for tokens, media and apps: an Exchange for tokens and NFTs, token-gated chat, '
-                   'a bApps store, an on-chain media player and b, a built-in AI assistant. bWalletX is the full edition; '
-                   'bWallet is the App Store / Google Play edition with fewer features.',
+                   'a bApps store, an on-chain media player and b, a built-in AI assistant. One app on the web, Chrome, '
+                   'Android and iPhone; the App Store and Google Play builds are the same wallet.',
     'operatingSystem': 'Android, iOS, ChromeOS, Web', 'applicationCategory': 'FinanceApplication',
     'url': BASE + '/', 'downloadUrl': BASE + '/get', 'installUrl': BASE + '/get', 'image': BASE + '/og-home-v3.png',
     'softwareVersion': None, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
