@@ -1,6 +1,6 @@
 # bWalletX
 
-> bWalletX is the full edition of the wallet (web app, Chrome extension, Android sideload APK and a private iPhone build, with the iPhone web app from Safari for everyone else); bWallet is the App Store / Google Play edition with fewer features. Both are non-custodial Bitcoin SV (BSV) wallets from The Bitcoin Corporation Ltd, forked from the open-source Yours Wallet (MIT). bwallet.space is the older bWallet store-edition site (it still hosts the testing waitlist); bwalletx.com is the main site. Beta software: test with small amounts.
+> bWalletX is a non-custodial Bitcoin SV (BSV) wallet: a web app, a Chrome extension, an Android APK and an iPhone web app from Safari. It is one app: the App Store and Google Play builds are the same wallet, moving from the old store name bWallet to bWalletX (Google Play is in a closed test; the App Store is not submitted yet). From The Bitcoin Corporation Ltd, forked from the open-source Yours Wallet (MIT). bwallet.space is the older store-edition site (it still hosts the testing waitlist); bwalletx.com is the main site. Beta software: test with small amounts.
 
 bWalletX includes an Exchange for tokens and NFTs, token-gated chat rooms, a bApps store, an on-chain media player, b (a built-in AI assistant), agent accounts with strategies, and PNEEs (Penny Stablecoins, a BSV-backed dollar token in a capped mainnet pilot).
 
