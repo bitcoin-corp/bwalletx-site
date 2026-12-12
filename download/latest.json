@@ -1,30 +1,30 @@
 {
-  "version": "5.2.69",
-  "versionCode": 158,
-  "apk": "https://bwalletx.com/download/bwalletx-android-5.2.69.apk",
-  "sha256": "e1f680b9021830f837a1925655e109e1cdb3e964eb553371418a854fb189ba70",
-  "size": 24668509,
-  "notes_url": "https://bwalletx.com/releases#v5.2.69",
+  "version": "5.2.70",
+  "versionCode": 159,
+  "apk": "https://bwalletx.com/download/bwalletx-android-5.2.70.apk",
+  "sha256": "a34518fa422d1c0737418404cc54f6389213c339af7b9f3de04d4b6dec37c67d",
+  "size": 24677999,
+  "notes_url": "https://bwalletx.com/releases#v5.2.70",
   "channels": {
     "extension": {
-      "version": "5.2.69",
-      "url": "https://bwalletx.com/download/bwalletx-extension-5.2.69.zip",
-      "sha256": "af1882ad18b276d1b41d79152bdba3de1f9cdbf6328ec59f4e897e5315f080d9",
-      "size": 16550995,
-      "notes_url": "https://bwalletx.com/releases#v5.2.69"
+      "version": "5.2.70",
+      "url": "https://bwalletx.com/download/bwalletx-extension-5.2.70.zip",
+      "sha256": "760ccb61dcf7650e6cab7469591ec2493a21d5bfba66784e17410fdd967fe98d",
+      "size": 16561575,
+      "notes_url": "https://bwalletx.com/releases#v5.2.70"
     },
     "android-direct": {
-      "version": "5.2.69",
-      "versionCode": 158,
-      "notes_url": "https://bwalletx.com/releases#v5.2.69"
+      "version": "5.2.70",
+      "versionCode": 159,
+      "notes_url": "https://bwalletx.com/releases#v5.2.70"
     },
     "web": {
-      "version": "5.2.69",
-      "notes_url": "https://bwalletx.com/releases#v5.2.69"
+      "version": "5.2.70",
+      "notes_url": "https://bwalletx.com/releases#v5.2.70"
     },
     "ios-private": {
-      "version": "5.2.69",
-      "notes_url": "https://bwalletx.com/releases#v5.2.69"
+      "version": "5.2.70",
+      "notes_url": "https://bwalletx.com/releases#v5.2.70"
     }
   }
 }
