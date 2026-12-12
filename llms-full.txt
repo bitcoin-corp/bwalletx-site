@@ -7237,11 +7237,16 @@ Source: https://bwalletx.com/news
 
 Short updates from bWalletX, newest first. Each one links to the full post, and to the post on [@bWalletX](https://x.com/bWalletX) where there is one.
 
-Latest: 8 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
+Latest: 12 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
 
 [December 2026](#december-2026)[November 2026](#november-2026)[October 2026](#october-2026)[September 2026](#september-2026)
 
 ## December 2026
+
+-
+12 Dec 2026
+[bWalletX 5.2.70: Games can see your NFTs · One bar everywhere](https://bwalletx.com/releases#v5.2.70)
+Games and apps that follow the BRC-147 standard, such as Pixel Reef, can now see your NFTs after you tap Allow. One bottom bar in every edition: Wallet, Market, b, Feed and Chat, with Ask b in the middle.
 
 -
 8 Dec 2026
@@ -8427,6 +8432,15 @@ Every bWalletX release and what it added, newest first.
 Each release ships to the Android APK, the Chrome extension and the web wallet. Android also goes to Google Play internal testing. The App Store build is not yet submitted.
 
 [Download bWalletX](https://bwalletx.com/download)
+
+## 5.2.70 2026-12-12
+
+- Games and apps that follow the BRC-147 standard, such as Pixel Reef, can now see your NFTs after you tap Allow. It is read-only: they can look at your NFTs, but can’t move or spend them.
+- One bottom bar in every edition: Wallet, Market, b, Feed and Chat, with Ask b in the middle. Apps has moved to the top right, and loading now shows the gold b, gently pulsing.
+- If a site asks while the wallet is locked or still starting, the request now waits while you unlock and then carries on, instead of failing or hanging.
+- Moving your account to this device now finishes more often: it retries a slow backup and reopens storage after a failed try. If the backup refuses, it now tells you why instead of saying “unreachable”.
+- Security fixes from our b-Aware bug reports.
+- Android, the web and the Chrome extension download have this version now; Google Play, the Chrome Web Store and the iPhone App Store builds follow after review.
 
 ## 5.2.69 2026-12-08
 

@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "bWalletX 5.2.70: Games can see your NFTs · One bar everywhere",
+   "summary": "Games and apps that follow the BRC-147 standard, such as Pixel Reef, can now see your NFTs after you tap Allow. One bottom bar in every edition: Wallet, Market, b, Feed and Chat, with Ask b in the middle.",
+   "url": "/releases#v5.2.70",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-08",
    "title": "bWalletX 5.2.69: Your previous chats with b · Send everything left, in words",
