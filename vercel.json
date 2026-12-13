@@ -730,13 +730,13 @@
       "statusCode": 301
     },
     {
-      "source": "/download/:file(bwalletx-android(?!-5.2.70\\.apk$)[^/]*\\.apk)",
-      "destination": "/download/bwalletx-android-5.2.70.apk",
+      "source": "/download/:file(bwalletx-android(?!-5.2.71\\.apk$)[^/]*\\.apk)",
+      "destination": "/download/bwalletx-android-5.2.71.apk",
       "statusCode": 302
     },
     {
-      "source": "/download/:file(bwalletx-extension(?!-5.2.70\\.zip$)[^/]*\\.zip)",
-      "destination": "/download/bwalletx-extension-5.2.70.zip",
+      "source": "/download/:file(bwalletx-extension(?!-5.2.71\\.zip$)[^/]*\\.zip)",
+      "destination": "/download/bwalletx-extension-5.2.71.zip",
       "statusCode": 302
     },
     {
