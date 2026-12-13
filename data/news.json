@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "bWalletX 5.2.71: No more stuck loading · Done means done",
+   "summary": "Moving your wallet to this device no longer gets stuck on “wallet still loading” when the backup holds a coin with no transaction ID. Loading now says “Done” only when it has really finished, and payments wait until the wallet has checked its copy.",
+   "url": "/releases#v5.2.71",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-12",
    "title": "bWalletX 5.2.70: Games can see your NFTs · One bar everywhere",
