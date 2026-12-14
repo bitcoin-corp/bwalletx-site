@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "bWalletX 5.2.72: Send a name to a friend · Social names need sign-in",
+   "summary": "Send any of your names to another bWalletX wallet from Settings › Identity. To accept an X, Google or GitHub name, you sign in with that same account first.",
+   "url": "/releases#v5.2.72",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-13",
    "title": "bWalletX 5.2.71: No more stuck loading · Done means done",
