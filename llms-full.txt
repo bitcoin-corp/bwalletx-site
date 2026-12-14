@@ -7245,7 +7245,12 @@ Latest: 14 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog)
 
 -
 14 Dec 2026
-[bWalletX 5.2.73: Send a name to a friend · Social names need sign-in](https://bwalletx.com/releases#v5.2.73)
+[bWalletX 5.2.73: Sites ask before they see you · Key links: asked every time](https://bwalletx.com/releases#v5.2.73)
+New sites ask before they get your wallet identity, and you can say no. If a site wants to see how your keys link together, the wallet asks every time, says exactly what it shows and to whom, and keeps a record: Connections shows “Key links shown”.
+
+-
+14 Dec 2026
+[bWalletX 5.2.72: Send a name to a friend · Social names need sign-in](https://bwalletx.com/releases#v5.2.72)
 Send any of your names to another bWalletX wallet from Settings › Identity. To accept an X, Google or GitHub name, you sign in with that same account first.
 
 -
@@ -8444,6 +8449,15 @@ Each release ships to the Android APK, the Chrome extension and the web wallet. 
 [Download bWalletX](https://bwalletx.com/download)
 
 ## 5.2.73 2026-12-14
+
+- New sites ask before they get your wallet identity, and you can say no. A site can also ask openly for a key made only for it, which no other site can use.
+- If a site wants to see how your keys link together, the wallet asks every time, says exactly what it shows and to whom, and keeps a record: Connections shows “Key links shown”.
+- Error reports are cleaned on your device before they’re sent: no amounts, addresses or keys.
+- The wallet checks itself quietly in the background (“Wallet checked · just now”). It releases coins held by payments that never went out, rebuilds coin records that lost their transaction ID, and only speaks up if a coin can’t be proven yours.
+- On red “Check this carefully” sheets, Allow stays off until you tick a line.
+- Android, the web and the Chrome extension download have this version now; Google Play, the Chrome Web Store and the iPhone App Store builds follow after review.
+
+## 5.2.72 2026-12-14
 
 - Send any of your names to another bWalletX wallet from Settings › Identity. They get an Accept / Deny card, and a name they deny waits under Pending names.
 - To accept an X, Google or GitHub name, you sign in with that same account first.
@@ -11952,7 +11966,7 @@ A new version reaches each place at a different speed, because Apple and Google 
 
 - iPhone, App Store: 5.2.71 is with Apple’s review; 5.2.73 is uploaded and goes to review next.
 
-- Chrome Web Store: 5.2.71 is with Google’s review; 5.2.73 follows once it clears.
+- Chrome Web Store: 5.2.73 is with Google’s review.
 
 - App Store and Play Store: not out yet. bWallet’s first store release is being prepared; testers hear first.
 

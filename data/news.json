@@ -3,6 +3,14 @@
  "items": [
   {
    "date": "2026-12-14",
+   "title": "bWalletX 5.2.73: Sites ask before they see you · Key links: asked every time",
+   "summary": "New sites ask before they get your wallet identity, and you can say no. If a site wants to see how your keys link together, the wallet asks every time, says exactly what it shows and to whom, and keeps a record: Connections shows “Key links shown”.",
+   "url": "/releases#v5.2.73",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-12-14",
    "title": "bWalletX 5.2.72: Send a name to a friend · Social names need sign-in",
    "summary": "Send any of your names to another bWalletX wallet from Settings › Identity. To accept an X, Google or GitHub name, you sign in with that same account first.",
    "url": "/releases#v5.2.72",
