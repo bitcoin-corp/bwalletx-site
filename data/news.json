@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "bWalletX 5.2.74: Your X name, named plainly · bRecordX colours in the wallet",
+   "summary": "If you try to claim a name that is held for another X account, and your own X account already holds a name, the wallet now tells you which one (“Your X account @you holds you@”) instead of a plain “reserved”. bRecordX (brecordx.com) can now show its own colours in the wallet.",
+   "url": "/releases#v5.2.74",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-14",
    "title": "bWalletX 5.2.73: Sites ask before they see you · Key links: asked every time",
