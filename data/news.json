@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "bWalletX 5.2.75: Sites ask every time · Block means blocked",
+   "summary": "Sites now ask you every time before they add or delete a certificate, use your ID record or signatures, or decrypt something meant for someone else. Block and Revoke All now end everything a site had, everywhere in the wallet.",
+   "url": "/releases#v5.2.75",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-15",
    "title": "bWalletX 5.2.74: Your X name, named plainly · bRecordX colours in the wallet",

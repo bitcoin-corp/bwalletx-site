@@ -7237,15 +7237,20 @@ Source: https://bwalletx.com/news
 
 Short updates from bWalletX, newest first. Each one links to the full post, and to the post on [@bWalletX](https://x.com/bWalletX) where there is one.
 
-Latest: 15 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
+Latest: 16 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
 
 [December 2026](#december-2026)[November 2026](#november-2026)[October 2026](#october-2026)[September 2026](#september-2026)
 
 ## December 2026
 
 -
+16 Dec 2026
+[bWalletX 5.2.75: Sites ask every time · Block means blocked](https://bwalletx.com/releases#v5.2.75)
+Sites now ask you every time before they add or delete a certificate, use your ID record or signatures, or decrypt something meant for someone else. Block and Revoke All now end everything a site had, everywhere in the wallet.
+
+-
 15 Dec 2026
-[bWalletX 5.2.75: Your X name, named plainly · bRecordX colours in the wallet](https://bwalletx.com/releases#v5.2.75)
+[bWalletX 5.2.74: Your X name, named plainly · bRecordX colours in the wallet](https://bwalletx.com/releases#v5.2.74)
 If you try to claim a name that is held for another X account, and your own X account already holds a name, the wallet now tells you which one (“Your X account @you holds you@”) instead of a plain “reserved”. bRecordX (brecordx.com) can now show its own colours in the wallet.
 
 -
@@ -8453,7 +8458,17 @@ Each release ships to the Android APK, the Chrome extension and the web wallet. 
 
 [Download bWalletX](https://bwalletx.com/download)
 
-## 5.2.75 2026-12-15
+## 5.2.75 2026-12-16
+
+- Sites now ask you every time before they add or delete a certificate, use your ID record or signatures, or decrypt something meant for someone else. Approval sheets say exactly what a standing permission allows, and for how long.
+- Block and Revoke All now end everything a site had, everywhere in the wallet.
+- Restoring a backup opens every account in it with your password. It keeps the backup’s storage server only if it’s one of ours; otherwise it uses the default and tells you which server it replaced.
+- Room auto-pay and business orders never pay twice, even when a send is retried. An auto-pay limit covers only the coin it was set in.
+- In bWalletX, a private offer that is turned down, countered or runs out now returns your tokens to you. A coin launch’s approval shows the name, description and website exactly as they’ll be written on chain.
+- Error reports hide a password or PIN however it’s written. While the BSV price can’t be read, bMail keeps letters from strangers in Requests.
+- Android, the web and the Chrome extension download have this version now; Google Play, the Chrome Web Store and the iPhone App Store builds follow after review.
+
+## 5.2.74 2026-12-15
 
 - If you try to claim a name that is held for another X account, and your own X account already holds a name, the wallet now tells you which one (“Your X account @you holds you@”) instead of a plain “reserved”.
 - bRecordX (brecordx.com) can now show its own colours in the wallet.
@@ -11974,13 +11989,13 @@ Found a security hole? Don’t post it: send it to [b-Aware](https://bwalletx.co
 
 ## Where each version is
 
-A new version reaches each place at a different speed, because Apple and Google check some of them first. Latest: 5.2.75 (14 Dec 2026), [what’s new](https://bwalletx.com/releases#v5.2.75).
+A new version reaches each place at a different speed, because Apple and Google check some of them first. Latest: 5.2.75 (16 Dec 2026), [what’s new](https://bwalletx.com/releases#v5.2.75).
 
 - Web, Desktop, Chrome extension (direct), Android download (APK): the same day. Now on 5.2.75.
 
 - Android, Google Play test: 5.2.75 is with Google’s review; testers get it once it clears.
 
-- iPhone, App Store: 5.2.71 is with Apple’s review; 5.2.75 is uploaded and goes to review next.
+- iPhone, App Store: 5.2.73 is waiting for Apple’s review; 5.2.75 is uploaded and goes to review next.
 
 - Chrome Web Store: 5.2.75 is with Google’s review.
 
