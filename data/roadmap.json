@@ -1,6 +1,6 @@
 {
  "_about": "The bWalletX family roadmap. scripts/gen-roadmap.py builds roadmap.html from this file plus b0-x.com/sites.json (source: bitcoin-corp/b0x-site, sites.json), which supplies each app's name, promise and audited stage. Items: stable ids, status live | building | planned (later exported as bJobsX testing and build jobs). Features only: no security work, bug fixes or reports.",
- "updated": "2026-12-04",
+ "updated": "2026-12-16",
  "b0x_sites": "https://b0-x.com/sites.json",
  "app_statuses": [
   "live",
@@ -134,6 +134,11 @@
      "text": "Choose what sits on your home screen"
     },
     {
+     "id": "w-wallet.bottom-bar",
+     "status": "live",
+     "text": "One bottom bar in every edition: Wallet, Market, b, Feed and Chat"
+    },
+    {
      "id": "w-wallet.relayx",
      "status": "live",
      "text": "Restore old RelayX wallets and find their NFTs",
@@ -148,7 +153,7 @@
     {
      "id": "w-wallet.buy-swap",
      "status": "live",
-     "text": "Swap into BSV and buy BSV from the wallet (not available in the UK)",
+     "text": "Swap other coins into BSV through ChangeNOW, and buy BSV (not available in the UK)",
      "href": "/buy"
     },
     {
@@ -202,6 +207,11 @@
      "status": "live",
      "text": "Sign in with bWalletX on other sites, on your computer and your phone",
      "href": "/connect"
+    },
+    {
+     "id": "w-wallet.site-read",
+     "status": "live",
+     "text": "Sites and games can see your balance or your NFTs, read-only, only after you tick it"
     },
     {
      "id": "w-wallet.app-store",
@@ -271,6 +281,11 @@
      "status": "live",
      "text": "Token rooms with live chat, in the wallet and on bChatX",
      "href": "/chat"
+    },
+    {
+     "id": "w-chat.room-links",
+     "status": "live",
+     "text": "Every room has its own link, and its owner chooses who can enter: anyone with the link, or holders of a token"
     },
     {
      "id": "w-chat.public-and-holders",
@@ -535,6 +550,11 @@
      "text": "Name Store: buy, sell and give names"
     },
     {
+     "id": "w-names.send-names",
+     "status": "live",
+     "text": "Send a name to another bWalletX wallet, which can accept or deny it"
+    },
+    {
      "id": "w-names.link-accounts",
      "status": "live",
      "text": "Link your X, Google, GitHub and LinkedIn accounts to your name",
@@ -567,6 +587,11 @@
      "status": "live",
      "text": "Ask b: talk or type to b in the wallet",
      "href": "/ask-b"
+    },
+    {
+     "id": "w-agents.ask-b-chats",
+     "status": "live",
+     "text": "Ask b keeps your previous chats, with New chat at the top"
     },
     {
      "id": "w-agents.agent-accounts",
