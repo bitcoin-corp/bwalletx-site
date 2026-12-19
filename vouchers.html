@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>bVoucherX: gift vouchers for independent shops · bWalletX</title>
+    <link rel="canonical" href="https://bwalletx.com/vouchers" />
+    <meta name="description" content="bVoucherX, part of the bWalletX family: gift vouchers for independent shops. Sign in with bWalletX or Google, create your shop and design your vouchers today. Selling opens shop by shop." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bwalletx.com/vouchers" />
+    <meta property="og:site_name" content="bWalletX" />
+    <meta property="og:title" content="bVoucherX: gift vouchers for the shops you love" />
+    <meta property="og:description" content="Gift vouchers for independent shops, part of the bWalletX family. Sign in with bWalletX, create your shop and design your vouchers today." />
+    <meta property="og:image" content="https://bwalletx.com/og-vouchers-v1.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="bVoucherX, part of the bWalletX family: gift vouchers for the shops you love. A florist's shop with an example gift voucher, and the address bwalletx.com/vouchers." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@bWalletX" />
+    <meta name="twitter:title" content="bVoucherX: gift vouchers for the shops you love" />
+    <meta name="twitter:description" content="Gift vouchers for independent shops, part of the bWalletX family. Sign in with bWalletX, create your shop and design your vouchers today." />
+    <meta name="twitter:image" content="https://bwalletx.com/og-vouchers-v1.png" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="preload" as="image" href="/img/vouchers/florist.webp" />
+    <style>
+      .ext { --c: #FF5C8D; }
+      .ext h1 { font-size: clamp(2.3rem, 6.4vw, 3.6rem); margin: 16px 0 12px; letter-spacing: -.035em; line-height: 1.02; }
+      .ext h1 i, .ext h2 i { font-style: normal; color: var(--c); }
+      .ext h2 { margin: 64px 0 8px; font-size: clamp(1.5rem, 3.6vw, 1.9rem); letter-spacing: -.02em; }
+      .ext p, .ext li { line-height: 1.65; }
+      .ext .lede { font-size: 1.15rem; color: #d8d4c8; max-width: 40em; }
+      .ext .small { color: #8f8d86; font-size: .85rem; }
+      .ext .sub { color: #a9a69c; margin: 0 0 18px; }
+      .kicker { font: 600 .78rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: #8f8d86; margin: 8px 0 0; }
+      .kicker b { color: var(--c); font-weight: 600; }
+
+      /* Calls to action: one gold button, one quiet link. */
+      .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin: 26px 0 0; }
+      .cta .go { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; background: var(--grad); color: #0a0a0a; font: 700 1.05rem var(--hf); text-decoration: none; box-shadow: var(--glow); }
+      .cta .go:hover { filter: brightness(1.06); }
+      .cta .alt { color: #e9e5da; font-weight: 500; text-decoration: underline; text-decoration-color: #ffffff40; text-underline-offset: 4px; }
+      .cta .alt:hover { color: #fff; text-decoration-color: var(--c); }
+
+      /* Hero: a shop photo with example vouchers fanned across it. */
+      .hero-v { position: relative; margin: 34px 0 10px; border-radius: 24px; overflow: hidden; border: 1px solid #ffffff14; background: #0b0b0c; aspect-ratio: 16 / 11; min-height: 400px; }
+      .hero-v > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .hero-v::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,.82) 100%); }
+      .fan { position: absolute; z-index: 1; left: 50%; bottom: 9%; width: 0; height: 0; }
+      .vc { position: absolute; bottom: 0; left: 0; width: clamp(176px, 31vw, 236px); margin-left: calc(clamp(176px, 31vw, 236px) / -2); border-radius: 18px; overflow: hidden; background: #0c0c0e; border: 1px solid #ffffff1f; box-shadow: 0 30px 50px -18px rgba(0,0,0,.85); transform-origin: 50% 100%; }
+      .vc:nth-child(1) { transform: translateX(-88%) translateY(6px) rotate(-8deg) scale(.94); }
+      .vc:nth-child(2) { transform: translateX(88%) translateY(6px) rotate(8deg) scale(.94); }
+      .vc:nth-child(2) .vc-b { text-align: right; }
+      .vc:nth-child(3) { transform: translateY(-14px); z-index: 2; border-color: rgba(255, 92, 141, .55); box-shadow: 0 34px 60px -16px rgba(0,0,0,.9), 0 0 0 1px rgba(255, 92, 141, .2); }
+      .vc-ph { position: relative; aspect-ratio: 16 / 10; }
+      .vc-ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .vc-ph::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35), transparent 40%, rgba(12,12,14,.9)); }
+      .vc-chip, .vc-ex { position: absolute; z-index: 1; top: 9px; font: 600 .6rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; background: rgba(0,0,0,.72); color: #f1ede3; }
+      .vc-chip { left: 9px; }
+      .vc-ex { right: 9px; border: 1px solid #ffffff38; }
+      .vc-b { padding: 4px 14px 14px; }
+      .vc-n { margin: 0; font: 700 1rem/1.2 var(--hf); color: #f7f3ea; letter-spacing: -.01em; }
+      .vc-l { margin: 3px 0 0; font-size: .74rem; color: #a9a69c; }
+      .vc-w { margin: 6px 0 0; font-size: .78rem; color: #cfcabd; line-height: 1.35; }
+      .vc-k { margin: 10px 0 0; font: 600 .62rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing: .14em; color: var(--c); text-transform: uppercase; }
+      .vc-a { margin: 0; font: 700 1.7rem/1.05 var(--hf); letter-spacing: -.02em; color: #fff; }
+      .hero-cap { margin: 0; }
+
+      /* Steps for a shop. */
+      .steps { list-style: none; counter-reset: s; padding: 0; margin: 16px 0; display: grid; gap: 10px; }
+      .steps li { counter-increment: s; position: relative; padding: 18px 96px 16px 64px; border-radius: 16px; border: 1px solid #ffffff12; background: #0f1012; }
+      .steps li::before { content: counter(s); position: absolute; left: 20px; top: 18px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font: 700 .85rem var(--hf); color: #0a0a0a; background: var(--c); }
+      .steps b { display: block; color: #f4efe2; margin-bottom: 4px; font-family: var(--hf); font-size: 1.05rem; }
+      .steps span { display: block; color: #b4b0a6; font-size: .95rem; }
+      .steps .tag { position: absolute; top: 18px; right: 16px; }
+
+      .tag { display: inline-block; font-size: .72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: #ffffff14; color: #d4cfc2; }
+      .tag.live { background: #F5B800; color: #000; }
+
+      /* Every kind of shop: photo tiles with a dark band under the label. */
+      .shops { list-style: none; padding: 0; margin: 18px 0 6px; display: grid; gap: 10px; grid-template-columns: repeat(4, 1fr); }
+      .shops li { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 1 / 1; border: 1px solid #ffffff12; background: #0b0b0c; }
+      .shops img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .shops span { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 10px 9px; font: 600 .9rem var(--hf); color: #fff; background: linear-gradient(180deg, transparent, rgba(0,0,0,.86) 55%); }
+      @media (max-width: 560px) { .shops { grid-template-columns: repeat(2, 1fr); } }
+
+      /* Pricing panel. */
+      .price { margin: 18px 0 8px; border-radius: 20px; border: 1px solid rgba(255, 92, 141, .35); background: linear-gradient(160deg, #17100f 0%, #0e0e10 60%); padding: 24px 24px 18px; }
+      .price-big { margin: 0; font: 700 clamp(1.9rem, 5vw, 2.5rem)/1.05 var(--hf); letter-spacing: -.03em; color: #fff; }
+      .price-big i { font-style: normal; color: #F5B800; }
+      .price-sub { margin: 6px 0 16px; color: #cfcabd; }
+      .price dl { display: grid; grid-template-columns: auto 1fr; gap: 0 16px; margin: 0; }
+      .price dt { font: 700 1.15rem/1 var(--hf); color: #F5B800; padding: 13px 0; border-top: 1px solid #ffffff10; white-space: nowrap; }
+      .price dd { margin: 0; padding: 12px 0; border-top: 1px solid #ffffff10; color: #d8d4c8; }
+
+      /* bWalletX tie-in. */
+      .wx { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); margin: 16px 0; }
+      .wx div { padding: 18px; border-radius: 16px; border: 1px solid #ffffff12; background: #0f1012; }
+      .wx b { display: block; margin: 8px 0 4px; font-family: var(--hf); color: #f4efe2; }
+      .wx p { margin: 0; color: #b4b0a6; font-size: .95rem; }
+
+      .status { list-style: none; padding: 0; margin: 12px 0; }
+      .status li { padding: 11px 0; border-bottom: 1px solid #ffffff0d; display: flex; gap: 12px; align-items: baseline; }
+      .status .tag { flex: none; min-width: 64px; text-align: center; }
+
+      /* Closing call to action over a photo. */
+      .end { position: relative; margin: 64px 0 10px; padding: 40px 28px; border-radius: 24px; overflow: hidden; border: 1px solid #ffffff14; }
+      .end > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .end::after { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.8) 55%, rgba(0,0,0,.55) 100%); }
+      .end > div { position: relative; z-index: 2; }
+      .end h2 { margin: 0 0 8px; }
+      .end p { margin: 0; color: #e2ded3; max-width: 30em; }
+      .end .cta { margin-top: 22px; }
+
+      .fam { display: flex; gap: 14px; align-items: center; margin: 40px 0 10px; padding: 18px 20px; border-radius: 16px; border: 1px solid #ffffff12; background: #101114; color: inherit; text-decoration: none; }
+      .fam:hover { border-color: rgba(255, 92, 141, .5); }
+      .fam img { flex: none; }
+      .fam span { color: #a7adb8; }
+
+      @media (max-width: 480px) {
+        .hero-v { aspect-ratio: auto; min-height: 380px; border-radius: 20px; }
+        .vc:nth-child(1) { transform: translateX(-78%) translateY(2px) rotate(-6deg) scale(.91); }
+        .vc:nth-child(2) { transform: translateX(78%) translateY(2px) rotate(6deg) scale(.91); }
+        .vc-b { padding: 2px 11px 12px; }
+        .vc-n { font-size: .84rem; }
+        .vc-w { font-size: .72rem; }
+        .vc { width: 136px; margin-left: -68px; }
+        .vc:nth-child(-n+2) .vc-w, .vc:nth-child(-n+2) .vc-l { display: none; }
+        .vc-chip, .vc-ex { font-size: .52rem; padding: 2px 6px; top: 7px; }
+        .vc-chip { left: 7px; } .vc-ex { right: 7px; }
+        .vc-a { font-size: 1.45rem; }
+        .steps li { padding: 54px 18px 16px 18px; }
+        .steps li::before { top: 16px; left: 18px; }
+        .steps .tag { top: 18px; }
+        .price { padding: 20px 18px 14px; }
+        .end { padding: 30px 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="beta-banner">bWalletX is in <strong>beta</strong>: test with small amounts.</div>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="30" /><span>bWallet<span class="gold">X</span></span></a>
+        <nav aria-label="Pages">
+          <a href="/features">Features</a><a href="/exchange">Exchange</a><a href="/social">Social</a><a href="/agent">Agents</a><a href="/extension">Extension</a><a href="/developers">Developers</a>
+        </nav>
+        <span class="nav-cta"><a class="dl-btn" href="/get">Download</a><a class="web-btn" href="https://web.bwalletx.com" target="_blank" rel="noopener">Web &rarr;</a></span>
+      </div>
+    </header>
+    <script src="/nav.js"></script>
+    <main class="ext">
+      <p class="kicker">Part of the b family · <b>Shop sign-up is live</b></p>
+      <h1>bVoucher<i>X</i>: gift vouchers for the shops you love.</h1>
+      <p class="lede">Gift vouchers for independent shops: salons, caf&eacute;s, florists, bakeries, bike shops and more. Each shop gets its own page at bvoucherx.com/your-shop. Sign in with bWalletX, create your shop and design your vouchers today.</p>
+      <div class="cta">
+        <a class="go" href="https://bvoucherx.com/create">Start your shop <span aria-hidden="true">&rarr;</span></a>
+        <a class="alt" href="https://bvoucherx.com/shop/harbour-street-salon">See an example shop</a>
+      </div>
+
+      <figure class="hero-v" style="margin-left:0;margin-right:0">
+        <img src="/img/vouchers/florist.webp" alt="Pink tulips and peonies in metal buckets in the window of a small florist's shop." width="960" height="600" fetchpriority="high" />
+        <div class="fan" role="img" aria-label="Three example gift vouchers from made-up shops: Harbour Street Salon in Bristol, cut and finish or any amount, 50 pounds; Rise and Crumb bakery in Dublin, a Saturday bread box for 4 weeks, 40 euros; and Spoke and Chain Cycles in Amsterdam, a full service or any amount, 100 euros.">
+          <div class="vc" aria-hidden="true">
+            <div class="vc-ph"><img src="/img/vouchers/bakery.webp" alt="" width="960" height="600" /><span class="vc-chip">Bakery</span><span class="vc-ex">Example</span></div>
+            <div class="vc-b"><p class="vc-n">Rise &amp; Crumb</p><p class="vc-l">Dublin, Ireland</p><p class="vc-w">Saturday bread box, 4 weeks</p><p class="vc-k">Gift voucher</p><p class="vc-a">&euro;40</p></div>
+          </div>
+          <div class="vc" aria-hidden="true">
+            <div class="vc-ph"><img src="/img/vouchers/bikes.webp" alt="" width="960" height="600" /><span class="vc-chip">Bike shop</span><span class="vc-ex">Example</span></div>
+            <div class="vc-b"><p class="vc-n">Spoke &amp; Chain Cycles</p><p class="vc-l">Amsterdam, Netherlands</p><p class="vc-w">Full service, or any amount</p><p class="vc-k">Gift voucher</p><p class="vc-a">&euro;100</p></div>
+          </div>
+          <div class="vc" aria-hidden="true">
+            <div class="vc-ph"><img src="/img/vouchers/salon.webp" alt="" width="960" height="600" /><span class="vc-chip">Salon</span><span class="vc-ex">Example</span></div>
+            <div class="vc-b"><p class="vc-n">Harbour Street Salon</p><p class="vc-l">Bristol, UK</p><p class="vc-w">Cut and finish, or any amount</p><p class="vc-k">Gift voucher</p><p class="vc-a">&pound;50</p></div>
+          </div>
+        </div>
+      </figure>
+      <p class="small hero-cap">Examples only: these shops are made up, and each real shop sets its own amounts, designs and currency.</p>
+
+      <h2>For your <i>shop</i></h2>
+      <p class="sub">From sign-in to your first voucher design in a few minutes. Each step says whether it works today.</p>
+      <ol class="steps">
+        <li><span class="tag live">Live</span><b>Sign in with one tap</b><span>With bWalletX or Google. No password to make up. The first sign-in makes your account.</span></li>
+        <li><span class="tag live">Live</span><b>Create your shop</b><span>Your shop&rsquo;s name, page address, category and currency, saved as a draft.</span></li>
+        <li><span class="tag live">Live</span><b>Design your vouchers</b><span>Set amounts, treatments, offers and designs. Add a picture: your own photo, one made with AI, or a free photo from Unsplash.</span></li>
+        <li><span class="tag">Coming</span><b>Sell from your own page</b><span>Customers buy at bvoucherx.com/your-shop and pay by card through your own Stripe account, straight to your bank.</span></li>
+        <li><span class="tag">Coming</span><b>Check them at the counter</b><span>Staff open the scanner on a phone. It shows what&rsquo;s left and takes off what was spent, so a voucher can be spent a bit at a time.</span></li>
+      </ol>
+
+      <h2>Every kind of <i>shop</i></h2>
+      <p class="sub">If people give your shop as a present, it can sell vouchers.</p>
+      <ul class="shops">
+        <li><img src="/img/vouchers/salon-s.webp" srcset="/img/vouchers/salon-s.webp 176w, /img/vouchers/salon.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="A woman in a pink salon chair looking into a round mirror." width="176" height="176" loading="lazy" /><span>Salons</span></li>
+        <li><img src="/img/vouchers/cafe-s.webp" srcset="/img/vouchers/cafe-s.webp 176w, /img/vouchers/cafe.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="Two cups of coffee on a sunlit caf&eacute; counter." width="176" height="176" loading="lazy" /><span>Caf&eacute;s</span></li>
+        <li><img src="/img/vouchers/florist-s.webp" srcset="/img/vouchers/florist-s.webp 176w, /img/vouchers/florist.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="Tulips and peonies in buckets in a florist's window." width="176" height="176" loading="lazy" /><span>Florists</span></li>
+        <li><img src="/img/vouchers/bakery-s.webp" srcset="/img/vouchers/bakery-s.webp 176w, /img/vouchers/bakery.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="Croissants on a bakery counter in morning light." width="176" height="176" loading="lazy" /><span>Bakeries</span></li>
+        <li><img src="/img/vouchers/barber-s.webp" srcset="/img/vouchers/barber-s.webp 176w, /img/vouchers/barber.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="A leather barber's chair by a window." width="176" height="176" loading="lazy" /><span>Barbers</span></li>
+        <li><img src="/img/vouchers/bikes-s.webp" srcset="/img/vouchers/bikes-s.webp 176w, /img/vouchers/bikes.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="A road bike on a workbench in a bike workshop with tools on the wall." width="176" height="176" loading="lazy" /><span>Bike shops</span></li>
+        <li><img src="/img/vouchers/books-s.webp" srcset="/img/vouchers/books-s.webp 176w, /img/vouchers/books.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="Tall bookshelves and two armchairs in a bookshop." width="176" height="176" loading="lazy" /><span>Bookshops</span></li>
+        <li><img src="/img/vouchers/food-s.webp" srcset="/img/vouchers/food-s.webp 176w, /img/vouchers/food.webp 960w" sizes="(max-width: 560px) 46vw, 180px" alt="A candlelit restaurant table set for two." width="176" height="176" loading="lazy" /><span>Restaurants</span></li>
+      </ul>
+
+      <h2>Simple <i>pricing</i></h2>
+      <div class="price">
+        <p class="price-big">$20 a month. <i>No percentage fee.</i></p>
+        <p class="price-sub">Then $10 per 100 vouchers. Everything is paid up front, and nothing is billed at the end of the month.</p>
+        <dl>
+          <dt>10&cent;</dt><dd>per voucher sold. Your $20 covers the fees on 200 vouchers a month.</dd>
+          <dt>5&cent;</dt><dd>per transfer or resale.</dd>
+          <dt>Free</dt><dd>to redeem a voucher at your counter.</dd>
+          <dt>Your bank</dt><dd>Card payments go through your own Stripe account, straight to your bank. Card fees are Stripe&rsquo;s own.</dd>
+        </dl>
+      </div>
+      <p class="small">Prices in US dollars. Billing for the plan isn&rsquo;t switched on yet: you can sign up, create your shop and design vouchers before it is.</p>
+
+      <h2>Made for <i>bWalletX</i></h2>
+      <p class="sub">bVoucherX is part of the bWalletX family. Your wallet is your account.</p>
+      <div class="wx">
+        <div><span class="tag live">Live</span><b>Sign in with bWalletX</b><p>Shops sign in to bVoucherX with one tap in their wallet. No password.</p></div>
+        <div><span class="tag">Coming</span><b>Keep vouchers in your wallet</b><p>Buy a voucher and keep it in your bWalletX, so it never gets lost in an inbox.</p></div>
+        <div><span class="tag">Coming</span><b>Pay with bWalletX</b><p>Pay for vouchers on the bVoucherX market straight from your wallet.</p></div>
+      </div>
+
+      <h2 id="status">Where it is</h2>
+      <ul class="status">
+        <li><span class="tag live">Live</span>Sign in with bWalletX: one tap in your wallet</li>
+        <li><span class="tag live">Live</span>Sign in with Google</li>
+        <li><span class="tag live">Live</span>Create your shop: name, page address, category and currency, saved as a draft</li>
+        <li><span class="tag live">Live</span>The voucher editor: amounts, treatments, offers, designs and pictures</li>
+        <li><span class="tag">Coming</span>Connect Stripe, so card payments go straight to your bank</li>
+        <li><span class="tag">Coming</span>The plan: $20 a month, then $10 per 100 vouchers</li>
+        <li><span class="tag">Coming</span>Shop pages that sell vouchers, starting with a small group of local shops</li>
+        <li><span class="tag">Coming</span>Buying a voucher by card or with bWalletX</li>
+        <li><span class="tag">Coming</span>Sending a voucher as a gift by email or text, on the day you choose</li>
+        <li><span class="tag">Coming</span>The counter scanner on any phone, with spending a bit at a time</li>
+        <li><span class="tag">Coming</span>Keeping vouchers in bWalletX</li>
+        <li><span class="tag">Coming</span>The market, where shops sell their own vouchers</li>
+        <li><span class="tag">Coming</span>The exchange, where people resell vouchers they won&rsquo;t use, if the shop allows it</li>
+      </ul>
+      <p>We&rsquo;ll mark each line Live here when it switches on.</p>
+
+      <section class="end" aria-labelledby="end-h">
+        <img src="/img/vouchers/cafe.webp" alt="" width="960" height="600" loading="lazy" />
+        <div>
+          <h2 id="end-h">Your shop. Your <i>vouchers.</i></h2>
+          <p>Sign in with bWalletX or Google, set up your shop and design your first vouchers.</p>
+          <div class="cta">
+            <a class="go" href="https://bvoucherx.com/create">Start your shop <span aria-hidden="true">&rarr;</span></a>
+            <a class="alt" href="https://bvoucherx.com/shop/harbour-street-salon">See an example shop</a>
+          </div>
+        </div>
+      </section>
+
+      <a class="fam" href="/b-family"><img src="/logo.svg" alt="" width="34" height="30" /><div><b>Part of the bWalletX family</b><br /><span>See every b app and what works today &rarr;</span></div></a>
+      <p class="small">bVoucherX is in development and not selling vouchers yet: the list above shows what works today. A voucher is prepaid credit to spend at the shop that sold it. The shops shown are examples, and the photos are AI-made. bWalletX is in beta: test with small amounts. Questions: <a href="mailto:support@bwalletx.com">support@bwalletx.com</a></p>
+    </main>
+    <footer class="foot">
+      <div class="wrap">
+        <p><a href="/b-family">The b family</a> · <a href="https://bvoucherx.com">bvoucherx.com</a> · <a href="https://x.com/bWalletX" target="_blank" rel="noopener">@bWalletX on X</a> · <a href="/privacy.html">Privacy policy</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

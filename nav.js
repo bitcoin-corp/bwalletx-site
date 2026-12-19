@@ -109,7 +109,7 @@
           { label: 'Releases', href: '/releases' },
           { label: 'Roadmap', href: '/roadmap' }
         ] },
-      { key: 'bapps', label: 'bApps', href: '/bapps', icon: 1, pages: ['/bapps', '/bapps/bmovies', '/b-bots', '/services', '/b-market', '/bgitx', '/tickets', '/flick-off', '/tokenblaster'],
+      { key: 'bapps', label: 'bApps', href: '/bapps', icon: 1, pages: ['/bapps', '/bapps/bmovies', '/b-bots', '/services', '/b-market', '/bgitx', '/tickets', '/vouchers', '/flick-off', '/tokenblaster'],
         sub: [
           { label: 'All bApps', href: '/bapps', ov: 1 },
           { label: 'bBots', href: '/b-bots' },
@@ -135,6 +135,7 @@
           { label: 'tokenblaster', href: '/tokenblaster' },
           { label: 'bVaultX', href: 'https://bvaultx.com' },
           { label: 'bVideoX', href: 'https://bvideox.com' },
+          { label: 'bVoucherX', href: '/vouchers' },
           { label: 'bWalletX', href: '/get' },
           { label: 'bWriterX', href: 'https://bwriterx.com' },
           { label: 'b*X services', href: '/services' }
