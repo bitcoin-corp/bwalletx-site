@@ -327,6 +327,16 @@
       "permanent": false
     },
     {
+      "source": "/bvouchers",
+      "destination": "/vouchers",
+      "permanent": false
+    },
+    {
+      "source": "/bvoucherx",
+      "destination": "/vouchers",
+      "permanent": false
+    },
+    {
       "source": "/(.*)",
       "has": [
         {

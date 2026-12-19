@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>og-vouchers-v1</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+  /* Share card for bwalletx.com/vouchers (product type). bVoucherX, part of the bWalletX family.
+     Render at 1200x630: chrome-headless-shell --window-size=1200,630 --screenshot=og-vouchers-v1.png file://…/og-vouchers-v1.html
+     Photo: bVoucherX's florist shop photo (AI-made, from bvoucherx.com/img/shops). The voucher is an EXAMPLE from a made-up shop. */
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; color: #f4f1e8; font-family: 'Space Grotesk', sans-serif; background: #050505; }
+  .bg { position: absolute; inset: -40px; background: url(../../img/vouchers/florist.webp) center / cover; filter: blur(26px) brightness(.32) saturate(1.1); }
+  .tint { position: absolute; inset: 0;
+    background:
+      radial-gradient(560px 420px at 880px 300px, rgba(255,92,141,.16), transparent 70%),
+      radial-gradient(420px 320px at 160px 560px, rgba(245,184,0,.10), transparent 70%),
+      linear-gradient(90deg, rgba(5,5,5,.92) 0%, rgba(5,5,5,.78) 48%, rgba(5,5,5,.35) 100%); }
+  .mark { position: absolute; left: 72px; top: 62px; display: flex; align-items: center; gap: 14px; font: 700 32px/1 'Space Grotesk'; letter-spacing: -.01em; }
+  .mark img { width: 42px; height: 38px; }
+  .mark .x { color: #FF5C8D; }
+  .mark .fam { margin-left: 8px; font: 500 20px/1 'Space Grotesk'; color: #b9b5aa; letter-spacing: 0; }
+  .mark .fam b { color: #F5B800; font-weight: 700; }
+  .eye { position: absolute; left: 74px; top: 150px; font: 700 18px/1 'Space Grotesk'; letter-spacing: .16em; color: #FF7BA3; }
+  h1 { position: absolute; left: 70px; top: 182px; margin: 0; width: 560px; font: 700 76px/1 'Space Grotesk'; letter-spacing: -.045em; }
+  h1 em { font-style: normal; color: #F5B800; }
+  .pill { position: absolute; left: 72px; top: 452px; font: 700 26px/1 'Space Grotesk'; padding: 18px 30px; border-radius: 999px; background: linear-gradient(135deg, #ffd24d, #eab300); color: #0a0a0a; box-shadow: 0 12px 30px -10px rgba(245,184,0,.6); }
+  .url { position: absolute; left: 74px; bottom: 46px; font: 500 24px/1 'Space Grotesk'; color: #c9c5ba; }
+  .photo { position: absolute; left: 676px; top: 64px; width: 452px; height: 452px; border-radius: 26px; overflow: hidden; border: 2px solid rgba(245,184,0,.7); box-shadow: 0 40px 80px -24px rgba(0,0,0,.95); }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 28% 50%; }
+  .vc { position: absolute; left: 596px; top: 296px; width: 336px; border-radius: 22px; overflow: hidden; background: #0c0c0e; border: 1.5px solid rgba(255,92,141,.6); box-shadow: 0 36px 70px -18px rgba(0,0,0,.95); transform: rotate(-5deg); }
+  .vc-b { padding: 20px 22px 20px; }
+  .vc-top { display: flex; justify-content: space-between; align-items: center; font: 600 13px/1 'IBM Plex Mono', monospace; letter-spacing: .12em; color: #b9b5aa; }
+  .vc-ex { padding: 5px 10px; border-radius: 99px; border: 1px solid #ffffff40; color: #f1ede3; }
+  .vc-n { margin: 14px 0 0; font: 700 28px/1.1 'Space Grotesk'; color: #fff; letter-spacing: -.02em; }
+  .vc-w { margin: 6px 0 0; font: 500 18px/1.3 'Space Grotesk'; color: #cfcabd; }
+  .vc-k { margin: 16px 0 2px; font: 600 14px/1 'IBM Plex Mono', monospace; letter-spacing: .14em; color: #FF7BA3; }
+  .vc-a { margin: 0; font: 700 52px/1 'Space Grotesk'; letter-spacing: -.03em; color: #fff; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="tint"></div>
+  <div class="mark"><img src="../../logo.svg" alt=""><span>bVoucher<span class="x">X</span></span><span class="fam">part of <b>bWalletX</b></span></div>
+  <div class="eye">FOR INDEPENDENT SHOPS</div>
+  <h1>Gift vouchers for the shops <em>you love.</em></h1>
+  <div class="pill">Start your shop &rarr;</div>
+  <div class="url">bwalletx.com/vouchers</div>
+  <div class="photo"><img src="../../img/vouchers/florist.webp" alt=""></div>
+  <div class="vc">
+    <div class="vc-b">
+      <div class="vc-top"><span>FLORIST</span><span class="vc-ex">EXAMPLE</span></div>
+      <p class="vc-n">Wild Stem Flowers</p>
+      <p class="vc-w">A bouquet a month for 3 months</p>
+      <p class="vc-k">GIFT VOUCHER</p>
+      <p class="vc-a">$120</p>
+    </div>
+  </div>
+</body>
+</html>
