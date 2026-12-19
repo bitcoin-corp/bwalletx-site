@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Bitcoin by text</title>
     <link rel="canonical" href="https://bwalletx.com/sms" />
-    <meta name="description" content="Link your phone number to your bWalletX wallet and send money by text. The recipient gets a claim link; unclaimed funds come back to you. Customers can text a business agent too. In build." />
+    <meta name="description" content="Link your phone number to your bWalletX wallet and send money by text. The recipient gets a claim link; unclaimed money can be taken back. Customers can text a business agent too. In build." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://bwalletx.com/sms" />
     <meta property="og:site_name" content="bWalletX" />
     <meta property="og:title" content="Bitcoin by text." />
-    <meta property="og:description" content="Send money to any phone number. They tap a link to claim it; if they don't, it comes back to you. In build." />
+    <meta property="og:description" content="Send bitcoin to a UK mobile number. They tap a link to claim it; if they don't, you take it back. In build." />
     <meta property="og:image" content="https://bwalletx.com/og-sms-v1.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -18,7 +18,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@bWalletX" />
     <meta name="twitter:title" content="Bitcoin by text." />
-    <meta name="twitter:description" content="Send money to any phone number. They tap a link to claim it; if they don't, it comes back to you. In build." />
+    <meta name="twitter:description" content="Send bitcoin to a UK mobile number. They tap a link to claim it; if they don't, you take it back. In build." />
     <meta name="twitter:image" content="https://bwalletx.com/og-sms-v1.png" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="theme-color" content="#f7f6f2" />
@@ -240,15 +240,14 @@
           <div>
             <p class="num">SMS <b>In build</b></p>
             <h1>Bitcoin by text.</h1>
-            <p class="lede">Send money to any phone number. They tap a link to claim it. If they don&rsquo;t, it comes back to you.</p>
-            <p class="sub">This is in build and not live yet. The list at the bottom shows where it stands.</p>
+            <p class="lede">Send bitcoin to a UK mobile number. They tap a link to claim it. If they don&rsquo;t, you take it back.</p>
+            <p class="sub">This is in build and not live yet: no texts are being sent. UK mobile numbers only at first. The list at the bottom shows where it stands.</p>
             <div class="cta"><a class="pri" href="#how">How it works</a><a class="sec" href="#status">What&rsquo;s live</a></div>
           </div>
           <div>
             <div class="smsph" role="img" aria-label="An example text message with a claim link">
               <span class="who">Text message</span>
-              <div class="bub">Sam sent you &pound;5 with bWalletX. Tap to claim: <span class="lnk">bwalletx.com/c/&hellip;</span></div>
-              <div class="bub u">Claimed, thanks!</div>
+              <div class="bub">$sam sent you 5,000 sats of bitcoin with bWalletX. Collect: <span class="lnk">web.bwalletx.com/claim/t/&hellip;</span> Expires in 14 days. Not for you? Open it to stop texts.</div>
             </div>
           </div>
         </div>
@@ -259,9 +258,9 @@
           <p class="num">01 / 04 &nbsp;How it works</p>
           <h2>Phone number in, money out.</h2>
           <div class="specs">
-            <article class="spec"><p class="lbl sno">Step 1</p><h3>Verify your number</h3><ul><li>We text you a code</li><li>Your number links to your wallet as a private fingerprint, not stored in plain text</li></ul></article>
-            <article class="spec"><p class="lbl sno">Step 2</p><h3>Send by text</h3><ul><li>Pick any phone number and an amount</li><li>They get a text with a claim link</li></ul></article>
-            <article class="spec"><p class="lbl sno">Step 3</p><h3>They claim, or it comes back</h3><ul><li>Tap the link and claim into a wallet</li><li>Unclaimed funds return to you</li><li>We never hold the money</li></ul></article>
+            <article class="spec"><p class="lbl sno">Step 1</p><h3>Verify your number</h3><ul><li>We text you a code</li><li>Your number links to your wallet as a private fingerprint, not stored in plain text</li><li>Only verified senders can send by text</li></ul></article>
+            <article class="spec"><p class="lbl sno">Step 2</p><h3>Send by text</h3><ul><li>Pick a UK mobile number (07&hellip;) and an amount, up to 0.1 BSV</li><li>They get a short text from BWALLETX with a claim link: your $handle and the amount, nothing else</li></ul></article>
+            <article class="spec"><p class="lbl sno">Step 3</p><h3>They claim, or it comes back</h3><ul><li>Tap the link and claim into a wallet</li><li>Unclaimed after 14 days? Take it back from your wallet</li><li>We never hold the money: it sits on a one-time key that only your wallet and the link have. To send the text, that key passes through our server and the text provider once; it is never stored or logged</li></ul></article>
           </div>
         </div>
       </section>
@@ -280,8 +279,8 @@
           <h2>Your number stays yours.</h2>
           <ul class="status">
             <li><span class="pill nums">01</span><span>Your number is stored as a private fingerprint, never shown to other users.</span></li>
-            <li><span class="pill nums">02</span><span>We only text people you choose to send to.</span></li>
-            <li><span class="pill nums">03</span><span>Reply STOP to any of our texts to opt out.</span></li>
+            <li><span class="pill nums">02</span><span>We only text people you choose to send to, with limits per sender and per number.</span></li>
+            <li><span class="pill nums">03</span><span>Our texts come from the name BWALLETX, which can&rsquo;t take replies. To stop money texts, open the link in any of them and tap &ldquo;Stop texts&rdquo;. Only the person texted can do this, and only they can turn texts back on, from bWalletX with their number verified.</span></li>
             <li><span class="pill nums">04</span><span>You can unlink your number from the wallet at any time.</span></li>
           </ul>
         </div>
@@ -292,11 +291,12 @@
           <p class="num">04 / 04 &nbsp;What&rsquo;s live</p>
           <h2>Where things stand.</h2>
           <ul class="status">
-            <li><span class="pill soon">Coming</span><span>Verify your phone number (in build)</span></li>
-            <li><span class="pill soon">Coming</span><span>Send by text with a claim link</span></li>
-            <li><span class="pill soon">Coming</span><span>Unclaimed funds return to you</span></li>
+            <li><span class="pill soon">Coming</span><span>Verify your phone number (built, in review, switched off)</span></li>
+            <li><span class="pill soon">Coming</span><span>Send by text with a claim link, UK mobiles only (built, in review, switched off)</span></li>
+            <li><span class="pill soon">Coming</span><span>Take back unclaimed money from your wallet (built, in review, switched off)</span></li>
+            <li><span class="pill soon">Coming</span><span>Stop texts from the link in any text (built, in review, switched off)</span></li>
+            <li><span class="pill soon">Coming</span><span>Text sending approved by our SMS provider</span></li>
             <li><span class="pill soon">Coming</span><span>Text a business&rsquo;s agent</span></li>
-            <li><span class="pill soon">Coming</span><span>STOP to opt out</span></li>
           </ul>
         </div>
       </section>
