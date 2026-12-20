@@ -740,7 +740,7 @@
       "statusCode": 302
     },
     {
-      "source": "/download/:file(bwalletx-desktop(?!-5\\.2\\.33-mac\\.dmg$)[^/]*\\.dmg)",
+      "source": "/download/:file(bwalletx-desktop(?!-5\\.2\\.32-mac\\.dmg$)[^/]*\\.dmg)",
       "destination": "/download/bwalletx-desktop-5.2.32-mac.dmg",
       "statusCode": 302
     },
