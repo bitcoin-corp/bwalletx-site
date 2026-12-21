@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "date": "2026-12-21",
+   "title": "bWalletX 5.2.76: Your gift vouchers in the wallet · Tick boxes you can see",
+   "summary": "A Vouchers card on the wallet home shows your bVoucherX gift vouchers: the shop, the value, the use-by date and the code with its QR. Approval sheets put any box that needs your tick at the top, above the button, so you can see what you are leaving out before you tap.",
+   "url": "/releases#v5.2.76",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-16",
    "title": "bWalletX 5.2.75: Sites ask every time · Block means blocked",
