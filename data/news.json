@@ -3,6 +3,14 @@
  "items": [
   {
    "date": "2026-12-24",
+   "title": "bWalletX 5.2.79: A public room for every token · Message a verified issuer",
+   "summary": "Every token in the Market now has a chat button that opens its public room. Where we can verify who issued a token, you can message them from its page.",
+   "url": "/releases#v5.2.79",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-12-24",
    "title": "bWalletX 5.2.78: Your accounts on every device · Locked with your own key",
    "summary": "New: “Keep my accounts on all my devices”, in the account menu. Your accounts are locked on your device with your main account’s key before the copy is saved, so we can’t read it.",
    "url": "/releases#v5.2.78",
