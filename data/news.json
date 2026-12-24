@@ -3,6 +3,14 @@
  "items": [
   {
    "date": "2026-12-24",
+   "title": "bWalletX 5.2.78: Your accounts on every device · Locked with your own key",
+   "summary": "New: “Keep my accounts on all my devices”, in the account menu. Your accounts are locked on your device with your main account’s key before the copy is saved, so we can’t read it.",
+   "url": "/releases#v5.2.78",
+   "x": null,
+   "source": "release"
+  },
+  {
+   "date": "2026-12-24",
    "title": "bWalletX 5.2.77: Pay yourself: counts on each device · Copies numbered 7 of 1,000",
    "summary": "If you paid yourself, one device could leave that money out of its balance while your other device showed it. When you mint more than 25 copies of a picture, each copy now has its own number, such as “7 of 1,000”.",
    "url": "/releases#v5.2.77",

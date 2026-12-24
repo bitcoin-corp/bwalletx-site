@@ -59,7 +59,7 @@ Google needs 12 Android testers for 14 days before we can go public. Takes a min
 
 Already using the direct APK? You can keep it; the Play version installs separately, so you can have both.
 
-[Download APK (beta) ↓](https://bwalletx.com/download/bwalletx-android-5.2.77.apk)
+[Download APK (beta) ↓](https://bwalletx.com/download/bwalletx-android-5.2.78.apk)
 
 It isn't on Google Play yet, so install it by hand. (The store edition, bWallet, is in a Google Play internal test: see [/testers/bwallet/android](https://bwalletx.com/testers/bwallet/android).)
 
@@ -67,13 +67,13 @@ It isn't on Google Play yet, so install it by hand. (The store edition, bWallet,
 
 - If Android asks, allow your browser to install unknown apps (Settings › Apps › your browser › Install unknown apps).
 
-- Open `bwalletx-android-5.2.77.apk` and tap Install.
+- Open `bwalletx-android-5.2.78.apk` and tap Install.
 
 - Open bWalletX and create or restore your wallet.
 
 Updating from an older version? Install over the top and your wallet stays. If Android says the app can't be updated, don't uninstall yet: email support@bwalletx.com first. Uninstalling deletes this phone's wallet data, and until our next update some recent change from Store and room payments is recorded only there.
 
-Version 5.2.77 beta · 23.6 MB · Android 7+ · SHA-256 591d9ef78bd3a02d9307f225fa490e46afb1475689f29c3590710033884910f9
+Version 5.2.78 beta · 23.6 MB · Android 7+ · SHA-256 8bc30a82bb750ccd3b1316b73bd89564a619ae427f79c56253532d38eb107df2
 
 Also: [Chrome extension](https://bwalletx.com/extension) · [Developers](https://bwalletx.com/developers)
 
@@ -267,7 +267,7 @@ b is us
 
 Talking to b means talking to our team. b is the bWalletX team’s assistant: an AI model (Claude, from Anthropic) run by our server at The Bitcoin Corporation Ltd, answering on our behalf. When something breaks or confuses you, telling b is the quickest way for it to reach us. We read those conversations and fix things quickly. [Watch the film](https://bwalletx.com/talk-to-b).
 
-Your chats with b. Chats with b aren’t secret from us, because b is us. They travel encrypted over HTTPS, and our team reads them so we can help you. Your keys and 12 words are different: they never leave your device.
+Your chats with b. Chats with b aren’t secret from us, because b is us. They travel encrypted over HTTPS, and our team reads them so we can help you. Your keys and 12 words are different: b never gets them.
 
 What we keep. Your conversations with b, on our server, for up to 180 days. Only our team and our server can read them, and each message is also sent to our AI provider (Anthropic) to write b’s reply. We never sell conversations, and we don’t use them for advertising.
 
@@ -2898,7 +2898,7 @@ Security issues that are still being fixed are not listed, for your safety. If y
 ## Report a bug
 
 What happened?
-Device and app version (for example iPhone 15, 5.2.77)
+Device and app version (for example iPhone 15, 5.2.78)
 Email (optional, if you’d like a reply)
 
 Leave this empty
@@ -4632,7 +4632,7 @@ From the Chrome Web Store. Works in Brave too. It updates itself, so there is no
 
 For testers: each new version before the Web Store has reviewed it. You install it by hand and update it by hand.
 
-[Download the latest build (.zip) ↓](https://bwalletx.com/download/bwalletx-extension-5.2.77.zip)
+[Download the latest build (.zip) ↓](https://bwalletx.com/download/bwalletx-extension-5.2.78.zip)
 
 Two separate wallets. The Web Store version and the direct build are different installs, and each keeps its own wallet. If you switch, write down your recovery words first and restore them in the new one. Never click Remove on the old one until you have: removing an extension deletes its wallet's records.
 
@@ -4640,7 +4640,7 @@ Updating the direct build? Unzip the new version, press Load unpacked on `chrome
 
 To install the direct build:
 
-- Unzip `bwalletx-extension-5.2.77.zip`.
+- Unzip `bwalletx-extension-5.2.78.zip`.
 
 - Open `chrome://extensions` in Chrome.
 
@@ -4654,7 +4654,7 @@ To install the direct build:
 
 Same extension, same file. Brave runs Chrome extensions, so:
 
-- Unzip `bwalletx-extension-5.2.77.zip`.
+- Unzip `bwalletx-extension-5.2.78.zip`.
 
 - Open `brave://extensions` in Brave.
 
@@ -4664,7 +4664,7 @@ Same extension, same file. Brave runs Chrome extensions, so:
 
 - Pin bWalletX from the puzzle-piece menu, click it, and create or restore your wallet.
 
-Version 5.2.77 beta · SHA-256 71ae8c385dc02a60f40ae7e125d52f9b9caca6f6a14df3e9b233e4397780baac · Source: [github.com/bitcoin-corp/bwallet](https://github.com/bitcoin-corp/bwallet)
+Version 5.2.78 beta · SHA-256 b7e2f800a225bd601fea0092ef6d18dc1dc44ee02b873526dac35bb0b2f29adf · Source: [github.com/bitcoin-corp/bwallet](https://github.com/bitcoin-corp/bwallet)
 
 ---
 
@@ -5207,8 +5207,8 @@ Source: https://bwalletx.com/get
 
 The full bWalletX on every device. bWalletX is a [BRC-100](https://github.com/bitcoin-sv/BRCs/blob/master/wallet/0100.md) wallet: it implements the BRC-100 wallet interface, so any app or site built on the standard can connect to it. Your keys stay on your device.
 
-[AndroidAPK download · v5.2.77 beta](https://bwalletx.com/android)
-[ChromeExtension · Web Store v5.2.75 · direct v5.2.77](https://bwalletx.com/extension)
+[AndroidAPK download · v5.2.78 beta](https://bwalletx.com/android)
+[ChromeExtension · Web Store v5.2.75 · direct v5.2.78](https://bwalletx.com/extension)
 [WebOpen in your browser](https://web.bwalletx.com)
 [iPhoneWeb app · install from Safari, no App Store](https://bwalletx.com/iphone)
 
@@ -6016,7 +6016,7 @@ holds your coins, pays and locks, and opens the chat room for every token you ho
 One app on the web, Chrome, Android and iPhone. The App Store and Google Play builds are the same
 bWalletX. Google Play is in a closed test, and the App Store is not submitted yet.
 
-Android · Download APK (beta)v5.2.77 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.77 beta · zip + install steps](https://bwalletx.com/extension)
+Android · Download APK (beta)v5.2.78 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.78 beta · zip + install steps](https://bwalletx.com/extension)
 
 [▶Watch the explainer · 1 min](https://bwalletx.com/video)
 
@@ -6028,11 +6028,11 @@ How to sideload on Android
 Tap Download APK (beta). If Android asks, allow your browser to install unknown apps
 (Settings › Apps › your browser › Install unknown apps).
 
-- Open the downloaded `bwalletx-android-5.2.77.apk` and tap Install.
+- Open the downloaded `bwalletx-android-5.2.78.apk` and tap Install.
 
 -
 Optional but recommended: check the SHA-256 checksum matches
-`591d9ef78bd3a02d9307f225fa490e46afb1475689f29c3590710033884910f9
+`8bc30a82bb750ccd3b1316b73bd89564a619ae427f79c56253532d38eb107df2
 
 Beta software. Use small amounts and back up your recovery phrase. Only install the APK from this site or
 the official GitHub release.
@@ -6050,7 +6050,7 @@ a balance.
 
 The real wallet home screen (web app, test wallet).
 
-Live in 5.2.77
+Live in 5.2.78
 
 ## What you can do today.
 
@@ -6068,7 +6068,7 @@ Each one is in the current bWalletX beta. Tap for how it works.
 [LiveExchangeTokens, NFTs and $HANDLE tokens wallet to wallet, plus the 3D market.](https://bwalletx.com/exchange)
 [LiveLaunchpadBuy and sell TokenBlaster coins from the Exchange.](https://bwalletx.com/launchpad)
 
-Live in 5.2.77
+Live in 5.2.78
 
 ## New in the wallet.
 
@@ -6241,7 +6241,7 @@ Sign up on bwallet.space to test bWalletX on iPhone and get new Android builds a
 
 Currently in beta.
 
-Android · Download APK (beta)v5.2.77 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.77 beta · zip + install steps](https://bwalletx.com/extension)
+Android · Download APK (beta)v5.2.78 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.78 beta · zip + install steps](https://bwalletx.com/extension)
 
 [Download on theApp StorebWallet · not submitted yet](https://bwalletx.com/#waitlist)[GET IT ONGoogle PlaybWallet · Play internal testing](https://bwalletx.com/#waitlist)
 
@@ -7243,6 +7243,11 @@ Latest: 24 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog)
 [December 2026](#december-2026)[November 2026](#november-2026)[October 2026](#october-2026)[September 2026](#september-2026)
 
 ## December 2026
+
+-
+24 Dec 2026
+[bWalletX 5.2.78: Your accounts on every device · Locked with your own key](https://bwalletx.com/releases#v5.2.78)
+New: “Keep my accounts on all my devices”, in the account menu. Your accounts are locked on your device with your main account’s key before the copy is saved, so we can’t read it.
 
 -
 24 Dec 2026
@@ -8468,6 +8473,13 @@ Every bWalletX release and what it added, newest first.
 Each release ships to the Android APK, the Chrome extension and the web wallet. Android also goes to Google Play internal testing. The App Store build is not yet submitted.
 
 [Download bWalletX](https://bwalletx.com/download)
+
+## 5.2.78 2026-12-24
+
+- New: “Keep my accounts on all my devices”, in the account menu. Turn it on with the same main account on your phone, Chrome and the web, and accounts you make on one appear on the others. It is off until you turn it on.
+- Your accounts are locked on your device with your main account’s key before the copy is saved, so we can’t read it. Anyone with your main account’s 12 words can open it, so keep those words safe.
+- While it is on, an account that goes missing from a device comes back at the next sync. One you delete yourself stays deleted there.
+- Agent accounts and pots arrive stopped on a new device until you resume them, so nothing is paid twice.
 
 ## 5.2.77 2026-12-24
 
@@ -12017,15 +12029,15 @@ Found a security hole? Don’t post it: send it to [b-Aware](https://bwalletx.co
 
 ## Where each version is
 
-A new version reaches each place at a different speed, because Apple and Google check some of them first. Latest: 5.2.77 (24 Dec 2026), [what’s new](https://bwalletx.com/releases#v5.2.77).
+A new version reaches each place at a different speed, because Apple and Google check some of them first. Latest: 5.2.78 (24 Dec 2026), [what’s new](https://bwalletx.com/releases#v5.2.78).
 
-- Web, Desktop, Chrome extension (direct), Android download (APK): the same day. Now on 5.2.77.
+- Web, Desktop, Chrome extension (direct), Android download (APK): the same day. Now on 5.2.78.
 
-- Android, Google Play test: 5.2.77 is with Google’s review; testers get it once it clears.
+- Android, Google Play test: 5.2.78 is with Google’s review; testers get it once it clears.
 
-- iPhone, App Store: 5.2.73 is waiting for Apple’s review; 5.2.77 is uploaded and goes to review next.
+- iPhone, App Store: 5.2.73 is waiting for Apple’s review; 5.2.78 is uploaded and goes to review next.
 
-- Chrome Web Store: 5.2.76 is live; 5.2.77 is with Google’s review.
+- Chrome Web Store: 5.2.76 is live; 5.2.78 is with Google’s review.
 
 - App Store and Play Store: not out yet. bWallet’s first store release is being prepared; testers hear first.
 
@@ -16634,11 +16646,11 @@ The full developer guides live at [docs.bwalletx.com](https://docs.bwalletx.com/
 
 ## Get bWalletX to test with
 
-Install the wallet you'll connect to (version 5.2.77 beta). Checksums are on each download page.
+Install the wallet you'll connect to (version 5.2.78 beta). Checksums are on each download page.
 
-- [Chrome / Brave extension (zip)](https://bwalletx.com/download/bwalletx-extension-5.2.77.zip) · [install steps](https://bwalletx.com/extension)
+- [Chrome / Brave extension (zip)](https://bwalletx.com/download/bwalletx-extension-5.2.78.zip) · [install steps](https://bwalletx.com/extension)
 
-- [Android APK](https://bwalletx.com/download/bwalletx-android-5.2.77.apk) · [install steps](https://bwalletx.com/android)
+- [Android APK](https://bwalletx.com/download/bwalletx-android-5.2.78.apk) · [install steps](https://bwalletx.com/android)
 
 - [Web app](https://web.bwalletx.com) · [iPhone](https://bwalletx.com/iphone)
 
@@ -17147,7 +17159,7 @@ Scopes: `openid` (identity key), `profile` ($name and paymail), `bitsign` (bit-s
 
 - Live auth.bwalletx.com server: discovery, `/authorize`, `/token`, `/userinfo` and JWKS
 
-- Live The approval sheet in bWalletX: phone, web wallet and Chrome extension (bWalletX 5.2.77)
+- Live The approval sheet in bWalletX: phone, web wallet and Chrome extension (bWalletX 5.2.78)
 
 - Coming Self-serve app registration
 
@@ -22188,7 +22200,7 @@ Source: https://bwalletx.com/privacy
 
 # Privacy Policy
 
-bWalletX (Beta) · Effective 6 October 2026 · Updated 15 November 2026
+bWalletX (Beta) · Effective 6 October 2026 · Updated 24 December 2026
 
 bWalletX is published by The Bitcoin Corporation Ltd and is based on the open-source Yours Wallet (MIT licence).
 It is not made, reviewed or endorsed by the Yours Wallet authors. This policy covers bWalletX (the full-feature
@@ -22196,8 +22208,9 @@ app, Chrome extension and web wallet) and bWallet, the edition on the App Store 
 
 ## Summary
 
-bWalletX is non-custodial: your private keys and recovery phrase never leave your device, and we can't move your
-money. To run chat, names, contacts and calls, our own service (bChatX, operated by The Bitcoin Corporation
+bWalletX is non-custodial: you hold your private keys and recovery phrase, and we can't see them or move your
+money. They leave your device only as an encrypted copy, and only if you turn on
+[account syncing](#sync) or use a [passkey](#passkey). To run chat, names, contacts and calls, our own service (bChatX, operated by The Bitcoin Corporation
 Ltd) keeps the data listed under
 [What our service keeps](#service), linked to your wallet's identity key. If you use bChat on a
 phone, our push server also keeps your device's push token and notification settings so it can notify you (see
@@ -22304,7 +22317,7 @@ can delete your account and this data from Settings (Delete account), or by cont
 b is the bWalletX team's assistant: an AI model (Claude, from Anthropic) run by our server at The Bitcoin
 Corporation Ltd, answering on our behalf. When you talk to b, you are talking to our company. Chats with b aren't
 secret from us, because b is us. They travel encrypted over HTTPS, and our team reads them so we can help you.
-Your keys and 12 words are different: they never leave your device.
+Your keys and 12 words are different: b never gets them.
 
 - Free and paid alike: all of this applies the same way, whether a message came from your free allowance or you paid for it.
 
@@ -22385,6 +22398,16 @@ The copy is kept on your device and in the recovery file you save, and our servi
 encrypted data, without any device label or wallet address, so you can restore on a new device. We can't read
 it. Removing the passkey in Settings deletes the copy on your device. To ask us to delete the server copy, email
 [support@bwalletx.com](mailto:support@bwalletx.com).
+
+## Keeping your accounts on all your devices
+
+This is off until you turn on “Keep my accounts on all my devices”. When it's on, your wallet encrypts
+your other accounts (their recovery phrases or keys, addresses, names, and agent and pot settings) on your device
+with your main account's key, and our server keeps one encrypted copy with that account's public key, a version
+number and dates. We can't read it. Your main account's own recovery phrase and your password are never in it.
+Anyone who has your main account's 12 words can open the copy, so keep those words safe. To delete the copy, turn
+the feature off and choose to delete the saved copy. Our database backups can hold the encrypted copy for a while
+after that.
 
 ## Notifications
 

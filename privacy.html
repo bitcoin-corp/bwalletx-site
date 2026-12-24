@@ -81,7 +81,7 @@
     <main>
       <p><a href="/">← bWalletX</a></p>
       <h1>Privacy Policy</h1>
-      <p class="meta">bWalletX (Beta) · Effective 6 October 2026 · Updated 15 November 2026</p>
+      <p class="meta">bWalletX (Beta) · Effective 6 October 2026 · Updated 24 December 2026</p>
 
       <p class="notice">
         bWalletX is published by The Bitcoin Corporation Ltd and is based on the open-source Yours Wallet (MIT licence).
@@ -91,8 +91,9 @@
 
       <h2>Summary</h2>
       <p>
-        bWalletX is non-custodial: your private keys and recovery phrase never leave your device, and we can't move your
-        money. To run chat, names, contacts and calls, our own service (bChatX, operated by The Bitcoin Corporation
+        bWalletX is non-custodial: you hold your private keys and recovery phrase, and we can't see them or move your
+        money. They leave your device only as an encrypted copy, and only if you turn on
+        <a href="#sync">account syncing</a> or use a <a href="#passkey">passkey</a>. To run chat, names, contacts and calls, our own service (bChatX, operated by The Bitcoin Corporation
         Ltd) keeps the data listed under
         <a href="#service">What our service keeps</a>, linked to your wallet's identity key. If you use bChat on a
         phone, our push server also keeps your device's push token and notification settings so it can notify you (see
@@ -202,7 +203,7 @@
         b is the bWalletX team's assistant: an AI model (Claude, from Anthropic) run by our server at The Bitcoin
         Corporation Ltd, answering on our behalf. When you talk to b, you are talking to our company. Chats with b aren't
         secret from us, because b is us. They travel encrypted over HTTPS, and our team reads them so we can help you.
-        Your keys and 12 words are different: they never leave your device.
+        Your keys and 12 words are different: b never gets them.
       </p>
       <ul>
         <li><b>Free and paid alike:</b> all of this applies the same way, whether a message came from your free allowance or you paid for it.</li>
@@ -283,6 +284,17 @@
         encrypted data, without any device label or wallet address, so you can restore on a new device. We can't read
         it. Removing the passkey in Settings deletes the copy on your device. To ask us to delete the server copy, email
         <a href="mailto:support@bwalletx.com">support@bwalletx.com</a>.
+      </p>
+
+      <h2 id="sync">Keeping your accounts on all your devices</h2>
+      <p>
+        This is off until you turn on &ldquo;Keep my accounts on all my devices&rdquo;. When it's on, your wallet encrypts
+        your other accounts (their recovery phrases or keys, addresses, names, and agent and pot settings) on your device
+        with your main account's key, and our server keeps one encrypted copy with that account's public key, a version
+        number and dates. We can't read it. Your main account's own recovery phrase and your password are never in it.
+        Anyone who has your main account's 12 words can open the copy, so keep those words safe. To delete the copy, turn
+        the feature off and choose to delete the saved copy. Our database backups can hold the encrypted copy for a while
+        after that.
       </p>
 
       <h2 id="push">Notifications</h2>
