@@ -1,6 +1,6 @@
 # bWalletX: full site text
 
-Generated 2026-12-24 from https://bwalletx.com. Source pages are linked above each section.
+Generated 2026-12-25 from https://bwalletx.com. Source pages are linked above each section.
 
 ---
 
@@ -59,7 +59,7 @@ Google needs 12 Android testers for 14 days before we can go public. Takes a min
 
 Already using the direct APK? You can keep it; the Play version installs separately, so you can have both.
 
-[Download APK (beta) ↓](https://bwalletx.com/download/bwalletx-android-5.2.79.apk)
+[Download APK (beta) ↓](https://bwalletx.com/download/bwalletx-android-5.2.80.apk)
 
 It isn't on Google Play yet, so install it by hand. (The store edition, bWallet, is in a Google Play internal test: see [/testers/bwallet/android](https://bwalletx.com/testers/bwallet/android).)
 
@@ -67,13 +67,13 @@ It isn't on Google Play yet, so install it by hand. (The store edition, bWallet,
 
 - If Android asks, allow your browser to install unknown apps (Settings › Apps › your browser › Install unknown apps).
 
-- Open `bwalletx-android-5.2.79.apk` and tap Install.
+- Open `bwalletx-android-5.2.80.apk` and tap Install.
 
 - Open bWalletX and create or restore your wallet.
 
 Updating from an older version? Install over the top and your wallet stays. If Android says the app can't be updated, don't uninstall yet: email support@bwalletx.com first. Uninstalling deletes this phone's wallet data, and until our next update some recent change from Store and room payments is recorded only there.
 
-Version 5.2.79 beta · 23.6 MB · Android 7+ · SHA-256 165e71dbb416b09394c18eb9f787be29008bc21c5d7dd8598a60ad92234d6812
+Version 5.2.80 beta · 23.6 MB · Android 7+ · SHA-256 da27859da39581fd53423b26744793b2d1ab8395a8110e2f3b6f02be2ee7545f
 
 Also: [Chrome extension](https://bwalletx.com/extension) · [Developers](https://bwalletx.com/developers)
 
@@ -2898,7 +2898,7 @@ Security issues that are still being fixed are not listed, for your safety. If y
 ## Report a bug
 
 What happened?
-Device and app version (for example iPhone 15, 5.2.79)
+Device and app version (for example iPhone 15, 5.2.80)
 Email (optional, if you’d like a reply)
 
 Leave this empty
@@ -4632,7 +4632,7 @@ From the Chrome Web Store. Works in Brave too. It updates itself, so there is no
 
 For testers: each new version before the Web Store has reviewed it. You install it by hand and update it by hand.
 
-[Download the latest build (.zip) ↓](https://bwalletx.com/download/bwalletx-extension-5.2.79.zip)
+[Download the latest build (.zip) ↓](https://bwalletx.com/download/bwalletx-extension-5.2.80.zip)
 
 Two separate wallets. The Web Store version and the direct build are different installs, and each keeps its own wallet. If you switch, write down your recovery words first and restore them in the new one. Never click Remove on the old one until you have: removing an extension deletes its wallet's records.
 
@@ -4640,7 +4640,7 @@ Updating the direct build? Unzip the new version, press Load unpacked on `chrome
 
 To install the direct build:
 
-- Unzip `bwalletx-extension-5.2.79.zip`.
+- Unzip `bwalletx-extension-5.2.80.zip`.
 
 - Open `chrome://extensions` in Chrome.
 
@@ -4654,7 +4654,7 @@ To install the direct build:
 
 Same extension, same file. Brave runs Chrome extensions, so:
 
-- Unzip `bwalletx-extension-5.2.79.zip`.
+- Unzip `bwalletx-extension-5.2.80.zip`.
 
 - Open `brave://extensions` in Brave.
 
@@ -4664,7 +4664,7 @@ Same extension, same file. Brave runs Chrome extensions, so:
 
 - Pin bWalletX from the puzzle-piece menu, click it, and create or restore your wallet.
 
-Version 5.2.79 beta · SHA-256 6ebf96a4f8a1ace3693a91702dedc52b20ef85cbab6e126eca474a91bb30716d · Source: [github.com/bitcoin-corp/bwallet](https://github.com/bitcoin-corp/bwallet)
+Version 5.2.80 beta · SHA-256 08b7441d65c15630611d7d7fa69b06b8bb9a93f2f51b5b0689f70624268d206e · Source: [github.com/bitcoin-corp/bwallet](https://github.com/bitcoin-corp/bwallet)
 
 ---
 
@@ -5207,8 +5207,8 @@ Source: https://bwalletx.com/get
 
 The full bWalletX on every device. bWalletX is a [BRC-100](https://github.com/bitcoin-sv/BRCs/blob/master/wallet/0100.md) wallet: it implements the BRC-100 wallet interface, so any app or site built on the standard can connect to it. Your keys stay on your device.
 
-[AndroidAPK download · v5.2.79 beta](https://bwalletx.com/android)
-[ChromeExtension · Web Store v5.2.75 · direct v5.2.79](https://bwalletx.com/extension)
+[AndroidAPK download · v5.2.80 beta](https://bwalletx.com/android)
+[ChromeExtension · Web Store v5.2.75 · direct v5.2.80](https://bwalletx.com/extension)
 [WebOpen in your browser](https://web.bwalletx.com)
 [iPhoneWeb app · install from Safari, no App Store](https://bwalletx.com/iphone)
 
@@ -6016,7 +6016,7 @@ holds your coins, pays and locks, and opens the chat room for every token you ho
 One app on the web, Chrome, Android and iPhone. The App Store and Google Play builds are the same
 bWalletX. Google Play is in a closed test, and the App Store is not submitted yet.
 
-Android · Download APK (beta)v5.2.79 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.79 beta · zip + install steps](https://bwalletx.com/extension)
+Android · Download APK (beta)v5.2.80 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.80 beta · zip + install steps](https://bwalletx.com/extension)
 
 [▶Watch the explainer · 1 min](https://bwalletx.com/video)
 
@@ -6028,11 +6028,11 @@ How to sideload on Android
 Tap Download APK (beta). If Android asks, allow your browser to install unknown apps
 (Settings › Apps › your browser › Install unknown apps).
 
-- Open the downloaded `bwalletx-android-5.2.79.apk` and tap Install.
+- Open the downloaded `bwalletx-android-5.2.80.apk` and tap Install.
 
 -
 Optional but recommended: check the SHA-256 checksum matches
-`165e71dbb416b09394c18eb9f787be29008bc21c5d7dd8598a60ad92234d6812
+`da27859da39581fd53423b26744793b2d1ab8395a8110e2f3b6f02be2ee7545f
 
 Beta software. Use small amounts and back up your recovery phrase. Only install the APK from this site or
 the official GitHub release.
@@ -6050,7 +6050,7 @@ a balance.
 
 The real wallet home screen (web app, test wallet).
 
-Live in 5.2.79
+Live in 5.2.80
 
 ## What you can do today.
 
@@ -6068,7 +6068,7 @@ Each one is in the current bWalletX beta. Tap for how it works.
 [LiveExchangeTokens, NFTs and $HANDLE tokens wallet to wallet, plus the 3D market.](https://bwalletx.com/exchange)
 [LiveLaunchpadBuy and sell TokenBlaster coins from the Exchange.](https://bwalletx.com/launchpad)
 
-Live in 5.2.79
+Live in 5.2.80
 
 ## New in the wallet.
 
@@ -6241,7 +6241,7 @@ Sign up on bwallet.space to test bWalletX on iPhone and get new Android builds a
 
 Currently in beta.
 
-Android · Download APK (beta)v5.2.79 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.79 beta · zip + install steps](https://bwalletx.com/extension)
+Android · Download APK (beta)v5.2.80 beta · sideload[iPhone · Web appInstall from Safari · no App Store](https://bwalletx.com/iphone)[Chrome · Download extensionv5.2.80 beta · zip + install steps](https://bwalletx.com/extension)
 
 [Download on theApp StorebWallet · not submitted yet](https://bwalletx.com/#waitlist)[GET IT ONGoogle PlaybWallet · Play internal testing](https://bwalletx.com/#waitlist)
 
@@ -7238,11 +7238,16 @@ Source: https://bwalletx.com/news
 
 Short updates from bWalletX, newest first. Each one links to the full post, and to the post on [@bWalletX](https://x.com/bWalletX) where there is one.
 
-Latest: 24 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
+Latest: 25 Dec 2026. The whole story is on the [blog](https://bwalletx.com/blog); every wallet release is on [Releases](https://bwalletx.com/releases).
 
 [December 2026](#december-2026)[November 2026](#november-2026)[October 2026](#october-2026)[September 2026](#september-2026)
 
 ## December 2026
+
+-
+25 Dec 2026
+[bWalletX 5.2.80: Backups say what they save · Block works on every port](https://bwalletx.com/releases#v5.2.80)
+The backup screen now says plainly that your 12 words are not a full backup, and tells you when your backup file has saved. Blocking a site, or removing its permissions, now works whichever port the site uses.
 
 -
 24 Dec 2026
@@ -8478,6 +8483,15 @@ Every bWalletX release and what it added, newest first.
 Each release ships to the Android APK, the Chrome extension and the web wallet. Android also goes to Google Play internal testing. The App Store build is not yet submitted.
 
 [Download bWalletX](https://bwalletx.com/download)
+
+## 5.2.80 2026-12-25
+
+- The backup screen now says plainly that your 12 words are not a full backup, and tells you when your backup file has saved. Making a backup no longer changes which account is open.
+- Blocking a site, or removing its permissions, now works whichever port the site uses. It also ends any spending allowance it had.
+- If a site is asking for something when you switch account, that request is closed, so it can’t be approved on the wrong account.
+- If Max can’t send because your money is still being moved, it now says so and tells you nothing was sent.
+- On iPhone, signing in to a website from Safari takes you back to Safari, not the wallet’s own browser. The App Store gets this once Apple has reviewed it.
+- More checks when you restore a backup or import a key: an account already in your wallet is never written over. We recommend updating.
 
 ## 5.2.79 2026-12-24
 
@@ -12042,15 +12056,15 @@ Found a security hole? Don’t post it: send it to [b-Aware](https://bwalletx.co
 
 ## Where each version is
 
-A new version reaches each place at a different speed, because Apple and Google check some of them first. Latest: 5.2.79 (24 Dec 2026), [what’s new](https://bwalletx.com/releases#v5.2.79).
+A new version reaches each place at a different speed, because Apple and Google check some of them first. Latest: 5.2.80 (25 Dec 2026), [what’s new](https://bwalletx.com/releases#v5.2.80).
 
-- Web, Desktop, Chrome extension (direct), Android download (APK): the same day. Now on 5.2.79.
+- Web, Desktop, Chrome extension (direct), Android download (APK): the same day. Now on 5.2.80.
 
-- Android, Google Play test: 5.2.79 is with Google’s review; testers get it once it clears.
+- Android, Google Play test: 5.2.80 is with Google’s review; testers get it once it clears.
 
-- iPhone, App Store: 5.2.73 is waiting for Apple’s review; 5.2.79 is uploaded and goes to review next.
+- iPhone, App Store: 5.2.73 is waiting for Apple’s review; 5.2.80 is uploaded and goes to review next.
 
-- Chrome Web Store: 5.2.76 is live; 5.2.79 is with Google’s review.
+- Chrome Web Store: 5.2.76 is live; 5.2.80 is with Google’s review.
 
 - App Store and Play Store: not out yet. bWallet’s first store release is being prepared; testers hear first.
 
@@ -16659,11 +16673,11 @@ The full developer guides live at [docs.bwalletx.com](https://docs.bwalletx.com/
 
 ## Get bWalletX to test with
 
-Install the wallet you'll connect to (version 5.2.79 beta). Checksums are on each download page.
+Install the wallet you'll connect to (version 5.2.80 beta). Checksums are on each download page.
 
-- [Chrome / Brave extension (zip)](https://bwalletx.com/download/bwalletx-extension-5.2.79.zip) · [install steps](https://bwalletx.com/extension)
+- [Chrome / Brave extension (zip)](https://bwalletx.com/download/bwalletx-extension-5.2.80.zip) · [install steps](https://bwalletx.com/extension)
 
-- [Android APK](https://bwalletx.com/download/bwalletx-android-5.2.79.apk) · [install steps](https://bwalletx.com/android)
+- [Android APK](https://bwalletx.com/download/bwalletx-android-5.2.80.apk) · [install steps](https://bwalletx.com/android)
 
 - [Web app](https://web.bwalletx.com) · [iPhone](https://bwalletx.com/iphone)
 
@@ -17172,7 +17186,7 @@ Scopes: `openid` (identity key), `profile` ($name and paymail), `bitsign` (bit-s
 
 - Live auth.bwalletx.com server: discovery, `/authorize`, `/token`, `/userinfo` and JWKS
 
-- Live The approval sheet in bWalletX: phone, web wallet and Chrome extension (bWalletX 5.2.79)
+- Live The approval sheet in bWalletX: phone, web wallet and Chrome extension (bWalletX 5.2.80)
 
 - Coming Self-serve app registration
 

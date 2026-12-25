@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "date": "2026-12-25",
+   "title": "bWalletX 5.2.80: Backups say what they save · Block works on every port",
+   "summary": "The backup screen now says plainly that your 12 words are not a full backup, and tells you when your backup file has saved. Blocking a site, or removing its permissions, now works whichever port the site uses.",
+   "url": "/releases#v5.2.80",
+   "x": null,
+   "source": "release"
+  },
   {
    "date": "2026-12-24",
    "title": "bWalletX 5.2.79: A public room for every token · Message a verified issuer",
