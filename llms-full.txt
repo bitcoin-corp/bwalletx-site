@@ -4258,12 +4258,12 @@ New bWalletX Desktop · free in your browser
 Money, bMail, chat rooms, Spaces, bApps and Ask b, side by side on a big screen. No app store, no download. Open it and it’s your wallet.
 
 [Open bWalletX Desktop →](https://desktop.bwalletx.com/)
-[Download for Mac](https://bwalletx.com/download/bwalletx-desktop-5.2.32-mac.dmg)
+[Download for Mac](https://bwalletx.com/download/bwalletx-desktop-5.2.80-mac.dmg)
 [Install it as an app](#install)
 
 Chrome, Edge and Safari · your keys stay encrypted in your browser
 
-Mac app v5.2.32 · Apple silicon + Intel · macOS 11+ · 42.9 MB · signed and notarised · updates by downloading the new version for now (auto-update coming) · SHA-256 `d8789c3231ce4daa0f82e1d9ca82036ce08bac1b1a1c3805f827c8fc3963afd7`
+Mac app v5.2.80 · Apple silicon + Intel · macOS 11+ · 44.5 MB · signed and notarised · updates by downloading the new version for now (auto-update coming) · SHA-256 `a7c8ee0fe8dd2a949d99a2983062d0fbd672e31127c25f3c387a5a16b6c96b13`
 
 desktop.bwalletx.com
 
@@ -4338,7 +4338,7 @@ In Safari, choose File › Add to Dock. bWalletX Desktop opens like any other Ma
 MAC APP
 ### Download for Mac
 
-[bWalletX for Mac](https://bwalletx.com/download/bwalletx-desktop-5.2.32-mac.dmg) (v5.2.32, universal, macOS 11+). Open the DMG and drag bWalletX to Applications. It keeps its own wallet, so restore yours with its recovery phrase.
+[bWalletX for Mac](https://bwalletx.com/download/bwalletx-desktop-5.2.80-mac.dmg) (v5.2.80, universal, macOS 11+). Open the DMG and drag bWalletX to Applications. It keeps its own wallet, so restore yours with its recovery phrase.
 
 YOUR KEYS
 ### Encrypted in your browser
@@ -5215,10 +5215,10 @@ The full bWalletX on every device. bWalletX is a [BRC-100](https://github.com/bi
 DesktopbWalletX on a big screen: money, bMail, chat and Spaces side by side.
 
 [Open in your browser](https://web.bwalletx.com)
-[Download for Mac](https://bwalletx.com/download/bwalletx-desktop-5.2.32-mac.dmg)
+[Download for Mac](https://bwalletx.com/download/bwalletx-desktop-5.2.80-mac.dmg)
 
-Mac app v5.2.32 · Apple silicon + Intel · macOS 11+ · 42.9 MB · signed and notarised by Apple
-SHA-256 `d8789c3231ce4daa0f82e1d9ca82036ce08bac1b1a1c3805f827c8fc3963afd7`
+Mac app v5.2.80 · Apple silicon + Intel · macOS 11+ · 44.5 MB · signed and notarised by Apple
+SHA-256 `a7c8ee0fe8dd2a949d99a2983062d0fbd672e31127c25f3c387a5a16b6c96b13`
 Updates: download the new version for now (auto-update coming). It keeps its own wallet: restore yours with its recovery phrase.
 
 Install it as an app
@@ -8492,6 +8492,7 @@ Each release ships to the Android APK, the Chrome extension and the web wallet. 
 - If Max can’t send because your money is still being moved, it now says so and tells you nothing was sent.
 - On iPhone, signing in to a website from Safari takes you back to Safari, not the wallet’s own browser. The App Store gets this once Apple has reviewed it.
 - More checks when you restore a backup or import a key: an account already in your wallet is never written over. We recommend updating.
+- bWalletX for Mac is on 5.2.80 too, and will now come out with every release. If you have the old Mac app, [download the new one](https://bwalletx.com/get) and drag it over the old one in Applications.
 
 ## 5.2.79 2026-12-24
 
