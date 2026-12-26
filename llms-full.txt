@@ -539,7 +539,7 @@ bWallet's position. bWallet ships @bsv/sdk 2.8.11, wallet-toolbox-client 2.14.5 
 checks every message's originator against the browser-reported sender origin before any wallet call, verifies
 the OpNS covenant locally before broadcast, and refuses to abort an action the network may already have.
 
-Action for users: be on bWalletX 5.2.38 or later. The Chrome Web Store build is older (5.2.18) and does not have this fix yet; until it is updated, install the extension from [bwalletx.com/download](https://bwalletx.com/download).
+Action for users: be on bWalletX 5.2.38 or later. Every edition you can download now has this fix.
 
 ###
 6 July 2026 · createAction output redirection with remote storage (GHSA-36f9-7rg5-cpf8 / CVE-2026-56744)
@@ -3321,42 +3321,6 @@ Fixed 12 Oct 2026
 ## Security fixes
 
 Found by researchers under [b-Aware](https://bwalletx.com/b-Aware) and reported privately. We describe a security fix here only once it is live everywhere you can get bWalletX, so more will appear as releases reach every store. Keep your wallet up to date.
-
--
-
-### A blocked site could sometimes get back in
-Fixed in 5.2.80
-
-Block and Revoke now cover other versions of the same site’s address.
-
-Fixed 25 Dec 2026 · Security fix, reported under b-Aware
-
--
-
-### A message server could be paid without asking you
-Fixed in 5.2.80
-
-The wallet no longer pays message servers by itself.
-
-Fixed 25 Dec 2026 · Security fix, reported under b-Aware
-
--
-
-### Switching accounts with an approval open could save it to the wrong account
-Fixed in 5.2.80
-
-Open approvals now close when you switch account or lock.
-
-Fixed 25 Dec 2026 · Security fix, reported under b-Aware
-
--
-
-### A certificate issuer could charge you without showing a price
-Fixed in 5.2.77
-
-The wallet no longer pays certificate issuers at all.
-
-Fixed 24 Dec 2026 · Security fix, reported under b-Aware
 
 -
 
@@ -12546,7 +12510,7 @@ A new version reaches each place at a different speed, because Apple and Google 
 
 - iPhone, App Store: 5.2.73 is waiting for Apple’s review; 5.2.80 is uploaded and goes to review next.
 
-- Chrome Web Store: 5.2.76 is live; 5.2.80 is with Google’s review.
+- Chrome Web Store: 5.2.80 is live.
 
 - App Store and Play Store: not out yet. bWallet’s first store release is being prepared; testers hear first.
 
