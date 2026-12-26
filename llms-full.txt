@@ -2924,12 +2924,237 @@ In the app? Tap Report to b on any error screen instead.
 
 -
 
+### The web wallet can show 0 when there is money in it
+Investigating
+
+One person’s wallet showed the right balance on their phone and 0 on the web. We are looking into why.
+
+Reported 25 Dec 2026
+
+-
+
 ### The b button misbehaves when b disappears
 Investigating
 
 We are working out where and when it happens. If you see it, tell us what you tapped and on which device.
 
 Reported 22 Oct 2026
+
+-
+
+### Max said it sent when your money was still being moved
+Fixed in 5.2.80
+
+If Max can’t send yet, it now says so and tells you nothing was sent.
+
+Fixed 25 Dec 2026
+
+-
+
+### Making a backup could change which account was open
+Fixed in 5.2.80
+
+It no longer does, and the screen tells you when your backup file has saved.
+
+Fixed 25 Dec 2026
+
+-
+
+### The name screen opened twice after a restore
+Fixed in 5.2.79
+
+“Skip for now” now works the first time.
+
+Fixed 24 Dec 2026
+
+-
+
+### Money you paid yourself was missing from one device’s balance
+Fixed in 5.2.77
+
+It now counts on every device once the chain confirms it, and money hidden this way comes back by itself.
+
+Fixed 24 Dec 2026
+
+-
+
+### Names for sale on the 1Sat market had no price or Buy button
+Fixed in 5.2.72
+
+Both now show in the Name Store, Get your name and bMint.
+
+Fixed 14 Dec 2026
+
+-
+
+### You could be charged for a name that never arrived
+Fixed in 5.2.72
+
+You’re now charged only once the network has the new name. If it doesn’t arrive, nothing is charged and the screen says so.
+
+Fixed 14 Dec 2026
+
+-
+
+### Moving your wallet stuck on “wallet still loading”
+Fixed in 5.2.71
+
+It no longer gets stuck when the backup holds a coin with no transaction ID, and “Done” shows only when loading has really finished.
+
+Fixed 13 Dec 2026
+
+-
+
+### A site’s request failed if the wallet was locked
+Fixed in 5.2.70
+
+The request now waits while you unlock, then carries on.
+
+Fixed 12 Dec 2026
+
+-
+
+### BlastPad coins couldn’t be bought or sold in the wallet
+Fixed in 5.2.69
+
+It had stopped at the price since late October. It works again.
+
+Fixed 8 Dec 2026
+
+-
+
+### Payments sat on “Sending” for ever
+Fixed in 5.2.68
+
+After 20 seconds the wallet checks the chain and tells you: Sent, Nothing was sent, or Still sending.
+
+Fixed 7 Dec 2026
+
+-
+
+### “An integer is required” when copying your wallet to a device
+Fixed in 5.2.67
+
+Copying now works on the web and on phones.
+
+Fixed 6 Dec 2026
+
+-
+
+### Token rooms stuck on “opening…” on the web
+Fixed in 5.2.67
+
+They now open.
+
+Fixed 6 Dec 2026
+
+-
+
+### Tidying small coins could burn a token
+Fixed in 5.2.66
+
+The wallet no longer spends a token that arrived on a small coin.
+
+Fixed 5 Dec 2026
+
+-
+
+### Moving to a new device stopped on an old failed payment
+Fixed in 5.2.66
+
+It now carries on past it.
+
+Fixed 5 Dec 2026
+
+-
+
+### The wallet kept a website’s colours after you signed out
+Fixed in 5.2.64
+
+The Chrome extension now goes back to its own look.
+
+Fixed 27 Nov 2026
+
+-
+
+### Your balance showed $0 or the old amount after paying
+Fixed in 5.2.62
+
+Your balance, Send and MAX now use the fresh amount.
+
+Fixed 23 Nov 2026
+
+-
+
+### Delete account didn’t always finish
+Fixed in 5.2.62
+
+“Remove the wallet from this phone” now always finishes.
+
+Fixed 23 Nov 2026
+
+-
+
+### Sign in with bWalletX didn’t work on phone websites
+Fixed in 5.2.61
+
+It now brings you back to the site, signed in.
+
+Fixed 22 Nov 2026
+
+-
+
+### A payment that failed and later went through could count twice
+Fixed in 5.2.61
+
+It now counts once.
+
+Fixed 22 Nov 2026
+
+-
+
+### Sealing on bchatx.com said “You cancelled” after you allowed it
+Fixed in 5.2.60
+
+Sealing works again.
+
+Fixed 21 Nov 2026
+
+-
+
+### Phone, Chrome and web wallets showed different balances
+Fixed in 5.2.56
+
+They now agree, and payments that never went out come back on their own.
+
+Fixed 14 Nov 2026
+
+-
+
+### Two open tabs of the web wallet could overwrite each other
+Fixed in 5.2.56
+
+The web wallet now runs in one active tab at a time.
+
+Fixed 14 Nov 2026
+
+-
+
+### Store payments that couldn’t be sent held on to your money
+Fixed in 5.2.54
+
+They’re now released straight away, and older stuck ones clear when you open the Store.
+
+Fixed 10 Nov 2026
+
+-
+
+### Text was unreadable on sites with a light look
+Fixed in 5.2.52
+
+It’s readable now.
+
+Fixed 7 Nov 2026
 
 -
 
