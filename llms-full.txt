@@ -3324,6 +3324,249 @@ Found by researchers under [b-Aware](https://bwalletx.com/b-Aware) and reported 
 
 -
 
+### A blocked site could sometimes get back in
+Fixed in 5.2.80
+
+Block and Revoke now cover other versions of the same site’s address.
+
+Fixed 25 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A message server could be paid without asking you
+Fixed in 5.2.80
+
+The wallet no longer pays message servers by itself.
+
+Fixed 25 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### Switching accounts with an approval open could save it to the wrong account
+Fixed in 5.2.80
+
+Open approvals now close when you switch account or lock.
+
+Fixed 25 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A certificate issuer could charge you without showing a price
+Fixed in 5.2.77
+
+The wallet no longer pays certificate issuers at all.
+
+Fixed 24 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A site you blocked could still use its spending allowance
+Fixed in 5.2.75
+
+Blocking a site now ends its allowance too.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A chat room’s “don’t ask” limit covered other coins
+Fixed in 5.2.75
+
+It now covers only the coin you set it for.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### One approval let a site decrypt more than you meant
+Fixed in 5.2.75
+
+A site can now decrypt only what you approved.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### One approval let a site add or delete certificates
+Fixed in 5.2.75
+
+The wallet now asks every time.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### The sign-in screen left out important details
+Fixed in 5.2.75
+
+It now says who is asking, what for, and for how long.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A private offer could go through after you turned it down
+Fixed in 5.2.75
+
+Turning down an offer now ends it for good.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A paired computer could finish one more job after Stop
+Fixed in 5.2.75
+
+The wallet now checks again before each transaction.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A new coin could overcharge its first buyers
+Fixed in 5.2.75
+
+The wallet now checks the real amount before you pay.
+
+Fixed 16 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### Agent payments could miss your spending limit
+Fixed in 5.2.70
+
+Payments your agent makes in the app now count towards its limit.
+
+Fixed 12 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### Sites could reach your private photos and media
+Fixed in 5.2.69
+
+Sites can no longer open them.
+
+Fixed 8 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A name could pay the wrong person while our name service was down
+Fixed in 5.2.69
+
+The wallet now stops instead of guessing.
+
+Fixed 8 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A strategy could buy a copycat token
+Fixed in 5.2.67
+
+It now checks the token’s unique ID, not just its ticker.
+
+Fixed 6 Dec 2026 · Security fix, reported under b-Aware
+
+-
+
+### A seller could list a worthless coin as a valuable name
+Fixed in 5.2.61
+
+The wallet now checks the coin really is that name before you pay.
+
+Fixed 22 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### A “Proven” badge on a name could be faked
+Fixed in 5.2.61
+
+The wallet now checks the proof itself.
+
+Fixed 22 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### A subscription could be sent to a changed address
+Fixed in 5.2.61
+
+It now stops and asks you if the address changes.
+
+Fixed 22 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### Recovery words could slip into a message to b
+Fixed in 5.2.61
+
+The wallet now catches them in more forms before anything is sent.
+
+Fixed 22 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### A failed Memepool buy could lose the money set aside for it
+Fixed in 5.2.61
+
+It is now saved first, so you can get it back.
+
+Fixed 22 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### A bPhone caller could be charged more than the price shown
+Fixed in 5.2.56
+
+You now pay only the price you saw.
+
+Fixed 14 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### The payment screen could name the wrong person or leave out a payment
+Fixed in 5.2.52
+
+It now shows everyone being paid.
+
+Fixed 7 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### One approved payment could be paid more than once
+Fixed in 5.2.51
+
+It is now paid once.
+
+Fixed 7 Nov 2026 · Security fix, reported under b-Aware
+
+-
+
+### A wallet could show a payment that never happened
+Fixed on our server
+
+A payment now shows as received only when the network has it.
+
+Fixed for every version · Security fix, reported under b-Aware
+
+-
+
+### A paid strategy could be unlocked without paying its author
+Fixed on our server
+
+It now unlocks only once the author is paid.
+
+Fixed for every version · Security fix, reported under b-Aware
+
+-
+
+### A name could be taken over while it was being registered
+Fixed on our server
+
+Our server now checks the name is still yours at each step.
+
+Fixed for every version · Security fix, reported under b-Aware
+
+-
+
 ### A stranger could knock a paired computer offline
 Fixed
 
