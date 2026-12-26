@@ -427,6 +427,16 @@
       "txid": "be4a27b9ad09aae6cfb1770f08b347f4714dffdf9745af85454c2def0dabaad8",
       "address": "1HJWYR47Tse3sU3YxSLAWWqz5CZcQshdqg",
       "reports": 2
+    },
+    {
+      "date": "2026-12-24",
+      "quarter": "2026 Q4",
+      "credit": "Damai Darmawan",
+      "severity": "High",
+      "bsv": 3.0,
+      "txid": "f49219641ac29357b706f4b7cf9889570e1e1e89b097f024f217d1541a8e742a",
+      "address": "1LSwhYaaBZ6PWt6uiXPorfPVubVhWh8ZPw",
+      "reports": 1
     }
   ],
   "credit_only": 0
