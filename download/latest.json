@@ -25,6 +25,13 @@
     "ios-private": {
       "version": "5.2.80",
       "notes_url": "https://bwalletx.com/releases#v5.2.80"
+    },
+    "desktop": {
+      "version": "5.2.80",
+      "url": "https://bwalletx.com/download/bwalletx-desktop-5.2.80-mac.dmg",
+      "sha256": "e1d63304b50a20a42fead6e430b7e13ca5ad3730734340768acfbe6fa5fae63e",
+      "size": 46636001,
+      "notes_url": "https://bwalletx.com/releases#v5.2.80"
     }
   }
 }
