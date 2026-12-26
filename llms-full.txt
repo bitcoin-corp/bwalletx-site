@@ -2942,7 +2942,7 @@ Reported 22 Oct 2026
 
 -
 
-### Max said it sent when your money was still being moved
+### Sending the maximum could fail without saying why
 Fixed in 5.2.80
 
 If Max can’t send yet, it now says so and tells you nothing was sent.
